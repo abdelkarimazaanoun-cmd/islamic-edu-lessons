@@ -1,0 +1,2347 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ثبات الرسول صلى الله عليه وسلم — درس تفاعلي ذاتي | التربية الإسلامية - الأولى إعدادي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Amiri+Quran&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f7f3;
+  --ink:#1f3a2e;
+  --ink-soft:#44614f;
+  --brand:#0f7a52;
+  --brand-d:#0a5c3e;
+  --brand-l:#e3f3ea;
+  --gold:#c79a3a;
+  --gold-l:#fbf3da;
+  --danger:#c0392b;
+  --danger-l:#fbe7e4;
+  --ok:#1e8e4e;
+  --ok-l:#e2f6ea;
+  --card:#ffffff;
+  --line:#d9e4dc;
+  --shadow:0 10px 30px rgba(16,60,42,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Cairo","Tajawal","Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.9;
+  font-size:clamp(1.05rem,2.2vw,1.3rem);
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ===== Top bar ===== */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:linear-gradient(180deg,var(--brand-d),var(--brand));
+  color:#fff;box-shadow:0 4px 18px rgba(0,0,0,.18);
+}
+.topbar-inner{
+  max-width:1000px;margin:0 auto;padding:.55rem 1rem;
+  display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;
+}
+.brand-mark{
+  display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1rem,2.6vw,1.25rem);
+  line-height:1.3;flex:1 1 auto;
+}
+.brand-mark .badge{
+  background:var(--gold);color:#3a2a06;border-radius:50%;
+  width:34px;height:34px;display:grid;place-items:center;font-size:1.1rem;flex:none;
+}
+.brand-mark small{display:block;font-weight:600;opacity:.9;font-size:.72em;margin-top:2px}
+.progress-wrap{flex:1 1 220px;min-width:160px}
+.progress-track{background:rgba(255,255,255,.22);height:12px;border-radius:20px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--gold),#f3d77a);border-radius:20px;transition:width .5s ease}
+.progress-meta{font-size:.78rem;opacity:.95;margin-top:3px;display:flex;justify-content:space-between;gap:.5rem}
+.btn-ghost{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;
+  padding:.45rem .8rem;border-radius:30px;cursor:pointer;font-weight:700;font-family:inherit;font-size:.9rem;
+}
+.btn-ghost:hover{background:rgba(255,255,255,.26)}
+
+/* ===== Objectives strip ===== */
+.obj-strip{
+  background:var(--gold-l);border-bottom:2px solid var(--gold);
+}
+.obj-inner{max-width:1000px;margin:0 auto;padding:.5rem 1rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.obj-title{font-weight:800;color:#6b5212;font-size:.95rem;white-space:nowrap}
+.obj-chips{display:flex;gap:.5rem;flex-wrap:wrap;flex:1}
+.obj-chip{
+  display:flex;align-items:center;gap:.45rem;background:#fff;border:1.5px solid var(--gold);
+  border-radius:30px;padding:.32rem .8rem;font-size:.82rem;font-weight:600;color:#6b5212;cursor:pointer;
+  transition:all .25s;
+}
+.obj-chip .num{
+  width:22px;height:22px;border-radius:50%;background:var(--gold);color:#3a2a06;
+  display:grid;place-items:center;font-weight:800;font-size:.8rem;flex:none;
+}
+.obj-chip.done{background:var(--ok-l);border-color:var(--ok);color:var(--ok)}
+.obj-chip.done .num{background:var(--ok);color:#fff}
+.obj-chip.active{box-shadow:0 0 0 3px rgba(199,154,58,.35)}
+
+/* ===== Main ===== */
+main{max-width:1000px;margin:0 auto;padding:1.1rem 1rem 5rem}
+.phase-pill{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--brand-l);color:var(--brand-d);
+  padding:.4rem 1rem;border-radius:30px;font-weight:700;font-size:.9rem;margin-bottom:.6rem;border:1px solid var(--line);
+}
+.phase-pill .dot{width:9px;height:9px;border-radius:50%;background:var(--brand)}
+.card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  border:1px solid var(--line);padding:clamp(1.1rem,3vw,2rem);margin-bottom:1.2rem;
+  animation:fade .45s ease;
+}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.card-head{display:flex;align-items:center;gap:.8rem;margin-bottom:1rem;flex-wrap:wrap}
+.step-no{
+  width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--brand),var(--brand-d));
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.25rem;flex:none;box-shadow:0 4px 10px rgba(15,122,82,.35)
+}
+.card-title{font-size:clamp(1.3rem,3.2vw,1.8rem);font-weight:800;color:var(--brand-d);margin:0;line-height:1.35}
+.subhead{font-weight:800;color:var(--brand-d);margin:1.1rem 0 .4rem;font-size:1.15rem;display:flex;align-items:center;gap:.5rem}
+.subhead::before{content:"";width:6px;height:1.4em;background:var(--gold);border-radius:4px;display:inline-block}
+
+/* ===== Quran / text blocks ===== */
+.verse{
+  font-family:"Amiri Quran","Scheherazade New",serif;
+  background:linear-gradient(180deg,#fbfdfb,#eef6f0);
+  border:2px solid var(--brand-l);border-right:7px solid var(--brand);
+  border-radius:14px;padding:1.1rem 1.3rem;margin:.8rem 0;
+  font-size:clamp(1.4rem,3.6vw,1.95rem);line-height:2.05;text-align:center;color:var(--brand-d);
+}
+.verse .src{display:block;margin-top:.5rem;font-family:"Cairo";font-size:.82rem;color:var(--ink-soft);font-weight:700}
+.hadith{
+  background:var(--gold-l);border:2px solid #e8d39a;border-right:7px solid var(--gold);
+  border-radius:14px;padding:1.05rem 1.25rem;margin:.7rem 0;font-size:clamp(1.1rem,2.6vw,1.35rem);line-height:2;
+}
+.hadith .src{display:block;margin-top:.4rem;font-size:.82rem;color:#6b5212;font-weight:700}
+.note{background:var(--brand-l);border-radius:12px;padding:.8rem 1.1rem;margin:.8rem 0;border:1px solid var(--line);font-size:.98rem}
+.note b{color:var(--brand-d)}
+.tip{background:var(--gold-l);border-radius:12px;padding:.7rem 1.05rem;margin:.7rem 0;border:1px solid #ecd49a;font-size:.95rem;color:#6b5212}
+.tip b{color:#4a3a0a}
+ul.clean{margin:.5rem 0;padding:0;list-style:none}
+ul.clean li{position:relative;padding-right:1.6rem;margin:.45rem 0}
+ul.clean li::before{content:"✦";position:absolute;right:0;top:0;color:var(--gold);font-size:.9rem}
+.lead{font-size:1.1rem;margin:.5rem 0 .9rem;color:var(--ink)}
+.q{font-weight:800;font-size:1.2rem;color:var(--brand-d);margin:.4rem 0 1rem;text-align:center;line-height:1.7}
+.callout-q{font-family:"Amiri Quran",serif;font-size:1.5rem;text-align:center;color:var(--brand-d);margin:.6rem 0}
+.highlight-box{background:linear-gradient(135deg,var(--brand-l),var(--gold-l));border-radius:14px;padding:1rem 1.2rem;margin:.9rem 0;border:1px solid var(--line)}
+.highlight-box h4{margin:.2rem 0 .5rem;color:var(--brand-d)}
+.dialog{display:flex;flex-direction:column;gap:.6rem;margin:.8rem 0}
+.dialog .bubble{padding:.7rem 1rem;border-radius:14px;max-width:88%;font-size:1rem;line-height:1.85}
+.dialog .b-k{align-self:flex-start;background:#eef6f0;border:1px solid var(--line);border-right:4px solid var(--brand)}
+.dialog .b-a{align-self:flex-end;background:var(--gold-l);border:1px solid #ecd49a;border-left:4px solid var(--gold)}
+.dialog .who{font-weight:800;font-size:.85rem;margin-bottom:.2rem;color:var(--brand-d)}
+.dialog .b-a .who{color:#6b5212}
+
+/* ===== Options (Preserving previous wrong choices visibly) ===== */
+.options{display:grid;gap:.7rem;margin:1rem 0}
+.opt{
+  text-align:right;background:#fff;border:2px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;cursor:pointer;font-family:inherit;font-size:1.05rem;font-weight:600;color:var(--ink);
+  transition:all .18s;display:flex;align-items:center;gap:.7rem;line-height:1.6;
+}
+.opt:hover:not(.disabled){border-color:var(--brand);background:var(--brand-l)}
+.opt .key{
+  width:30px;height:30px;border-radius:9px;background:var(--brand-l);color:var(--brand-d);
+  display:grid;place-items:center;font-weight:800;flex:none;font-size:.95rem;
+}
+.opt.correct{background:var(--ok-l);border-color:var(--ok);color:var(--ok)}
+.opt.correct .key{background:var(--ok);color:#fff}
+.opt.wrong{background:var(--danger-l);border-color:var(--danger);color:var(--danger);opacity:.88;cursor:not-allowed}
+.opt.wrong .key{background:var(--danger);color:#fff}
+.opt.disabled{cursor:default}
+.opt .mark{margin-right:auto;font-size:1.3rem}
+.feedback{
+  margin-top:1rem;border-radius:12px;padding:.85rem 1.1rem;font-weight:600;line-height:1.8;
+  animation:fade .3s ease;display:none;
+}
+.feedback.show{display:block}
+.feedback.ok{background:var(--ok-l);border:1px solid #b6e3c6;color:var(--ok)}
+.feedback.no{background:var(--danger-l);border:1px solid #f0c4bd;color:var(--danger)}
+
+/* ===== Matching ===== */
+.match{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:.6rem 0}
+@media (max-width:640px){.match{grid-template-columns:1fr}}
+.match-col{display:flex;flex-direction:column;gap:.7rem}
+.match-col h5{margin:0 0 .2rem;text-align:center;font-size:1rem;color:var(--ink-soft);font-weight:700}
+.mcard{
+  background:#fff;border:2px solid var(--line);border-radius:12px;padding:.8rem .9rem;cursor:pointer;
+  font-size:1rem;font-weight:600;line-height:1.6;transition:all .18s;text-align:center;min-height:56px;display:flex;align-items:center;justify-content:center;
+}
+.mcard:hover{border-color:var(--brand)}
+.mcard.sel{border-color:var(--brand);background:var(--brand-l);box-shadow:0 0 0 3px rgba(15,122,82,.18)}
+.mcard.matched{background:var(--ok-l);border-color:var(--ok);color:var(--ok);cursor:default;opacity:.85}
+.mcard.shake{animation:sh .4s}
+@keyframes sh{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.match-status{text-align:center;font-weight:700;margin:.5rem 0;min-height:1.4rem}
+.match-progress{display:flex;gap:.4rem;justify-content:center;margin:.4rem 0}
+.match-progress .pip{width:14px;height:14px;border-radius:50%;background:#d9e4dc}
+.match-progress .pip.on{background:var(--ok)}
+
+/* ===== Buttons / nav ===== */
+.actions{display:flex;gap:.7rem;justify-content:space-between;margin-top:1.3rem;flex-wrap:wrap}
+.btn{
+  font-family:inherit;font-weight:800;font-size:1.05rem;border:none;border-radius:30px;
+  padding:.85rem 1.6rem;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:.5rem;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-d));color:#fff;box-shadow:0 6px 14px rgba(15,122,82,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 9px 18px rgba(15,122,82,.4)}
+.btn-primary:disabled{background:#b9c9c0;box-shadow:none;cursor:not-allowed;transform:none}
+.btn-soft{background:#fff;color:var(--brand-d);border:2px solid var(--line)}
+.btn-soft:hover{border-color:var(--brand);background:var(--brand-l)}
+.btn-soft:disabled{opacity:.4;cursor:not-allowed}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#a87f2a);color:#fff;box-shadow:0 6px 14px rgba(199,154,58,.3)}
+.btn-gold:hover{transform:translateY(-2px)}
+.btn-block{width:100%;justify-content:center}
+
+/* ===== Modal ===== */
+.modal-bg{position:fixed;inset:0;background:rgba(15,40,30,.55);z-index:100;display:none;align-items:center;justify-content:center;padding:1rem}
+.modal-bg.show{display:flex}
+.modal{background:#fff;border-radius:18px;max-width:560px;width:100%;padding:1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3);animation:fade .3s}
+.modal h3{margin:0 0 1rem;color:var(--brand-d);font-size:1.4rem;text-align:center}
+.modal .obj-list{display:flex;flex-direction:column;gap:.8rem;margin-bottom:1.2rem}
+.modal .obj-item{display:flex;gap:.7rem;align-items:flex-start;background:var(--brand-l);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem}
+.modal .obj-item .num{width:30px;height:30px;border-radius:50%;background:var(--gold);color:#3a2a06;display:grid;place-items:center;font-weight:800;flex:none}
+.modal .obj-item.done{background:var(--ok-l);border-color:var(--ok)}
+.modal .obj-item.done .num{background:var(--ok);color:#fff}
+.modal-close{margin:0 auto;display:block}
+.modal .info{background:var(--gold-l);border-radius:10px;padding:.7rem .9rem;font-size:.9rem;color:#6b5212;margin-top:.6rem}
+
+/* ===== Flashcards ===== */
+.flash{display:flex;flex-direction:column;align-items:center;gap:1rem}
+.flashcard{width:100%;max-width:440px;min-height:200px;perspective:1200px;cursor:pointer}
+.flashcard .inner{position:relative;width:100%;height:220px;transition:transform .6s;transform-style:preserve-3d}
+.flashcard.flipped .inner{transform:rotateY(180deg)}
+.flashcard .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:1.2rem;text-align:center;box-shadow:var(--shadow)}
+.flashcard .front{background:linear-gradient(135deg,var(--brand-l),#fff);border:2px solid var(--brand);color:var(--brand-d)}
+.flashcard .back{background:linear-gradient(135deg,var(--gold-l),#fff);border:2px solid var(--gold);color:#5a4708;transform:rotateY(180deg)}
+.flashcard .label{font-size:.8rem;opacity:.7;font-weight:700;margin-bottom:.4rem}
+.flashcard .txt{font-size:1.1rem;font-weight:700;line-height:1.7}
+.flash-nav{display:flex;gap:.6rem;align-items:center}
+.flash-counter{font-weight:700;color:var(--ink-soft)}
+
+/* ===== Open answer ===== */
+.open-q{background:#fff;border:2px solid var(--line);border-radius:14px;padding:1rem;margin:.6rem 0}
+.open-q textarea{width:100%;min-height:110px;border:2px solid var(--line);border-radius:10px;padding:.8rem;font-family:inherit;font-size:1rem;resize:vertical;background:#fbfdfb;color:var(--ink)}
+.open-q textarea:focus{outline:none;border-color:var(--brand)}
+.model{display:none;margin-top:.8rem;background:var(--ok-l);border:1px solid #b6e3c6;border-radius:12px;padding:.9rem 1.1rem;color:var(--ok);font-weight:600;line-height:1.85}
+.model.show{display:block;animation:fade .3s}
+.model b{color:var(--brand-d)}
+
+/* ===== End screen & Telemetry ===== */
+.end{text-align:center;padding:1.5rem 1rem}
+.end .star{font-size:3rem;margin-bottom:.5rem}
+.end h2{color:var(--brand-d);font-size:1.8rem;margin:.4rem 0}
+.end p{color:var(--ink-soft);max-width:580px;margin:.5rem auto}
+.auth-overlay{
+  position:fixed;inset:0;z-index:200;
+  background:linear-gradient(160deg,rgba(10,92,62,.96),rgba(20,58,43,.98));
+  display:flex;align-items:center;justify-content:center;padding:1rem;overflow-y:auto;
+}
+.auth-overlay.hidden{display:none}
+.auth-box{
+  background:#fff;border-radius:22px;max-width:480px;width:100%;
+  padding:clamp(1.4rem,4vw,2.2rem);box-shadow:0 24px 60px rgba(0,0,0,.35);
+  border:2px solid var(--gold);text-align:center;animation:fade .4s ease;
+}
+.auth-emblem{
+  width:62px;height:62px;border-radius:50%;margin:0 auto .8rem;
+  background:linear-gradient(135deg,var(--gold),#a87f2a);color:#fff;
+  display:grid;place-items:center;font-size:1.7rem;box-shadow:0 6px 16px rgba(199,154,58,.35);
+}
+.auth-title{font-size:1.45rem;font-weight:900;color:var(--brand-d);margin:0 0 .35rem}
+.auth-sub{font-size:.95rem;color:var(--ink-soft);margin:0 0 1.2rem;line-height:1.7}
+.auth-field{text-align:right;margin-bottom:1rem}
+.auth-field label{display:block;font-weight:800;font-size:.95rem;color:var(--brand-d);margin-bottom:.4rem}
+.auth-input{
+  width:100%;padding:.85rem 1rem;border:2px solid var(--line);border-radius:14px;
+  font-family:inherit;font-size:1.15rem;font-weight:800;text-align:center;
+  letter-spacing:2px;direction:ltr;color:var(--ink);background:#fbfdfb;transition:border-color .2s;
+}
+.auth-input:focus{outline:none;border-color:var(--brand);background:#fff}
+.auth-hint{font-size:.82rem;color:var(--ink-soft);margin-top:.35rem;text-align:right}
+.auth-err{
+  display:none;background:var(--danger-l);border:1px solid #f0c4bd;color:var(--danger);
+  border-radius:12px;padding:.7rem .9rem;font-size:.9rem;font-weight:700;margin-bottom:.9rem;text-align:right;
+}
+.auth-err.show{display:block}
+.student-pill{
+  display:none;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  border-radius:30px;padding:.3rem .75rem;font-size:.8rem;font-weight:700;color:#fff;
+}
+.student-pill.show{display:inline-flex}
+.diag-panel{
+  text-align:right;background:#f8fbf9;border:2px solid var(--brand-l);
+  border-radius:16px;padding:1.1rem 1.2rem;margin:1rem 0;
+}
+.diag-panel h4{margin:0 0 .7rem;color:var(--brand-d);font-size:1.1rem;display:flex;align-items:center;gap:.4rem}
+.diag-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:.6rem;margin-bottom:.8rem}
+.diag-stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.65rem .85rem}
+.diag-stat .k{font-size:.78rem;color:var(--ink-soft);font-weight:700}
+.diag-stat .v{font-size:1.05rem;font-weight:800;color:var(--brand-d);margin-top:.15rem}
+.sync-badge{
+  display:inline-block;padding:.35rem .8rem;border-radius:20px;font-size:.85rem;font-weight:700;margin-top:.4rem;
+}
+.sync-badge.ok{background:var(--ok-l);color:var(--ok);border:1px solid #b6e3c6}
+.sync-badge.warn{background:var(--gold-l);color:#6b5212;border:1px solid #ecd49a}
+.diag-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+</style>
+</head>
+<body>
+
+<!-- ===== بوابة الدخول برمز مسار ===== -->
+<div class="auth-overlay" id="authOverlay">
+  <div class="auth-box">
+    <div class="auth-emblem">🔐</div>
+    <h2 class="auth-title">بوابة الولوج للدرس التفاعلي الذاتي</h2>
+    <p class="auth-sub">ثبات الرسول صلى الله عليه وسلم • الأولى إعدادي<br>أدخل <b>رمز مسار</b> الخاص بك لتسجيل حضورك وتوثيق إنجازك.</p>
+    <div class="auth-field">
+      <label for="massarInput">رمز مسار (Massar):</label>
+      <input type="text" id="massarInput" class="auth-input" placeholder="X000000000" maxlength="12" autocomplete="off" spellcheck="false">
+      <div class="auth-hint">أدخل رمزك المكوّن من حرف متبوع بـ 9 أرقام (يُقبل الحرف كبيراً أو صغيراً)</div>
+    </div>
+    <div class="auth-err" id="authErr"></div>
+    <button type="button" class="btn btn-primary btn-block" id="authSubmitBtn">تأكيد الدخول وبدء الدرس ←</button>
+  </div>
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-mark">
+      <span class="badge">📖</span>
+      <span>ثبات الرسول صلى الله عليه وسلم
+        <small>التربية الإسلامية • مدخل الاقتداء • الأولى إعدادي</small>
+      </span>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-track"><div class="progress-fill" id="progFill"></div></div>
+      <div class="progress-meta"><span id="progLabel">المحطة 1</span><span id="progCount">0%</span></div>
+    </div>
+    <button class="btn-ghost" id="objBtn" type="button">أهداف الدرس</button>
+  </div>
+</header>
+
+<div class="obj-strip">
+  <div class="obj-inner">
+    <span class="obj-title">🎯 أهدافي:</span>
+    <div class="obj-chips" id="objChips"></div>
+  </div>
+</div>
+
+<main id="stage"></main>
+
+<div class="modal-bg" id="objModal">
+  <div class="modal">
+    <h3>أهداف الدرس</h3>
+    <p style="text-align:center;color:var(--ink-soft);margin:0 0 1rem;font-size:.95rem">في نهاية هذا الدرس سأكون قادراً على أن:</p>
+    <div class="obj-list" id="objList"></div>
+    <div class="info">تتوهّج الأهداف تلقائياً كلما قطعتَ شوطاً في المهمات المرتبطة بها.</div>
+    <button class="btn btn-primary btn-block modal-close" type="button">حسناً</button>
+  </div>
+</div>
+
+<script>
+// ===== الأهداف الثلاثة للدرس =====
+var OBJECTIVES = [
+  {
+    "id": "o1",
+    "short": "مفهوم الثبات وأذى قريش",
+    "text": "أتعرف مفهوم الثبات ومظاهر أذى قريش للنبي ﷺ وصبره وثباته."
+  },
+  {
+    "id": "o2",
+    "short": "أسباب وعوامل الثبات",
+    "text": "أستخلص أسباب وعوامل ثبات الرسول ﷺ في مواجهة الشدائد وتبليغ الدعوة."
+  },
+  {
+    "id": "o3",
+    "short": "ثمرات الثبات والاقتداء به",
+    "text": "أتمثل قيمة الصبر والثبات على الحق في حياتي الدراسية والاجتماعية."
+  }
+];
+
+// ===== محطات الدرس السباعية =====
+var STEPS = [
+  {
+    "phase": "المحطة 1 • الافتتاح والتقويم التشخيصي",
+    "type": "cover",
+    "title": "الدرس التفاعلي الذاتي: ثبات الرسول ﷺ",
+    "content": {
+      "madkhal": "مدخل الاقتداء • السنة الأولى إعدادي • الوحدة الثانية",
+      "ayah": "﴿فَاصْبِرْ عَلَيٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ اِ۬لشَّمْسِ وَقَبْلَ اَ۬لْغُرُوبِ﴾",
+      "src": "سورة ق: الآية 39 (رواية ورش عن نافع)",
+      "info": "رحلة تعلم ذاتية تفاعلية عبر 7 محطات متدرجة: تذكير وربط، وضعية مشكلة حوارية، بناء المهمات الثلاث، ثم التقويم والمراجعة."
+    }
+  },
+  {
+    "phase": "المحطة 1 • تقويم المكتسبات (تذكير وربط)",
+    "type": "mcq",
+    "stepNo": "1",
+    "title": "تذكير بالدعوة المكية وموقف قريش",
+    "intro": "قبل الانطلاق في درس اليوم، لنستحضر مكتسباتنا من درس «بعثة الرسول ﷺ والدعوة السرية والجهرية»:",
+    "q": "كيف بدأت دعوة الرسول ﷺ؟ وما موقف زعماء قريش منها حين جهر بها؟",
+    "options": [
+      {
+        "t": "بدأت سرية ثلاث سنوات في دار الأرقم ثم جهر بها، فواجهتها قريش بالتكذيب والسخرية والأذى.",
+        "c": true,
+        "fb": "أحسنت! انطلقت الدعوة سرية لبناء جيل المؤمنين، ولما جهر بها النبي ﷺ واجهتها قريش بالتكذيب والاستهزاء والأذى."
+      },
+      {
+        "t": "بدأت جهرية منذ اليوم الأول للبعثة فآمن بها جميع زعماء قريش دون معارضة.",
+        "c": false,
+        "fb": "تذكّر مراحل الدعوة في مكة: هل كانت جهرية منذ البداية أم مرت بمرحلة السرية أولاً؟ وهل قبلها زعماء قريش بسهولة؟"
+      },
+      {
+        "t": "اقتصرت دعوته ﷺ على أهل الطائف فقط ولم يدعُ أهل مكة المكرمة.",
+        "c": false,
+        "fb": "انتبه: مكة المكرمة هي موطن البعثة الأول ومهد الدعوة السرية والجهرية قبل خروجه ﷺ إلى الطائف."
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 1 • تقويم المكتسبات (تذكير وربط)",
+    "type": "mcq",
+    "stepNo": "2",
+    "title": "الربط بين الإيمان بالرسل والاقتداء بهم",
+    "intro": "تعرّفتَ في مدخل التزكية (حديث جبريل عليه السلام) على أركان الإيمان الستة، ومنها الإيمان بالرسل عليهم السلام.",
+    "q": "ما العلاقة بين ركن الإيمان بالرسل والاقتداء بثبات النبي ﷺ في هذا الدرس؟",
+    "options": [
+      {
+        "t": "الإيمان بالرسل يوجب تصديقهم ومحبتهم والاقتداء بصبرهم وثباتهم في تبليغ الحق.",
+        "c": true,
+        "fb": "ممتاز! فالإيمان بالرسل إيمان عملي يثمر التأسي بصبرهم وثباتهم على المبادئ أمام الشدائد."
+      },
+      {
+        "t": "الإيمان بالرسل يعني الاكتفاء بمعرفة أسمائهم وقصصهم دون العمل بهديهم.",
+        "c": false,
+        "fb": "الإيمان الحق في الإسلام لا يقف عند المعرفة النظرية، بل يثمر عملاً واقتداءً بهدي الأنبياء."
+      },
+      {
+        "t": "الإيمان بالرسل خاص بالأنبياء السابقين فقط ولا يشمل الاقتداء بالنبي محمد ﷺ.",
+        "c": false,
+        "fb": "تأمّل جيداً: محمد ﷺ هو خاتم الأنبياء والمرسلين وأسوتنا الحسنة، والإيمان به يقتضي طاعته والاقتداء به."
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 2 • سياق الوضعية المشكلة",
+    "type": "situation",
+    "stepNo": "3",
+    "title": "موقف في حصة القرآن الكريم",
+    "text": "في حصة مدخل التزكية (مكون القرآن الكريم)، طلب الأستاذ من التلميذ <b>عثمان</b> أن يتلو الشطر القرآني المقرر من سورة «ق» قراءة مجودة، فتردد وامتنع عن القراءة. وحين استفسره الأستاذ بلطف، دار بينهما الحوار الآتي:",
+    "dialog": [
+      {
+        "cls": "b-k",
+        "who": "الأستاذ",
+        "t": "تفضّل يا عثمان، اقرأ الآيات الكريمة بصوتك الجميل ولا تتردد، فتلاوة القرآن الكريم رفعة وأجر عظيم."
+      },
+      {
+        "cls": "b-a",
+        "who": "عثمان",
+        "t": "أعتذر يا أستاذ، أخشى إن قرأتُ أن يضحك عليّ بعض زملائي ويتنمروا على صوتي!"
+      }
+    ],
+    "end": "تأمّل موقف عثمان جيداً، ثم انتقل لتفكيك عناصر هذه الوضعية وتحديد المشكلة التي تطرحها."
+  },
+  {
+    "phase": "المحطة 2 • تفكيك الوضعية المشكلة",
+    "type": "mcq",
+    "stepNo": "4",
+    "title": "تحديد الحدث الرئيس في الوضعية",
+    "intro": "بعد قراءتك للوضعية الحوارية السابقة، حدد بدقة الحدث الرئيس الذي تدور حوله:",
+    "q": "ما الحدث الرئيس في هذه الوضعية؟",
+    "options": [
+      {
+        "t": "امتناع التلميذ عثمان عن تلاوة القرآن الكريم في القسم خوفاً من سخرية وتنمر زملائه.",
+        "c": true,
+        "fb": "صحيح! هذا هو الحدث المحوري الذي يجمع بين طلب الأستاذ وتردد عثمان وامتناعه."
+      },
+      {
+        "t": "رفض الأستاذ مشاركة التلميذ عثمان في حصة القرآن الكريم.",
+        "c": false,
+        "fb": "أعد قراءة الحوار: الأستاذ هو من بادر بدعوة عثمان وتشجيعه على التلاوة."
+      },
+      {
+        "t": "نسيان عثمان حفظ الشطر القرآني المقرر من سورة «ق».",
+        "c": false,
+        "fb": "لم يذكر عثمان أنه نسي الحفظ، بل صرّح بأن سبب امتناعه هو الخوف من ضحك زملائه وتنمرهم."
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 2 • تفكيك الوضعية المشكلة",
+    "type": "mcq",
+    "stepNo": "5",
+    "title": "استخراج المواقف الواردة في الوضعية",
+    "intro": "تضمنت الوضعية موقفين متباينين تجاه المشاركة وتلاوة القرآن الكريم:",
+    "q": "كيف تميّز بين موقف الأستاذ وموقف عثمان في الوضعية؟",
+    "options": [
+      {
+        "t": "الأستاذ يشجع على المشاركة الإيجابية والاعتزاز بتلاوة القرآن، بينما عثمان متردد وضعيف الثقة يخشى استهزاء الآخرين.",
+        "c": true,
+        "fb": "أحسنت التمييز! فالأستاذ يبث الثقة ويشجع على الخير، بينما استسلم عثمان للخوف من السخرية."
+      },
+      {
+        "t": "كلاهما يرى ترك التلاوة لتجنب الإحراج أمام التلاميذ.",
+        "c": false,
+        "fb": "لاحظ كلام الأستاذ في الحوار: لقد حثّ عثمان على القراءة وبيّن له فضل تلاوة القرآن."
+      },
+      {
+        "t": "عثمان محق في الامتناع لأن الخوف من السخرية يبيح ترك الواجب الدراسي والديني.",
+        "c": false,
+        "fb": "هل يليق بالمؤمن أن يتراجع عن فعل الخير خوفاً من استهزاء الناس؟ هذا ما سيجيب عنه درس ثبات الرسول ﷺ."
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 2 • صياغة المشكلة",
+    "type": "mcq",
+    "stepNo": "6",
+    "title": "صياغة المشكلة المطروحة",
+    "intro": "بناءً على الحدث الرئيس والمواقف المستخرجة، لنختر الصياغة الدقيقة للمشكلة التي يعالجها الدرس:",
+    "q": "ما الصياغة السليمة للمشكلة التي تطرحها الوضعية؟",
+    "options": [
+      {
+        "t": "كيف يمكن لعثمان التغلب على خوفه من سخرية زملائه والثبات على فعل الخير اقتداءً بثبات الرسول ﷺ؟",
+        "c": true,
+        "fb": "صياغة دقيقة وموفقة! تربط بين معالجة خوف عثمان من التنمر والاقتداء بثبات الرسول ﷺ."
+      },
+      {
+        "t": "ما العقوبات الإدارية التي يجب أن يفرضها الأستاذ على التلاميذ المشاغبين في القسم؟",
+        "c": false,
+        "fb": "هذا سؤال إداري خارج موضوع الدرس؛ نحن نبحث عن الحل التربوي والقيمي لمشكلة تردد عثمان."
+      },
+      {
+        "t": "ما قواعد التجويد وأحكام المد الواردة في الشطر القرآني من سورة «ق»؟",
+        "c": false,
+        "fb": "أحكام التجويد تُدرس في مكون القرآن الكريم، أما هنا فنحن في مدخل الاقتداء حول ثبات الرسول ﷺ."
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 3 • خارطة الطريق",
+    "type": "objectives",
+    "stepNo": "7",
+    "title": "أهداف الدرس ومهماته الرئيسة",
+    "intro": "لحّل مشكلة عثمان وبناء تعلمات درس «ثبات الرسول ﷺ»، سنعمل معاً على تحقيق الأهداف الثلاثة الآتية عبر ثلاث مهمات متدرجة:",
+    "tasks": [
+      "<b>المهمة الأولى:</b> بناء مفهوم الثبات ورصد مظاهر أذى قريش المعنوي والجسدي للرسول ﷺ.",
+      "<b>المهمة الثانية:</b> استخلاص أسباب وعوامل ثبات الرسول ﷺ في مواجهة الشدائد.",
+      "<b>المهمة الثالثة:</b> إبراز ثمرات الثبات والاقتداء به ﷺ في مواجهة التنمر والصعوبات."
+    ]
+  },
+  {
+    "phase": "المحطة 4 • المهمة الأولى (1/3)",
+    "type": "section",
+    "stepNo": "8",
+    "obj": "o1",
+    "title": "المهمة الأولى: مفهوم الثبات ومظاهر أذى قريش للنبي ﷺ",
+    "ayah": "﴿كَّذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٖ وَأَصْحَٰبُ اُ۬لرَّسِّ وَثَمُودُ ۝١٢ وَعَادٞ وَفِرْعَوْنُ وَإِخْوَٰنُ لُوطٖ ۝١٣ وَأَصْحَٰبُ اُ۬لَايْكَةِ وَقَوْمُ تُبَّعٖۖ كُلّٞ كَذَّبَ اَ۬لرُّسُلَ فَحَقَّ وَعِيدِۦٓ﴾",
+    "src": "سورة ق: الآيات 12-14 (رواية ورش عن نافع)",
+    "note": "تسلّي هذه الآيات من سورة «ق» قلب النبي ﷺ وتؤكد له أن تكذيب قريش وسخريتهم سُنّة واجهها جميع الأنبياء قبله، فصبروا وثبتوا."
+  },
+  {
+    "phase": "المحطة 4 • المهمة الأولى (الدعامات)",
+    "type": "evidence",
+    "stepNo": "9",
+    "obj": "o1",
+    "title": "دعامات المهمة الأولى: صور من أذى قريش",
+    "intro": "تأمّل النصوص الشرعية ومواقف السيرة النبوية الآتية لترصد أنواع الأذى الذي واجهه رسول الله ﷺ:",
+    "verses": [
+      {
+        "t": "﴿وَقَالُواْ يَٰٓأَيُّهَا اَ۬لذِے نُزِّلَ عَلَيْهِ اِ۬لذِّكْرُ إِنَّكَ لَمَجْنُونٞ﴾ ﴿وَقَالَ اَ۬لْكَٰفِرُونَ هَٰذَا سَٰحِرٞ كَذَّابٌ﴾",
+        "s": "سورة الحجر: 6 وسورة ص: 3 (رواية ورش عن نافع)"
+      },
+      {
+        "t": "عن عروة بن الزبير قال: سألت ابن عمرو بن العاص عن أشد شيء صنعه المشركون بالنبي ﷺ قال: «بينما النبي ﷺ يصلي في حجر الكعبة إذ أقبل عقبة بن أبي معيط فوضع ثوبه في عنقه فخنقه خنقاً شديداً، فأقبل أبو بكر حتى أخذ بمنكبه ودفعه عن النبي ﷺ...»",
+        "s": "صحيح البخاري"
+      },
+      {
+        "t": "«اعترض زعماء قريش رسول الله ﷺ وهو يطوف بالكعبة فعرضوا عليه أن يعبد آلهتهم ويعبدوا إلهه، كما عرض عليه عتبة بن ربيعة المال والشرف والملك ليترك الدعوة، ولما خرج ﷺ إلى الطائف أغرى به أشرافها سفهاءهم فرموه بالحجارة حتى أدموا عقبيه الشريفين.»",
+        "s": "السيرة النبوية (بتصرف)"
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 4 • المهمة الأولى (التحليل)",
+    "type": "mcq",
+    "stepNo": "10",
+    "obj": "o1",
+    "title": "بناء مفهوم الثبات",
+    "intro": "من خلال صمود النبي ﷺ أمام كل تلك الضغوط والإغراءات والأذى، نستنتج حقيقة الثبات:",
+    "q": "ما التعريف الدقيق لمفهوم «الثبات» في الإسلام؟",
+    "options": [
+      {
+        "t": "الاستقامة على الحق، والصمود أمام الفتن والشدائد، وعدم التراجع عن المبادئ مهما عظمت التحديات.",
+        "c": true,
+        "fb": "أحسنت! الثبات هو الاستقامة والصمود على الحق دون ضعف أو تراجع أمام الابتلاءات."
+      },
+      {
+        "t": "الجمود على الرأي والتعصب له ولو تبين للإنسان أنه على خطأ.",
+        "c": false,
+        "fb": "فرق كبير بين «الثبات على الحق» و«التعصب للباطل»؛ الثبات يكون على المبادئ الصحيحة والحق المبين."
+      },
+      {
+        "t": "الانعزال عن الناس وترك تبليغ الخير خوفاً من ردود أفعالهم.",
+        "c": false,
+        "fb": "الانعزال خوفاً من الناس هو تراجع وضعف، أما الثبات فهو الاستمرار في فعل الخير وتبليغه بصبر وحكمة."
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 4 • المهمة الأولى (التصنيف)",
+    "type": "matching",
+    "stepNo": "11",
+    "obj": "o1",
+    "title": "تصنيف مظاهر أذى قريش للنبي ﷺ",
+    "intro": "صنّف مظاهر الأذى التي تعرض لها رسول الله ﷺ إلى <b>أذى معنوي (نفسي)</b> و<b>أذى جسدي</b> عبر ربط كل مظهر بنوعه المناسب:",
+    "leftLabel": "مظهر الأذى والتعرض",
+    "rightLabel": "نوع الأذى",
+    "pairs": [
+      {
+        "l": "اتهامه ﷺ بالسحر والجنون والكذب",
+        "r": "أذى معنوي (نفسي)"
+      },
+      {
+        "l": "مساومته بالمال والملك أو الاشتراك في العبادة",
+        "r": "أذى معنوي (نفسي)"
+      },
+      {
+        "l": "محاولة عقبة بن أبي معيط خنقه أثناء الصلاة",
+        "r": "أذى جسدي"
+      },
+      {
+        "l": "رميه ﷺ بالحجارة في الطائف وإلقاء القاذورات عليه",
+        "r": "أذى جسدي"
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 4 • خلاصة المهمة الأولى",
+    "type": "summary",
+    "stepNo": "12",
+    "obj": "o1",
+    "title": "خلاصة المهمة الأولى",
+    "intro": "تعرّفنا في هذه المهمة حقيقة ثبات النبي ﷺ وأنواع الأذى الذي صبر عليه:",
+    "blocks": [
+      {
+        "h": "مفهوم الثبات",
+        "b": [
+          "هو الاستقامة على الحق، والصمود أمام الفتن والشدائد، وعدم التراجع عن المبادئ مهما عظمت التحديات."
+        ]
+      },
+      {
+        "h": "مظاهر أذى قريش للرسول ﷺ",
+        "b": [
+          "<b>أذى معنوي (نفسي):</b> التكذيب، السخرية والاستهزاء، اتهامه بالسحر والجنون والشعر، المساومة بالمال والزعامة، والمقاطعة الاجتماعية والاقتصادية.",
+          "<b>أذى جسدي:</b> محاولة خنقه أثناء الصلاة، إلقاء القاذورات (سلى الجزور) على ظهره وهو ساجد، ورميه بالحجارة في الطائف."
+        ]
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 4 • المهمة الثانية (2/3)",
+    "type": "section",
+    "stepNo": "13",
+    "obj": "o2",
+    "title": "المهمة الثانية: أسباب وعوامل ثبات الرسول ﷺ",
+    "ayah": "﴿فَاصْبِرْ عَلَيٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ اِ۬لشَّمْسِ وَقَبْلَ اَ۬لْغُرُوبِ ۝٣٩ وَمِنَ اَ۬لَيْلِ فَسَبِّحْهُ وَإِدْبَٰرَ اَ۬لسُّجُودِ﴾",
+    "src": "سورة ق: الآيتان 39-40 (رواية ورش عن نافع)",
+    "note": "أمام شدة أذى قريش، يبرز التساؤل: ما سر هذا الصمود الأسطوري للنبي ﷺ؟ لنتأمل الدعامات الشرعية."
+  },
+  {
+    "phase": "المحطة 4 • المهمة الثانية (الدعامات)",
+    "type": "evidence",
+    "stepNo": "14",
+    "obj": "o2",
+    "title": "دعامات المهمة الثانية: مصادر القوة والثبات",
+    "intro": "اقرأ الآية الكريمة والموقف النبوي الخالد لاستخلاص العوامل التي جعلت النبي ﷺ ثابتاً كالجبال:",
+    "verses": [
+      {
+        "t": "﴿فَاصْبِرْ عَلَيٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ اِ۬لشَّمْسِ وَقَبْلَ اَ۬لْغُرُوبِ ۝٣٩ وَمِنَ اَ۬لَيْلِ فَسَبِّحْهُ وَإِدْبَٰرَ اَ۬لسُّجُودِ﴾",
+        "s": "سورة ق: الآيتان 39-40 (رواية ورش عن نافع)"
+      },
+      {
+        "t": "قال ﷺ لعمه أبي طالب لما ساومته قريش لترك الدعوة: «يا عم، والله لو وضعوا الشمس في يميني والقمر في يساري على أن أترك هذا الأمر حتى يظهره الله أو أهلك فيه ما تركته»",
+        "s": "السيرة النبوية لابن هشام"
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 4 • المهمة الثانية (الاستنباط)",
+    "type": "mcq",
+    "stepNo": "15",
+    "obj": "o2",
+    "title": "الاستعانة بالصبر والذكر والصلاة",
+    "ayah": "﴿فَاصْبِرْ عَلَيٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ اِ۬لشَّمْسِ وَقَبْلَ اَ۬لْغُرُوبِ﴾",
+    "src": "سورة ق: الآية 39",
+    "q": "بماذا أمر الله تعالى نبيه ﷺ في هذه الآية ليستعين به على مواجهة أقوال وأذى المكذبين؟",
+    "options": [
+      {
+        "t": "بالصبر على أذاهم، والمداومة على ذكر الله وتسبيحه والصلاة في أطراف النهار والليل.",
+        "c": true,
+        "fb": "أحسنت! فالصبر والذكر والصلاة هي الزاد الروحي الذي يمدّ القلب بالسكينة والثبات."
+      },
+      {
+        "t": "بالرد على سخريتهم بمثلها ومجادلتهم بالخصومة والغضب.",
+        "c": false,
+        "fb": "تأمّل مطلع الآية: ﴿فَاصْبِرْ عَلَيٰ مَا يَقُولُونَ﴾، لم يأمره بالانتقام أو مجاراتهم في السفه."
+      },
+      {
+        "t": "بالتوقف عن تبليغ الدعوة حتى يهدأ زعماء قريش.",
+        "c": false,
+        "fb": "لم يتوقف النبي ﷺ يوماً عن التبليغ، بل استعان بالتسبيح والصلاة لمواصلة رسالته."
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 4 • المهمة الثانية (الاستنباط)",
+    "type": "mcq",
+    "stepNo": "16",
+    "obj": "o2",
+    "title": "قوة اليقين وسمو الغاية",
+    "intro": "استحضر قول النبي ﷺ لعمه أبي طالب: «والله لو وضعوا الشمس في يميني والقمر في يساري على أن أترك هذا الأمر حتى يظهره الله أو أهلك فيه ما تركته».",
+    "q": "علام يدل هذا القسم النبوي العظيم؟",
+    "options": [
+      {
+        "t": "على قوة إيمانه ويقينه بنصر الله، وسمو غاية رسالته، ورفضه المساومة على الحق مهما كانت الإغراءات.",
+        "c": true,
+        "fb": "ممتاز! لم تكن دعوته طلباً لمال أو جاه، بل أمانة ربانية لإنقاذ البشرية، فكان واثقاً بنصر الله."
+      },
+      {
+        "t": "على رغبته في الحصول على ملك الدنيا وثروات قريش.",
+        "c": false,
+        "fb": "على العكس تماماً؛ لقد رفض كل عروض المال والملك التي قدمتها قريش."
+      },
+      {
+        "t": "على اعتماده على قوته الشخصية فقط دون حاجة إلى عون الله.",
+        "c": false,
+        "fb": "لاحظ قوله ﷺ: «حتى يظهره الله»، مما يدل على كمال توكله ويقينه بنصر الله تعالى."
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 4 • خلاصة المهمة الثانية",
+    "type": "summary",
+    "stepNo": "17",
+    "obj": "o2",
+    "title": "خلاصة المهمة الثانية",
+    "intro": "اجتمعت عوامل إيمانية وروحية وتربوية جعلت رسول الله ﷺ راسخاً كالجبال:",
+    "blocks": [
+      {
+        "h": "أسباب وعوامل ثبات الرسول ﷺ",
+        "b": [
+          "<b>1. قوة الإيمان وطاعة الله المطلقة:</b> وتيقنه التام بنصر الله وحفظه لرسالته.",
+          "<b>2. الاستعانة بالصبر والذكر والصلاة:</b> امتثالاً لأمر الله بالتسبيح في أطراف النهار والليل.",
+          "<b>3. وضوح الغاية وسمو الرسالة:</b> إدراكه لعظمة أمانة التبليغ لإنقاذ البشرية من الضلال.",
+          "<b>4. التأسي بالأنبياء السابقين:</b> استحضار صبر الرسل قبله على تكذيب أقوامهم (كما في سورة ق).",
+          "<b>5. المساندة الأسرية والاجتماعية:</b> دعم زوجته خديجة رضي الله عنها، وعمه أبي طالب، وصحبه الكرام."
+        ]
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 4 • المهمة الثالثة (3/3)",
+    "type": "section",
+    "stepNo": "18",
+    "obj": "o3",
+    "title": "المهمة الثالثة: ثمرات الثبات والاقتداء به ﷺ في حياتنا",
+    "ayah": "﴿يُثَبِّتُ اُ۬للَّهُ اُ۬لذِينَ ءَامَنُواْ بِالْقَوْلِ اِ۬لثَّابِتِ فِے اِ۬لْحَيَوٰةِ اِ۬لدُّنْيَا وَفِے اِ۬لَاخِرَةِ﴾",
+    "src": "سورة إبراهيم: الآية 27 (رواية ورش عن نافع)",
+    "note": "بعد أن عرفنا ثبات النبي ﷺ وأسبابه، لنتعرف ثمار هذا الثبات في الدنيا والآخرة وكيف نقتدي به في حياتنا."
+  },
+  {
+    "phase": "المحطة 4 • المهمة الثالثة (الدعامات)",
+    "type": "evidence",
+    "stepNo": "19",
+    "obj": "o3",
+    "title": "دعامات المهمة الثالثة: ثمار الثبات وقوة المؤمن",
+    "intro": "تأمّل النصوص الشرعية الآتية لاستخلاص ثمرات الثبات ومنهج الاقتداء بالنبي ﷺ:",
+    "verses": [
+      {
+        "t": "﴿يُثَبِّتُ اُ۬للَّهُ اُ۬لذِينَ ءَامَنُواْ بِالْقَوْلِ اِ۬لثَّابِتِ فِے اِ۬لْحَيَوٰةِ اِ۬لدُّنْيَا وَفِے اِ۬لَاخِرَةِۖ وَيُضِلُّ اُ۬للَّهُ اُ۬لظَّٰلِمِينَۖ وَيَفْعَلُ اُ۬للَّهُ مَا يَشَآءُۖ﴾",
+        "s": "سورة إبراهيم: الآية 27 (رواية ورش عن نافع)"
+      },
+      {
+        "t": "قال رسول الله ﷺ: «المؤمن القوي خير وأحب إلى الله من المؤمن الضعيف، وفي كل خير، احرص على ما ينفعك، واستعن بالله ولا تعجز»",
+        "s": "صحيح مسلم"
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 4 • المهمة الثالثة (الاستثمار)",
+    "type": "mcq",
+    "stepNo": "20",
+    "obj": "o3",
+    "title": "ثمرات الثبات في الدنيا والآخرة",
+    "ayah": "﴿يُثَبِّتُ اُ۬للَّهُ اُ۬لذِينَ ءَامَنُواْ بِالْقَوْلِ اِ۬لثَّابِتِ فِے اِ۬لْحَيَوٰةِ اِ۬لدُّنْيَا وَفِے اِ۬لَاخِرَةِ﴾",
+    "src": "سورة إبراهيم: الآية 27",
+    "q": "ما الثمرات التي يجنيها المؤمن الثابت على الحق في الدنيا والآخرة؟",
+    "options": [
+      {
+        "t": "الطمأنينة النفسية وقوة الشخصية ونيل محبة الله في الدنيا، والثبات عند السؤال والفوز بالجنة في الآخرة.",
+        "c": true,
+        "fb": "أحسنت! الثبات يثمر عزة وطمأنينة في الدنيا، وفوزاً برضوان الله والجنة في الآخرة."
+      },
+      {
+        "t": "الثمرات مقتصرة على الآخرة فقط ولا أثر للثبات في نفسية المؤمن في الدنيا.",
+        "c": false,
+        "fb": "تأمّل الآية: ﴿فِے اِ۬لْحَيَوٰةِ اِ۬لدُّنْيَا وَفِے اِ۬لَاخِرَةِ﴾، فالثبات يمنح الطمأنينة والقوة في الدنيا أيضاً."
+      },
+      {
+        "t": "الضعف والاستسلام لرغبات الآخرين إرضاءً لهم.",
+        "c": false,
+        "fb": "تذكّر الحديث النبوي: «المؤمن القوي خير وأحب إلى الله من المؤمن الضعيف»."
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 4 • المهمة الثالثة (التطبيق)",
+    "type": "mcq",
+    "stepNo": "21",
+    "obj": "o3",
+    "title": "الاقتداء بثبات الرسول ﷺ في المحيط المدرسي",
+    "intro": "أرشدنا النبي ﷺ بقوله: «احرص على ما ينفعك، واستعن بالله ولا تعجز».",
+    "q": "كيف يطبق التلميذ هذا التوجيه النبوي في حياته الدراسية (كما في حالة عثمان)؟",
+    "options": [
+      {
+        "t": "يستعين بالله ويجتهد في طلب العلم ويثق بالله عز وجل ولا يستسلم لكلام المحبطين أو المتنمرين.",
+        "c": true,
+        "fb": "أحسنت! الاستعانة بالله والثقة به عز وجل هما مفتاح التغلب على الخجل والتنمر والمثابرة في طلب العلم."
+      },
+      {
+        "t": "يمتنع عن المشاركة في القسم حتى لا يخطئ أمام زملائه.",
+        "c": false,
+        "fb": "الامتناع عن المشاركة عجز واستسلام، والنبي ﷺ ينهانا عن ذلك بقوله: «ولا تعجز»."
+      },
+      {
+        "t": "يردّ على السخرية بالشتم والخصومة داخل الفصل.",
+        "c": false,
+        "fb": "المؤمن القوي يثبت على خلقه الحسن ولا يقابل الإساءة بالإساءة، بل يعتز بدينه وواجبه."
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 4 • خلاصة المهمة الثالثة",
+    "type": "summary",
+    "stepNo": "22",
+    "obj": "o3",
+    "title": "خلاصة المهمة الثالثة",
+    "intro": "يجني المؤمن المقتدي بثبات النبي ﷺ ثماراً عظيمة في حياته ومآله:",
+    "blocks": [
+      {
+        "h": "ثمرات الثبات في الدنيا والآخرة",
+        "b": [
+          "<b>في الدنيا:</b> الطمأنينة النفسية، قوة الشخصية، علو الهمة، ونيل محبة الله وتوفيقه.",
+          "<b>في الآخرة:</b> الثبات عند السؤال، الفوز برضوان الله، ودخول الجنة."
+        ]
+      },
+      {
+        "h": "مجالات الاقتداء به ﷺ",
+        "b": [
+          "الاعتزاز بالقرآن الكريم والدين، وعدم الخوف من سخرية المتنمرين، والمثابرة في طلب العلم وفعل الخيرات بثقة وشجاعة."
+        ]
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 5 • الحصيلة المعرفية وحل المشكلة",
+    "type": "summary",
+    "stepNo": "23",
+    "title": "ملخص الدرس وحل مشكلة عثمان",
+    "intro": "بعد إنجاز المهمات الثلاث، إليك الملخص الجامع للدرس والحل الشرعي التربوي لمشكلة عثمان:",
+    "blocks": [
+      {
+        "h": "مفهوم الثبات ومظاهر أذى قريش",
+        "b": [
+          "<b>الثبات:</b> الاستقامة على الحق والصمود أمام الشدائد دون تراجع.",
+          "<b>أذى قريش:</b> معنوي (التكذيب، السخرية، الاتهام بالجنون، المساومة) وجسدي (الخنق، إلقاء القاذورات، الرمي بالحجارة)."
+        ]
+      },
+      {
+        "h": "أسباب ثباته ﷺ وثمرات الاقتداء به",
+        "b": [
+          "<b>أسباب ثباته ﷺ:</b> قوة الإيمان، الاستعانة بالصبر والذكر والصلاة، التأسي بالأنبياء، وسمو الغاية.",
+          "<b>حل مشكلة عثمان:</b> يتغلب عثمان على خوفه من سخرية زملائه بالاستعانة بالله، والاعتزاز بتلاوة القرآن الكريم بشجاعة، اقتداءً بثبات الرسول ﷺ الذي لم تثنِه سخرية قريش عن تبليغ رسالته."
+        ]
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 6 • تقييم المواقف واستخلاص القيم",
+    "type": "open",
+    "stepNo": "24",
+    "obj": "o3",
+    "title": "تقييم موقف عثمان وتقديم النصيحة",
+    "intro": "استثمر ما تعلّمته في الدرس لإصدار حكم قيمي معلل على موقف عثمان:",
+    "q": "ما رأيك في موقف عثمان حين امتنع عن تلاوة القرآن خوفاً من تنمر زملائه؟ علّل جوابك وقدّم له نصيحة مناسبة.",
+    "minWords": 10,
+    "placeholder": "اكتب رأيك (أوافق / أعارض) مع التعليل والنصيحة لعثمان (10 كلمات على الأقل)...",
+    "hint": "استحضر اقتداء المسلم بثبات النبي ﷺ أمام سخرية قريش، وضرورة الاعتزاز بالقرآن الكريم.",
+    "model": "أعارض موقف عثمان في امتناعه عن تلاوة القرآن خوفاً من تنمر زملائه؛ لأن المسلم يقتدي بثبات الرسول ﷺ الذي واجه سخرية قريش وأذاها بصبر وشجاعة وثقة بالله. وأنصح عثمان بالاعتزاز بكتاب الله، والاستعانة بالله، وعدم الالتفات للمستهزئين، كما أنصح زملاءه باحترام كلام الله وترك السخرية المنهي عنها شرعاً."
+  },
+  {
+    "phase": "المحطة 7 • التقويم الإجمالي (1/2)",
+    "type": "matching",
+    "stepNo": "25",
+    "title": "ربط الدعامات والمواقف بالقيم الدالة عليها",
+    "intro": "صل كل دعامة شرعية أو موقف نبوي بالقيمة أو العامل الذي يدل عليه:",
+    "leftLabel": "الدعامة أو الموقف",
+    "rightLabel": "القيمة أو العامل الدال",
+    "pairs": [
+      {
+        "l": "﴿كَّذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٖ...﴾ (سورة ق)",
+        "r": "التأسي بصبر الأنبياء السابقين"
+      },
+      {
+        "l": "﴿وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ اِ۬لشَّمْسِ...﴾",
+        "r": "الاستعانة بالذكر والصلاة"
+      },
+      {
+        "l": "رفضه ﷺ عروض المال والملك من قريش",
+        "r": "رفض المساومة على المبادئ"
+      },
+      {
+        "l": "«المؤمن القوي خير وأحب إلى الله...»",
+        "r": "الشجاعة وعدم العجز"
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 7 • التقويم الإجمالي (2/2)",
+    "type": "open",
+    "stepNo": "26",
+    "title": "وضعية تقويمية: رسالة تثبيت لزميلك",
+    "intro": "اختبر قدرتك على توظيف مكتسبات الدرس في معالجة موقف واقعي جديد:",
+    "q": "تعرّض زميلك في القسم للسخرية بسبب التزامه بأداء الصلاة في وقتها وحرصه على الأخلاق الفاضلة، ففكر في التراجع عن ذلك. اكتب له رسالة تربوية تقنعه فيها بالثبات، مستشهداً بموقف من سيرة الرسول ﷺ وبمعنى آية من سورة «ق».",
+    "minWords": 12,
+    "placeholder": "اكتب رسالتك التوجيهية لزميلك مستشهداً بالسيرة وبآية من سورة ق (12 كلمة على الأقل)...",
+    "hint": "ذكّره بصبر النبي ﷺ على استهزاء قريش في مكة أو الطائف، وبأمر الله له في سورة «ق» بالصبر والتسبيح.",
+    "model": "أخي العزيز، لا تحزن من سخرية بعض الزملاء ولا تتراجع عن صلاتك وأخلاقك الفاضلة؛ فقد واجه نبينا محمد ﷺ استهزاء قريش واتهامهم له بالجنون والسحر، فصبر وثبت ولم يتنازل عن دينه. وتذكّر قول الله تعالى في سورة «ق»: ﴿فَاصْبِرْ عَلَيٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ اِ۬لشَّمْسِ وَقَبْلَ اَ۬لْغُرُوبِ﴾؛ فاستعن بالله واعتزّ بطاعته، فإن الثبات على الحق عزٌّ في الدنيا وفوزٌ بالجنة في الآخرة."
+  },
+  {
+    "phase": "المحطة 7 • المراجعة السريعة",
+    "type": "flashcards",
+    "stepNo": "27",
+    "title": "بطاقات التذكر التفاعلية",
+    "intro": "انقر على كل بطاقة لقلبها ومراجعة أهم خلاصات الدرس وقيمه قبل الختام:",
+    "cards": [
+      {
+        "q": "ما مفهوم الثبات في الإسلام؟",
+        "a": "هو الاستقامة على الحق، والصمود أمام الفتن والشدائد، وعدم التراجع عن المبادئ مهما عظمت التحديات."
+      },
+      {
+        "q": "ما أنواع الأذى الذي تعرض له الرسول ﷺ؟",
+        "a": "1. أذى معنوي: التكذيب، السخرية، الاتهام بالسحر والجنون، والمساومة.\n2. أذى جسدي: محاولة الخنق عند الكعبة، إلقاء القاذورات، والرمي بالحجارة في الطائف."
+      },
+      {
+        "q": "اذكر ثلاثة من أسباب ثبات الرسول ﷺ.",
+        "a": "قوة الإيمان واليقين بنصر الله، الاستعانة بالصبر والذكر والصلاة، التأسي بالأنبياء السابقين، وسمو الغاية."
+      },
+      {
+        "q": "ما ثمرات الثبات في الدنيا والآخرة؟",
+        "a": "في الدنيا: الطمأنينة النفسية وقوة الشخصية ونيل محبة الله.\nفي الآخرة: الثبات عند السؤال، الفوز برضوان الله، ودخول الجنة."
+      },
+      {
+        "q": "ما العلاقة بين هذا الدرس والدرس الموالي (الطهارة)؟",
+        "a": "استعان النبي ﷺ بالصبر والصلاة للثبات في وجه المحن، والطهارة هي مفتاح الصلاة وشرط صحتها وتطهر ظاهر المسلم وباطنه."
+      }
+    ]
+  },
+  {
+    "phase": "المحطة 7 • الختام والتلميح للدرس الموالي",
+    "type": "end",
+    "title": "أحسنت! أتممتَ درس «ثبات الرسول ﷺ»"
+  }
+];
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var stage = document.getElementById('stage');
+  var progFill = document.getElementById('progFill');
+  var progLabel = document.getElementById('progLabel');
+  var progCount = document.getElementById('progCount');
+  var objChips = document.getElementById('objChips');
+  var objList = document.getElementById('objList');
+  var objBtn = document.getElementById('objBtn');
+  var objModal = document.getElementById('objModal');
+
+  var current = 0;
+  var completedSteps = {};
+  var objProgress = {o1:false,o2:false,o3:false};
+
+  function renderObjectives(){
+    objChips.innerHTML='';
+    objList.innerHTML='';
+    OBJECTIVES.forEach(function(o,i){
+      var chip=document.createElement('button');
+      chip.type='button';
+      chip.className='obj-chip'+(objProgress[o.id]?' done':'');
+      chip.innerHTML='<span class="num">'+(i+1)+'</span><span>'+(o.short||o.text.slice(0,26)+'...')+'</span>';
+      chip.addEventListener('click',openModal);
+      objChips.appendChild(chip);
+
+      var item=document.createElement('div');
+      item.className='obj-item'+(objProgress[o.id]?' done':'');
+      item.innerHTML='<span class="num">'+(i+1)+'</span><span>'+o.text+'</span>';
+      objList.appendChild(item);
+    });
+  }
+  function openModal(){objModal.classList.add('show');}
+  function closeModal(){objModal.classList.remove('show');}
+  objBtn.addEventListener('click',openModal);
+  objModal.querySelector('.modal-close').addEventListener('click',closeModal);
+  objModal.addEventListener('click',function(e){if(e.target===objModal)closeModal();});
+
+  function updateProgress(){
+    var done=0;for(var k in completedSteps)done++;
+    var pct=Math.round((done/STEPS.length)*100);
+    progFill.style.width=pct+'%';
+    progCount.textContent=pct+'%';
+    progLabel.textContent='المحطة '+(current+1)+' من '+STEPS.length;
+    var chips=objChips.querySelectorAll('.obj-chip');
+    chips.forEach(function(c){c.classList.remove('active');});
+    var step=STEPS[current];
+    if(step&&step.obj){
+      var idx=OBJECTIVES.findIndex(function(o){return o.id===step.obj;});
+      if(idx>=0&&chips[idx])chips[idx].classList.add('active');
+    }
+  }
+  function markDone(i){completedSteps[i]=true;}
+  function maybeLightObjective(step){if(step&&step.obj)objProgress[step.obj]=true;}
+
+  function go(n){
+    if(n<0)n=0;if(n>=STEPS.length)n=STEPS.length-1;
+    current=n;
+    renderStep();
+    window.scrollTo({top:0,behavior:'smooth'});
+    updateProgress();
+    renderObjectives();
+  }
+  function next(){
+    maybeLightObjective(STEPS[current]);
+    markDone(current);
+    if(current<STEPS.length-1){go(current+1);}else{go(current);}
+  }
+  function prev(){if(current>0)go(current-1);}
+
+  function el(tag,cls,html){
+    var d=document.createElement(tag);if(cls)d.className=cls;if(html!=null)d.innerHTML=html;return d;
+  }
+  function navBlock(opts){
+    opts=opts||{};
+    var w=el('div','actions');
+    var prevB=el('button','btn btn-soft','→ السابق');
+    prevB.type='button';
+    prevB.disabled=current===0;
+    prevB.addEventListener('click',prev);
+    var nextB=el('button','btn '+(opts.gold?'btn-gold':'btn-primary'),(opts.label||'التالي')+' ←');
+    nextB.type='button';
+    if(opts.disabled)nextB.disabled=true;
+    nextB.addEventListener('click',function(){if(opts.onNext)opts.onNext();else next();});
+    w.appendChild(prevB);w.appendChild(nextB);
+    return w;
+  }
+  function phasePill(step){return el('div','phase-pill','<span class="dot"></span>'+step.phase);}
+  function cardHead(step){
+    var w=el('div','card-head');
+    if(step.stepNo){w.appendChild(el('div','step-no',step.stepNo));}
+    w.appendChild(el('h2','card-title',step.title));
+    return w;
+  }
+  function ayahBlock(text,src){
+    var v=el('div','verse',text);
+    if(src){v.appendChild(el('span','src',src));}
+    return v;
+  }
+
+  function renderStep(){
+    var step=STEPS[current];
+    stage.innerHTML='';
+    var card=el('div','card');
+    card.appendChild(phasePill(step));
+    switch(step.type){
+      case 'cover': renderCover(card,step); break;
+      case 'mcq': renderMcq(card,step); break;
+      case 'situation': renderSituation(card,step); break;
+      case 'objectives': renderObjectivesScreen(card,step); break;
+      case 'section': renderSection(card,step); break;
+      case 'evidence': renderEvidence(card,step); break;
+      case 'matching': renderMatching(card,step); break;
+      case 'summary': renderSummary(card,step); break;
+      case 'open': renderOpen(card,step); break;
+      case 'flashcards': renderFlashcards(card,step); break;
+      case 'end': renderEnd(card,step); break;
+    }
+    stage.appendChild(card);
+  }
+
+  function renderCover(card,step){
+    var c=step.content;
+    card.appendChild(el('div','','<div style="text-align:center;padding:1rem 0">'+
+      '<div style="font-size:1.5rem;color:var(--gold);margin-bottom:.4rem">✦ ★ ★ ✦</div>'+
+      '<div style="font-family:\'Amiri Quran\',serif;font-size:1.2rem;color:var(--ink-soft);margin-bottom:.3rem">بِسْمِ اللهِ الرَّحْمَٰنِ الرَّحِيمِ</div>'+
+      '<h1 style="font-size:clamp(2rem,6vw,3rem);color:var(--brand-d);margin:.3rem 0;line-height:1.3">'+step.title+'</h1>'+
+      '<div style="color:var(--ink-soft);font-size:1.05rem;margin-bottom:.6rem">'+c.madkhal+'</div>'+
+      '<div class="callout-q">'+c.ayah+'</div>'+
+      '<div style="color:var(--ink-soft);font-weight:700;margin-top:.3rem">'+c.src+'</div>'+
+      '<div style="margin-top:1rem;color:var(--ink);font-weight:600">'+c.info+'</div>'+
+    '</div>'));
+    card.appendChild(el('div','tip','<b>كيف أشتغل؟</b> تنقّل بين محطات الدرس بالزر «التالي» في الأسفل. كل نشاطٍ تفاعلي يظهر وحده رفقة دعاماته، وأجب عنه قبل الانتقال حتى لا تتشتَّت.'));
+    card.appendChild(navBlock());
+  }
+
+  // MCQ: Keep ALL previous wrong answers visible & marked without deleting them!
+  function shuffleArr(a){var arr=a.slice();for(var i=arr.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=arr[i];arr[i]=arr[j];arr[j]=t;}return arr;}
+  function renderMcq(card,step){
+    card.appendChild(cardHead(step));
+    if(step.intro)card.appendChild(el('p','lead',step.intro));
+    if(step.ayah){card.appendChild(ayahBlock(step.ayah,step.src));}
+    if(step.q)card.appendChild(el('div','q',step.q));
+    var opts=el('div','options');
+    var answered=false;
+    var order=shuffleArr(step.options);
+    order.forEach(function(o,i){
+      var b=el('button','opt','<span class="key">'+String.fromCharCode(1633+i)+'</span><span>'+o.t+'</span><span class="mark"></span>');
+      b.type='button';
+      b.addEventListener('click',function(){
+        if(answered || b.classList.contains('wrong'))return;
+        if(o.c){
+          b.classList.add('correct');
+          b.querySelector('.mark').textContent='✓';
+          answered=true;
+          Array.prototype.forEach.call(opts.querySelectorAll('.opt'),function(x){x.classList.add('disabled');});
+          showFb(o.fb,true);
+          var nb=card.querySelector('.btn-primary,.btn-gold');if(nb)nb.disabled=false;
+          markDone(current);
+        }else{
+          // Keep wrong option visible and marked so the student learns from prior choices
+          b.classList.add('wrong');
+          b.querySelector('.mark').textContent='✗';
+          showFb(o.fb || 'ليست هذه الإجابة. تأمَّل الدعامة الشرعية جيداً ثم جرّب خياراً آخر.',false);
+        }
+      });
+      opts.appendChild(b);
+    });
+    card.appendChild(opts);
+    var fb=el('div','feedback');card.appendChild(fb);
+    function showFb(msg,ok){
+      fb.className='feedback show '+(ok?'ok':'no');
+      fb.innerHTML=(ok?'✓ ':'✗ ')+msg;
+    }
+    card.appendChild(navBlock({disabled:true,label:'التالي'}));
+  }
+
+  function renderSituation(card,step){
+    card.appendChild(cardHead(step));
+    card.appendChild(el('p','lead',step.text));
+    if(step.ayah)card.appendChild(ayahBlock(step.ayah,step.src));
+    var dlg=el('div','dialog');
+    step.dialog.forEach(function(d){
+      dlg.appendChild(el('div','bubble '+d.cls,'<div class="who">'+d.who+':</div>'+d.t));
+    });
+    card.appendChild(dlg);
+    if(step.end)card.appendChild(el('p','note',step.end));
+    card.appendChild(navBlock({label:'تحليل الوضعية'}));
+  }
+
+  function renderObjectivesScreen(card,step){
+    card.appendChild(cardHead(step));
+    card.appendChild(el('p','lead',step.intro));
+    OBJECTIVES.forEach(function(o,i){
+      card.appendChild(el('div','highlight-box','<h4>الهدف '+(i+1)+'</h4><div>'+o.text+'</div>'));
+    });
+    card.appendChild(el('div','subhead','المهمات الرئيسة'));
+    var ul=el('ul','clean');
+    step.tasks.forEach(function(t){ul.appendChild(el('li','',t));});
+    card.appendChild(ul);
+    card.appendChild(navBlock({label:'لنبدأ المهمة الأولى'}));
+  }
+
+  function renderSection(card,step){
+    card.appendChild(cardHead(step));
+    if(step.ayah)card.appendChild(ayahBlock(step.ayah,step.src));
+    if(step.note)card.appendChild(el('div','note',step.note));
+    card.appendChild(navBlock({label:'ابدأ المهمة'}));
+  }
+
+  function renderEvidence(card,step){
+    card.appendChild(cardHead(step));
+    if(step.intro)card.appendChild(el('p','lead',step.intro));
+    step.verses.forEach(function(v,i){
+      var wrap=el('div','highlight-box','<h4>الدعامة '+(i+1)+'</h4>');
+      wrap.appendChild(ayahBlock(v.t,v.s));
+      card.appendChild(wrap);
+    });
+    card.appendChild(el('div','tip','تأمَّل هذه الدعامات الشرعية جيداً قبل الإجابة عن الأسئلة التالية.'));
+    card.appendChild(navBlock({label:'ابدأ الأسئلة'}));
+  }
+
+  function renderMatching(card,step){
+    card.appendChild(cardHead(step));
+    if(step.intro)card.appendChild(el('p','lead',step.intro));
+    var pairs=step.pairs.slice();
+    var rights=pairs.map(function(p){return p;}).sort(function(){return Math.random()-0.5;});
+    var matchState={matched:0,total:pairs.length};
+
+    var status=el('div','match-status','اختر عنصراً من كل عمود.');
+    var progress=el('div','match-progress');
+    for(var k=0;k<pairs.length;k++){progress.appendChild(el('span','pip'));}
+    var grid=el('div','match');
+    var leftCol=el('div','match-col');leftCol.appendChild(el('h5','',step.leftLabel||'العنصر'));
+    var rightCol=el('div','match-col');rightCol.appendChild(el('h5','',step.rightLabel||'المقابل'));
+
+    pairs.forEach(function(p){
+      var m=el('div','mcard left',p.l);m.dataset.val=p.l;m.dataset.side='left';
+      leftCol.appendChild(m);
+    });
+    rights.forEach(function(p){
+      var m=el('div','mcard right',p.r);m.dataset.val=p.l;m.dataset.side='right';
+      rightCol.appendChild(m);
+    });
+
+    grid.appendChild(leftCol);grid.appendChild(rightCol);
+    card.appendChild(grid);
+    card.appendChild(status);card.appendChild(progress);
+
+    function clickHandler(e){
+      var m=e.currentTarget;
+      if(m.classList.contains('matched'))return;
+      var side=m.dataset.side;
+      grid.querySelectorAll('.mcard.'+side+'.sel').forEach(function(x){x.classList.remove('sel');});
+      m.classList.add('sel');
+      var lSel=grid.querySelector('.mcard.left.sel');
+      var rSel=grid.querySelector('.mcard.right.sel');
+      if(lSel&&rSel){
+        if(lSel.dataset.val===rSel.dataset.val){
+          lSel.classList.remove('sel');lSel.classList.add('matched');
+          rSel.classList.remove('sel');rSel.classList.add('matched');
+          matchState.matched++;
+          progress.children[matchState.matched-1].classList.add('on');
+          status.textContent='✓ إجابة صحيحة! ('+matchState.matched+'/'+matchState.total+')';
+          status.style.color='var(--ok)';
+          if(matchState.matched===matchState.total){
+            status.textContent='أحسنت! أكملتَ المطابقة جميعها.';
+            markDone(current);
+            var nb=card.querySelector('.btn-primary,.btn-gold');if(nb)nb.disabled=false;
+          }
+        }else{
+          lSel.classList.add('shake');rSel.classList.add('shake');
+          status.textContent='✗ غير مطابق، حاول مرة أخرى.';
+          status.style.color='var(--danger)';
+          var ls=lSel,rs=rSel;
+          setTimeout(function(){ls.classList.remove('sel','shake');rs.classList.remove('sel','shake');},450);
+        }
+      }
+    }
+    grid.querySelectorAll('.mcard').forEach(function(m){m.addEventListener('click',clickHandler);});
+    card.appendChild(navBlock({disabled:true,label:'التالي'}));
+  }
+
+  function renderSummary(card,step){
+    card.appendChild(cardHead(step));
+    if(step.intro)card.appendChild(el('p','note','<b>استنتاج:</b> '+step.intro));
+    step.blocks.forEach(function(bl){
+      var box=el('div','highlight-box');
+      box.appendChild(el('h4','',bl.h));
+      bl.b.forEach(function(line){box.appendChild(el('p','',line));});
+      card.appendChild(box);
+    });
+    card.appendChild(navBlock({label:'التالي'}));
+  }
+
+  // Open question: Require student's first attempt before unlocking model answer!
+  function renderOpen(card,step){
+    card.appendChild(cardHead(step));
+    if(step.intro)card.appendChild(el('p','lead',step.intro));
+    if(step.ayah)card.appendChild(ayahBlock(step.ayah,step.src));
+    if(step.q)card.appendChild(el('div','q',step.q));
+    var box=el('div','open-q');
+    var ta=document.createElement('textarea');
+    ta.placeholder=step.placeholder||'اكتب إجابتك الخاصة هنا أولاً لتفعيل زر عرض الإجابة النموذجية…';
+    box.appendChild(ta);
+    var note=el('div','feedback');note.style.display='none';box.appendChild(note);
+    var model=el('div','model');
+    model.innerHTML='<b>الإجابة النموذجية:</b><br>'+step.model;
+    box.appendChild(model);
+    var showB=el('button','btn btn-gold','عرض الإجابة النموذجية');
+    showB.type='button';
+    var MIN_WORDS=step.minWords||8;
+    function tryShow(){
+      var v=(ta.value||'').trim();
+      var wc=v.split(/\s+/).filter(function(x){return x.length>0;}).length;
+      if(v.length<15 || wc<MIN_WORDS){
+        note.className='feedback show no';
+        note.style.display='block';
+        note.innerHTML='✗ يلزم كتابة محاولتك أولاً (لا أقل من '+MIN_WORDS+' كلمات تقريباً) قبل عرض الإجابة النموذجية.';
+        ta.focus();
+        return;
+      }
+      model.classList.add('show');
+      showB.style.display='none';
+      note.style.display='none';
+      ta.disabled=true;
+      markDone(current);
+      var nb=card.querySelector('.btn-primary');if(nb)nb.disabled=false;
+    }
+    showB.addEventListener('click',tryShow);
+    box.appendChild(showB);
+    var hint=el('div','tip','<b>تلميح:</b> '+(step.hint||'اكتب فكرتك الخاصة بأسلوبك أولاً ثم قارنها بالإجابة النموذجية.'));
+    box.appendChild(hint);
+    card.appendChild(box);
+    card.appendChild(navBlock({disabled:true,label:'التالي'}));
+  }
+
+  function renderFlashcards(card,step){
+    card.appendChild(cardHead(step));
+    if(step.intro)card.appendChild(el('p','lead',step.intro));
+    var idx=0;
+    var counter=el('div','flash-counter','');
+    var flash=el('div','flash','');
+    var fc=el('div','flashcard','');
+    var inner=el('div','inner','');
+    var front=el('div','face front','<div class="label">سؤال</div><div class="txt"></div>');
+    var back=el('div','face back','<div class="label">الجواب</div><div class="txt"></div>');
+    inner.appendChild(front);inner.appendChild(back);fc.appendChild(inner);flash.appendChild(fc);
+    var nav=el('div','flash-nav','');
+    var prevB=el('button','btn btn-soft','→ السابق');prevB.type='button';
+    var nextB=el('button','btn btn-soft','التالي ←');nextB.type='button';
+    nav.appendChild(prevB);nav.appendChild(counter);nav.appendChild(nextB);
+    flash.appendChild(nav);
+    card.appendChild(flash);
+
+    function show(){
+      var c=step.cards[idx];
+      front.querySelector('.txt').textContent=c.q;
+      back.querySelector('.txt').textContent=c.a;
+      counter.textContent=(idx+1)+' / '+step.cards.length;
+      fc.classList.remove('flipped');
+    }
+    fc.addEventListener('click',function(){fc.classList.toggle('flipped');});
+    prevB.addEventListener('click',function(){idx=(idx-1+step.cards.length)%step.cards.length;show();});
+    nextB.addEventListener('click',function(){
+      idx=(idx+1)%step.cards.length;show();
+      if(idx===0){markDone(current);}
+    });
+    show();
+    card.appendChild(navBlock({label:'إنهاء الدرس'}));
+  }
+
+  function renderEnd(card,step){
+    card.style.textAlign='center';
+    var w=el('div','end');
+    w.appendChild(el('div','star','⭐'));
+    w.appendChild(el('h2','',step.title));
+    w.appendChild(el('p','','لقد أنهيتَ جميع محطات الدرس التفاعلي الذاتي بنجاح. نسأل الله أن ينفعك بما تعلّمت.'));
+    var ob=el('div','highlight-box','<h4>تذكير بأهداف الدرس</h4>');
+    var ul=el('ul','clean');
+    OBJECTIVES.forEach(function(o){ul.appendChild(el('li','',o.text));});
+    ob.appendChild(ul);w.appendChild(ob);
+    w.appendChild(el('p','tip','<b>تمهيد للدرس الموالي (الطهارة: أنواعها ومقاصدها):</b> رأينا كيف استعان النبي ﷺ بالصبر والتسبيح والصلاة للثبات في وجه المحن؛ امتثالاً لقوله عز وجل ﴿وَاسْتَعِينُواْ بِالصَّبْرِ وَالصَّلَوٰةِ﴾ [البقرة: 45]، فما هي <b>الطهارة</b> التي تُعد مفتاحاً للصلاة، وما أنواعها ومقاصدها؟'));
+    var restart=el('button','btn btn-gold btn-block','إعادة الدرس من البداية');
+    restart.type='button';
+    restart.addEventListener('click',function(){
+      completedSteps={};objProgress={o1:false,o2:false,o3:false};go(0);
+    });
+    w.appendChild(restart);
+    card.appendChild(w);
+    objProgress.o1=true;objProgress.o2=true;objProgress.o3=true;
+    renderObjectives();
+  }
+
+  renderObjectives();
+  go(0);
+
+  document.addEventListener('keydown',function(e){
+    if(objModal.classList.contains('show')){if(e.key==='Escape')closeModal();return;}
+    var tag=(e.target.tagName||'').toLowerCase();
+    if(tag==='textarea'||tag==='input')return;
+    if(e.key==='ArrowLeft'){next();}
+    if(e.key==='ArrowRight'){prev();}
+  });
+})();
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // ===== إعدادات الربط التلقائي مع Google Forms =====
+  var FORM_CONFIG = {
+    actionUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSd_EUG5DQqUq1WeKaexa_66KFQzz75pgcQV11iph6-d9aS0WQ/formResponse',
+    entries: {
+      massar: 'entry.2019384791',
+      name: 'entry.140740128',
+      group: 'entry.124213269',
+      lesson: 'entry.564145403',
+      score: 'entry.1624658256',
+      duration: 'entry.471467150',
+      report: 'entry.1217301709',
+      essays: 'entry.1200708384'
+    },
+    lessonTitle: 'ثبات الرسول صلى الله عليه وسلم (الأولى إعدادي)'
+  };
+
+  // ===== قاعدة بيانات التلاميذ المشفرة بـ SHA-256 =====
+  var ROSTER_MAP = {
+  "3012710ab7e737d49658e0a80f06cf6bc314eca8bc5728a0894436572508757e": {
+    "n": "سليمان استيت",
+    "c": "1/8"
+  },
+  "b6eeb74c204fd350b879dd3c52f075acef2f1f4ab225dbf3092a71aa47ac2ddf": {
+    "n": "أيمن يونس",
+    "c": "1/8"
+  },
+  "f606e99784c22cfac5434d90d0349a0e90deaedc0baefe462e302caa42f57762": {
+    "n": "حسام بوعكاد",
+    "c": "1/8"
+  },
+  "886d2f666531ed3c7a0c201316d7c663d2ed858ce49a3c19b09f9a04933ad4af": {
+    "n": "فرح بشري",
+    "c": "1/8"
+  },
+  "66db0e8e8264f79f885451ed7e265267553544506c7fbc84f6df4132811047f1": {
+    "n": "مروة شاعر",
+    "c": "1/8"
+  },
+  "3ffbb8baac29e2f00946ad8115f42f4ce96c5d82f2c98c1b4657cf7a2bf5d8f2": {
+    "n": "ياسمين زروال",
+    "c": "1/8"
+  },
+  "d9ecd0fdf6ecafdad72a6eec2c67b3cbede9ab8ed5503e2551a3a8f19e9eb365": {
+    "n": "بلال العريشي",
+    "c": "1/8"
+  },
+  "72f7b82ce031bc480e3ecffb2d36dcf0dd84d42ccca8a08c92c2a5ff0944b074": {
+    "n": "صفاء البحيري",
+    "c": "1/8"
+  },
+  "8216e4c415eddb3cfb77fb59613c6040e96ca61363fa0727e6d1f31aa09052b2": {
+    "n": "حياة بنويسة",
+    "c": "1/8"
+  },
+  "973a19fc661386cd6505ca20d601823ae251deba1c77629275a23db21409c207": {
+    "n": "فاطمة الزهراء امزيوق",
+    "c": "1/8"
+  },
+  "20055ba21f5c0b55dbde1a705865037506740d47464a6d794a374553ce6614ac": {
+    "n": "عثمان الحسناوي",
+    "c": "1/8"
+  },
+  "841aa2e00c46c00e012df0385d1acb3bb87986b36eb214d7cded0e55a60af2a9": {
+    "n": "سعيد صدقي",
+    "c": "1/8"
+  },
+  "a126651f51c35fe032e605967677efa46e75af6d43066943d7537ff5c9795fbc": {
+    "n": "نعمة لبريدي",
+    "c": "1/8"
+  },
+  "322cfa3694c1e62ad2497da5603a10d6b4d97af9609f9b00f634ec3d5dc3f51b": {
+    "n": "هبة الترابي",
+    "c": "1/8"
+  },
+  "c77ab93a5747de822eee7bf91f0b985a54ba99cbfffeede5ab4053f6d0e48092": {
+    "n": "محمد نعيم",
+    "c": "1/8"
+  },
+  "d6ebfa3ff65251925b3e3603ff283257227bfae45e75103027294bff5a109354": {
+    "n": "سعد الجبراني",
+    "c": "1/8"
+  },
+  "4dc237beec81ff07bc479c00268bd253731773b7e974e31a584d0f4424d0c688": {
+    "n": "جواد الهيلع",
+    "c": "1/8"
+  },
+  "ed96226dc904070da1f7f4d3923e9297e3daa6a83cb7bac229bc4c1708dccdf6": {
+    "n": "سلمى سدراوي",
+    "c": "1/8"
+  },
+  "c01466863775c858de9ffc6092f56d66236459b05470cb06a29e1e7ae6e9d49c": {
+    "n": "هارون الجراجري",
+    "c": "1/8"
+  },
+  "b462f699ba99f3b6635c198f07a86444057bfb756e217bfc77f77083653d318f": {
+    "n": "ادم خيدري",
+    "c": "1/8"
+  },
+  "fed46ea4fbda75de1d533b5acfc49f466c4c997a4b602b1cf67aec1fc69e06d6": {
+    "n": "سيف الدين العماري",
+    "c": "1/8"
+  },
+  "3c5b5aa80a2be69a9904f39e08ac540890e3cb0f4507a9037ffcda00160db2fa": {
+    "n": "عز الدين النويقات",
+    "c": "1/8"
+  },
+  "e821601158ef5a5f53e8dbeab0e78e6041deeb1fa072870cc06db23537a6eb60": {
+    "n": "ياسين بلعيد",
+    "c": "1/8"
+  },
+  "425eff2dcfc470c2bb61550a75f203fe2b0eca326956cdc06213cc271395794f": {
+    "n": "هداية ايت الطاهر",
+    "c": "1/8"
+  },
+  "36a6b9ff3535da7329fbffacd5e97210727efe571b8ba538c86d0d081778e4e3": {
+    "n": "صفاء حسناوي",
+    "c": "1/8"
+  },
+  "1a5293ef6287a4cde766cef00848a8c9a34e69fb292dd3171881a759f2f5f1c1": {
+    "n": "ايهاب الراشدي",
+    "c": "1/8"
+  },
+  "ff6506c3014445684655c13b89aa6e579591e9dd854dfbbc734a0b3d81427b63": {
+    "n": "ضحى الناصري",
+    "c": "1/8"
+  },
+  "8ab7cb43414c4289e0bc3cfc7578b8bd757381e5f35d46cd548fd66292cac63a": {
+    "n": "محمد امين جباحي",
+    "c": "1/8"
+  },
+  "8ef617a565e68f4ab20c9981114e9ec233230d2676d5a65d26ee3d450b4edd89": {
+    "n": "آدم عريش",
+    "c": "1/8"
+  },
+  "847d57c9d6604a8a6f21babd0c8830916708fd6a8f642ead39cacee6fca2e7ac": {
+    "n": "وصال ذاكر",
+    "c": "1/8"
+  },
+  "3f02c3e7afaf29a6c63305f05093e3934c37e7b2dea8e86b3bd1f2a4c1f32f6a": {
+    "n": "جاد ادهمو",
+    "c": "1/8"
+  },
+  "7dca72d4d69e8f9f2a9078f6fca106af8d8704cde763e6eccad090ba3c668453": {
+    "n": "آدام فريحة",
+    "c": "1/8"
+  },
+  "020d40c84451ef65e063d80763398c8260e476d2a6fdfaae5be29c03ef9bb0aa": {
+    "n": "عبد الاله الريكات",
+    "c": "1/8"
+  },
+  "bf51b258d18689a82e3932360d1acd5503393139a20c5ff2ef6632898d054b06": {
+    "n": "هداية قويدر",
+    "c": "1/8"
+  },
+  "cd8e9c8f3622ba5071f598cec4571eea9618ad9d1bfd935370fbeee263c56f62": {
+    "n": "مراد الرباح",
+    "c": "1/8"
+  },
+  "e84f0174d019d4acccdcb2a4e9e07851707955113d4892f082770d93adb2ebf2": {
+    "n": "ماجدة العبودي",
+    "c": "1/8"
+  },
+  "14e6f5ac1cb5e64b12ffc1f4d18b0365db9c186f3bc36e68b35ad008573311a7": {
+    "n": "أروى إنيسل",
+    "c": "1/9"
+  },
+  "f93dc1d4a818e2940bc8c42bdada7561ccaa40c85384b408a3c0b594f2428fd1": {
+    "n": "مروان الكيماخ",
+    "c": "1/9"
+  },
+  "4557570df33d0d7a0017944d3693fe458aeadf9b8887ad8c29836445aeed42d4": {
+    "n": "ريان الكيماخ",
+    "c": "1/9"
+  },
+  "dc4e96dc055c305632662d11f9765e4abbeb91c5dd00314f2d12ea9c5c481292": {
+    "n": "أنس كحيليش",
+    "c": "1/9"
+  },
+  "f52b2d47d2155cc5763998ff9f62b8f708f9d3b7d33746d6231f1548c3d3f035": {
+    "n": "حفصة عمران",
+    "c": "1/9"
+  },
+  "d2fddeed7b3ef4cf29a814b8489f34540c1b6e758673ea39fe4b802637925db1": {
+    "n": "محمد لقديم",
+    "c": "1/9"
+  },
+  "060b8bf1a1479be26e6ed37b4010088916a84088f88b522fd0ad7bef4d2cce4f": {
+    "n": "وئام صباحي",
+    "c": "1/9"
+  },
+  "56f19132b018620a405fc36d2ca607db62c417d21918559ee667a85e1bb993eb": {
+    "n": "آدم عبدالواحد",
+    "c": "1/9"
+  },
+  "24b5e7cc2eedb8df997d6fa89122d1786a410793ae8be9eb61d060aca1461520": {
+    "n": "زكرياء اجديدي",
+    "c": "1/9"
+  },
+  "47369121787eaf0e44c566a3607d5bc704c315904f4cc7563737434c98e515b8": {
+    "n": "سيف الدين غياتي",
+    "c": "1/9"
+  },
+  "1451a2945cee860de86c89f78b9544db6b20e21128306c8eba6d8d69b57522a0": {
+    "n": "زكرياء وضيح",
+    "c": "1/9"
+  },
+  "464add38b828cca8142bd77eab5fbe63d429c5e03cfa976839d38b38f3cd1750": {
+    "n": "رضى يعقوبي",
+    "c": "1/9"
+  },
+  "1742494390b2c8bbd6913ca8590a8694b13b1d6bca05dc15496f2834d4352552": {
+    "n": "يونس ساقي",
+    "c": "1/9"
+  },
+  "473b08e6f8f2af9172ed9ad854dbc68ca65f596280ca981344c05b07db379660": {
+    "n": "ريم الزياني",
+    "c": "1/9"
+  },
+  "a1012dc725e91514745e36f06660b16e85a4d114c40fe40f42d13ca5dc1de07f": {
+    "n": "محمد امين رملي",
+    "c": "1/9"
+  },
+  "f371be5ce8837aa869a82c1ddde9b21cd13500aacd02b8c7ccf467c72cde9c1b": {
+    "n": "علاء الدين الشاوي",
+    "c": "1/9"
+  },
+  "ae3e4761d6a12fe757685d6dbac19af674609ad2fc7cd5a37d3c54a0556b2e79": {
+    "n": "يوسف كحيليش",
+    "c": "1/9"
+  },
+  "53673718d64248692ea7f328d7c0728de32cb5810c4476ed3281b6f3f4220618": {
+    "n": "عبد الواحد طلحة",
+    "c": "1/9"
+  },
+  "9df03566ceb0f39d85c87788188bce81d80ee2e52351be661f8411af089a008a": {
+    "n": "أسامة الزاو",
+    "c": "1/9"
+  },
+  "9d7d10e01d6d8f3f1a6a291c634a04cf346f89c6856c1ffbe09cfb914bf283c6": {
+    "n": "فاطمة الزهراء خويبة",
+    "c": "1/9"
+  },
+  "7b4067c983b9bc6c0a69062d7bdd2542b234d31bec377e0e0d3ec7b881548994": {
+    "n": "مراد عجمي",
+    "c": "1/9"
+  },
+  "eb010026030e182b6471164c2e1301e0217f7195c2688d7a351fcb8976ebbcde": {
+    "n": "معاد الرحالي",
+    "c": "1/9"
+  },
+  "3fd3675453b68114000b3c76416a549d5ea68d293bca16df44c949f2caaa3884": {
+    "n": "نور الهدى بوحدو",
+    "c": "1/9"
+  },
+  "4154beabb9599dd65292dd20323b872c06b0e2ab6d340c283ce77ebf57c516c0": {
+    "n": "ربيع البيض",
+    "c": "1/9"
+  },
+  "4e5c38d6d3742a52c6422bc6c0b5319fb2bba0219970a22393d3b52901f81fab": {
+    "n": "آدم قائد الرحاء",
+    "c": "1/9"
+  },
+  "0cbe5dc3939cf203be2e1ce5a8da65049e7279d099c459c3423859ac7c305f8b": {
+    "n": "الهام الراضي",
+    "c": "1/9"
+  },
+  "ace86a96964f64da6e74ad9f13f0d90f89ed4c7e21b5287eb91ac9704dbdfe2d": {
+    "n": "زهرة الصوير",
+    "c": "1/9"
+  },
+  "e6969aa79b163f2808e1a5574708f506cd6dc335b5c6dce36832daa5d68ec44d": {
+    "n": "إحسان افوضي",
+    "c": "1/9"
+  },
+  "a13203abefc8f2011a471636024f258601219445aaec8d4ebc8781c297ae19f7": {
+    "n": "أدم أوصالح",
+    "c": "1/9"
+  },
+  "e36d418b8c1a04cf9aecd6b68230bf7230e5cc3db3b5262ed51648243a8f0d8a": {
+    "n": "ياسمين عبد الدائم",
+    "c": "1/9"
+  },
+  "1cf5efe63e54130471a857c210bc146bcc2ddd3a8423be61d983499d0900c699": {
+    "n": "نور ورار",
+    "c": "1/9"
+  },
+  "94319eb083d6c6b7ac22cabe6c40112dff7763a35fb4c5be0dc1950c431c3b71": {
+    "n": "عمران الشماع",
+    "c": "1/9"
+  },
+  "d4865c8a2f52ef43f529ee06737d5f9c93c5d0aaa32f82bcc6053134cf782e7d": {
+    "n": "يوسف الزين",
+    "c": "1/9"
+  },
+  "46fd8b892f08ad6cccaccace7912c293b572841e97521e75795cf14c6cb94c56": {
+    "n": "آية بنان",
+    "c": "1/9"
+  },
+  "b73a3ac95a937113d3f0a2bf8d14e2397af9ee4d665adfae6b2deb60cfb89a96": {
+    "n": "ولاء الشيهب",
+    "c": "1/9"
+  },
+  "2dd6261480627d440b2361a6c54966b744b71e4e1d3c71ec3866d970502e1d0d": {
+    "n": "خديجة لحنش",
+    "c": "1/10"
+  },
+  "356486ac3d737c3ab3f0a42d3f2b6bdcf5a0a6dd066b59459d0a79a7d445011c": {
+    "n": "زينب اراوي",
+    "c": "1/10"
+  },
+  "80417d228e258999698510cbf101e498d59496ef2779279c89f3b1ed53d43237": {
+    "n": "شعيب الصافي",
+    "c": "1/10"
+  },
+  "63c2cd10bc78570e41a17af1eb5fb9445676eb2a02621601ca89cfb9274bbede": {
+    "n": "آدم جوالي",
+    "c": "1/10"
+  },
+  "58ff73543cb2172f809939f8d2db536e1885738b87a830751c3f6f24106eac3f": {
+    "n": "عبد الغني شارق",
+    "c": "1/10"
+  },
+  "46bf8d72f36afa3a00da30bb890a5f834e0ddf549eee5e2028214c403ebd718b": {
+    "n": "أناس حمدي",
+    "c": "1/10"
+  },
+  "0bf1e8b31b66e0dff3259c337eac54847fa0496fb3fafc4f2daf5a039fce1c7d": {
+    "n": "عمر تغيدة",
+    "c": "1/10"
+  },
+  "da3c93dac79fc7549686afc08d7a9ea785af8cacb0615dd1d9e00b4d3de96a92": {
+    "n": "نسرين زين",
+    "c": "1/10"
+  },
+  "9f1784aa2493f17b91a51180b49e750e13e8d8636aa14659f77ad083f33f26b1": {
+    "n": "ريان التومي",
+    "c": "1/10"
+  },
+  "8be34d309028c544c96d0432a1a55f3c31db6c2093af2488fdf0697518d387c7": {
+    "n": "عثمان بمعروف",
+    "c": "1/10"
+  },
+  "9facd5eab8c20abe332ac4e4d4b3812e4f08ce6672cc139f471bb3fe89f56a45": {
+    "n": "شامة وضيح",
+    "c": "1/10"
+  },
+  "00db6f90112248589726117776cee5fd452e05ad298978cf220f97d559897a1b": {
+    "n": "إنصاف فهدي",
+    "c": "1/10"
+  },
+  "7c2176be62baa1946779c224d733a508ce018228958a2b7e402af5f72b891471": {
+    "n": "هناء المعيدنات",
+    "c": "1/10"
+  },
+  "e75e3141d1a94ba0eea5f1bba3b106ef9cf36f1aa55c2301e1fba2f7b4cd0196": {
+    "n": "صفاء المعيدنات",
+    "c": "1/10"
+  },
+  "89ac8b3fbcb2aa017d2df7c8d566c8b42cc9279f64295b43b4e783fda2978974": {
+    "n": "ريان الملياني",
+    "c": "1/10"
+  },
+  "0d8d8746aaf6a882d8ed4a274529fa9ab082c0e290410ba0374fc2c071385cf6": {
+    "n": "محمد آدم حامي",
+    "c": "1/10"
+  },
+  "bdeba237321b103edef60867a2f6279fc365136f94db0a5edfd61de51117ea24": {
+    "n": "وليد الهلالي",
+    "c": "1/10"
+  },
+  "cc9ff1a0798dde622729205b72ab06fd0c7d9fda48c0b292edf523ae3726c1cd": {
+    "n": "ريحانة خراز",
+    "c": "1/10"
+  },
+  "46054e9c896a596dbcd360660236b5029cd9291b6e234dbdd4f0f17fd416bb2e": {
+    "n": "إيناس ايت الشيخ",
+    "c": "1/10"
+  },
+  "3be923828ca72ab4eaefffc475bc8252e43afce07ac12b113a3a50e04798840c": {
+    "n": "سامية شفري",
+    "c": "1/10"
+  },
+  "7a7eb93f6091178e52157cfbcc7d09dbaf06b31398abd938f0db9f162858e0a7": {
+    "n": "سلمى اجعا",
+    "c": "1/10"
+  },
+  "06a6c9453a92a86ad6964447e1a0dfc5e1664b877d8d931d5530826c8e45b53e": {
+    "n": "عمران مهدي",
+    "c": "1/10"
+  },
+  "e19466aa997f5d6217001e7a119fd1e447dcdadbfac108be8b846db24880879f": {
+    "n": "هناء المعتصم",
+    "c": "1/10"
+  },
+  "ce55de375455eb16fbc1920a4fa0d2f992c07ffce70346a03c26625ca45fbe66": {
+    "n": "أميمة عقاوي",
+    "c": "1/10"
+  },
+  "f084684faa41e47ff0db7319da8a8e5181ec68f55d9a8ed3f4531e3a9a8d6d46": {
+    "n": "عمران البشيري",
+    "c": "1/10"
+  },
+  "c5089620ce9eaf80eb81fa87f634be63437d62e3b28e6a8942310f2b2de5109d": {
+    "n": "حفصة الشادي",
+    "c": "1/10"
+  },
+  "38b7661ce03a6515d5bbde307cf2ad8a82a91c87c57696f7152f0af72483d7b3": {
+    "n": "خديجة الملسي",
+    "c": "1/10"
+  },
+  "51719ed9f0c6a2f29083a0772471180a151b25249798b1c50cb3ea28e788e4f4": {
+    "n": "صفاء عنصري",
+    "c": "1/10"
+  },
+  "fb7f12de549260596e7b6b78bfdf8b95d7b4124b7d773b4c340426d414a71675": {
+    "n": "هناء عنصري",
+    "c": "1/10"
+  },
+  "f1a9ef28769ee12f158b25eb571d97ad71a6813de37fdb12414ca61135b8f56b": {
+    "n": "ريان الشفاوي",
+    "c": "1/10"
+  },
+  "fda20d15f8860170ac6b9e8102611b50b33e3402514f92b83aee04f8952546c3": {
+    "n": "آدم زغيدير",
+    "c": "1/10"
+  },
+  "5220d3568ba86cedc8dd8787a182d83e955a999f17ad0aeb3ed7595b3ae19f6b": {
+    "n": "إيمان الميسوري",
+    "c": "1/10"
+  },
+  "9ab46c84260460769551ad810aa9f0582db076923a8539d0d4b1b91e8cd2f03a": {
+    "n": "بدر القاسمي",
+    "c": "1/10"
+  },
+  "1f689e1dd2630af912f6b3fc18b1585fc403f408bd37566298ebc43b7e9e43d4": {
+    "n": "مريم شيوب",
+    "c": "1/10"
+  },
+  "f83694f7d676ba8d0d9e28d6415e5e86992d79ec12d49fbc8359a9c08e57d8f8": {
+    "n": "حفصة رفيق",
+    "c": "1/10"
+  },
+  "326ea99bbd39af99586fb9bd9b05bf11529041d8bdf518acde8b026f3b80a93a": {
+    "n": "المهدي بوكمارة",
+    "c": "2/9"
+  },
+  "619b6713db24ed5385824fd938b94877c72e36c732154209e6c8d332e4ed9f9d": {
+    "n": "خديجة صديق",
+    "c": "2/9"
+  },
+  "3a18fa573e1c0f5245cee1cbdf2d4de7ecb3692deb069a736a9c14645eb01eb7": {
+    "n": "احسان العلمي",
+    "c": "2/9"
+  },
+  "b8a7867f45d4bfcc2bf4fd91d5fe81cefc4a3c9c4216a19943fd3d7aec24c820": {
+    "n": "يحيى امزيل",
+    "c": "2/9"
+  },
+  "b04e42b93a8c4afb7f84e7513e86dc0b4f002bcbb72451259991bbc90956c6e1": {
+    "n": "سناء القصراوي",
+    "c": "2/9"
+  },
+  "29ba8f6a6fc1ef159bf9af2480364aafae453586791b54b4d40d35dbc7fbd213": {
+    "n": "ميساء اغيل",
+    "c": "2/9"
+  },
+  "d3d46dc8e43522cd52dabf79c356e246b166d073f67b61302af13b7e14f81c1d": {
+    "n": "نهيلة عرباوي",
+    "c": "2/9"
+  },
+  "08cd8ac836dd53f54fe504d6dd5c7bdc0b33e975549b80c4a8c0a6ebf656d62c": {
+    "n": "مروة العباسي",
+    "c": "2/9"
+  },
+  "f5ef7ba69a0068e4a6a508c3ca1dcf04711a0c65bdfc6a8749c63f8c1a7c7fde": {
+    "n": "يوسف الزين",
+    "c": "2/9"
+  },
+  "20ddc0886da581b2c5912de2ec868dfcc3ecc6d7a18c1c8ea58e5c237641a692": {
+    "n": "عبدالله السلاوي",
+    "c": "2/9"
+  },
+  "3362c8e2793553648fc0628498431c5b1b8cecc0cfa9b93ecc9da4a1ab3a0616": {
+    "n": "عبدالحميد بوبريك",
+    "c": "2/9"
+  },
+  "7202ca0bbf679c74c24eb63b8970b77de8a6074ebed4cb23f4e53efd378b8252": {
+    "n": "رضوان بوقداير",
+    "c": "2/9"
+  },
+  "908475d64bfd353405822df41647beb72777ec7c02d73f55ddecbe28f8278308": {
+    "n": "ياسمين باحمو",
+    "c": "2/9"
+  },
+  "8d192007964faf3b4a741a836bf757683c5edc5c7036c6fadf4f992382832903": {
+    "n": "أيوب أباهو",
+    "c": "2/9"
+  },
+  "84afd1e2feb4a75adb01d06f4de73546f6874c40b86726aa53b26ce36acd8931": {
+    "n": "ادم الحفياني",
+    "c": "2/9"
+  },
+  "443a2da81949fbecfa3375041341367e19a4c5fbff7afb6ae06e03f6e52c8267": {
+    "n": "سامية الخال",
+    "c": "2/9"
+  },
+  "09114bdb3d8cf6eb5ca4a04c5bd51df762fc45b1849df440f8f1d38f65065700": {
+    "n": "أشرف بوكمارة",
+    "c": "2/9"
+  },
+  "fa68d0310b3a71f9ef8db95bce5c69703e7c5488ca5a40e1eb077c58e261f45a": {
+    "n": "صلاح الدين النويقات",
+    "c": "2/9"
+  },
+  "9074d8d85b3c04be9ef5d63b58657a3c23236e20f6b4143679981cc4e1df702a": {
+    "n": "نوال العزابي",
+    "c": "2/9"
+  },
+  "2343f80fca737911c11e79b0d5ec1a0d65197bbc51e5a25dc5add03b25273b9f": {
+    "n": "فاطمة الزهراء الحجلي",
+    "c": "2/9"
+  },
+  "4dd8d547d9e69640560ab957e2297f16f9e6eabb83781b5cb40be1d3fc0386b2": {
+    "n": "هبة شانع",
+    "c": "2/9"
+  },
+  "7054bb34353b6765c60516c4eb8ed0e24149725977f263d57543744986282edf": {
+    "n": "آسية شلحاوي",
+    "c": "2/9"
+  },
+  "4d22db256a87a7330f4f19ef8fadfe4a14f147dd71289a255547e131cac477c1": {
+    "n": "عبد الله أيت ورغيس",
+    "c": "2/9"
+  },
+  "babeeb77f4f7d61db6a5be484e9e93960676e7a6d325e7e18dab32d8c3a74fe2": {
+    "n": "زكرياء بورقاب",
+    "c": "2/9"
+  },
+  "4b6cdcf613e30707fa778e40d8a2e7497bd869a8eaa33f12bbd7cca0d255bea2": {
+    "n": "محمد أمين الزاهري",
+    "c": "2/9"
+  },
+  "93fc022ea9f7ef52a73cb8f5a4ce8723bdb49dc715146c74bbede6118bca3146": {
+    "n": "عبد الحق الشهبي",
+    "c": "2/9"
+  },
+  "989d3c7e64b8b4079b13696b6c001286a691866de3831c42da223018dd9baf98": {
+    "n": "نبيل اتوامة",
+    "c": "2/9"
+  },
+  "5262a3bfa4a4ea85094c15cbc1e63fb9d93ebce2701d204ec90516b7c35a45d1": {
+    "n": "فرح حمومي",
+    "c": "2/9"
+  },
+  "3ff5c7c7b3ead07c239f03420d2c7dd5dce3fdf04b26dea4bab702094ddfa6e2": {
+    "n": "ريان النظيفي",
+    "c": "2/9"
+  },
+  "9a7cc9d1338c2405ff37551e796892d2f52007013b9518e70d01194198acdb9e": {
+    "n": "أمنية أبو زهير",
+    "c": "2/9"
+  },
+  "a88228cbe79810efcffacdd151c99c9ba8af2255a170656964a8ffebaa46aeff": {
+    "n": "إسراء لمهول",
+    "c": "2/9"
+  },
+  "016ad43293a1a383b21bf1ca270a41aee3fff50523a903dd3b731b076ca1f6df": {
+    "n": "سعد ورواز",
+    "c": "2/9"
+  },
+  "b06de18a04ce77a567f1592c806ed48621bbb5d6a41c97db67040aa6dbfe467c": {
+    "n": "محمد اهنيدا",
+    "c": "2/9"
+  },
+  "32642b4886545271e8b970fb9fe9354a38bb779a69ef0e8e1351a5da19f60167": {
+    "n": "ملاك الحجلي",
+    "c": "2/9"
+  },
+  "723dce175695e438c9e7a781fa5d038c391cec4d7ea0c51f63f40321cf5a8cbe": {
+    "n": "ملاك ازوين",
+    "c": "2/9"
+  },
+  "98c20bbc5839d183a761fd138bb900748f31181d7cd856916f276932920b653d": {
+    "n": "آية لشكر",
+    "c": "2/9"
+  },
+  "99a73e82a7efe26b96d652625c93ffb6f971c9d3209458b61220492c3db52919": {
+    "n": "إلياس فراج",
+    "c": "2/9"
+  },
+  "41f0b61ff1d393fcfd4a99cd4e3ecb1e80f5e526d679a2bd29f572b3c277a72e": {
+    "n": "سفيان عيطاري",
+    "c": "2/9"
+  },
+  "6c380ffbd4133ffd2a393ec442ddf869a0f42815b8574648eede0ff86c4b8850": {
+    "n": "ريان سكوم",
+    "c": "2/9"
+  },
+  "69c874411f4988bc291ba48f1f26c379965b16c74e67b54eb01cba9b91e993aa": {
+    "n": "خديجة الطالب",
+    "c": "2/9"
+  },
+  "37e4f6cb6a275165c9b618ba40ca24b6c6a805f765505921655968a1e0a12e58": {
+    "n": "خديجة العسري",
+    "c": "2/9"
+  },
+  "386897faf06906c243a0932a6c10abfb9f2c5c2e54a269d20bfcc0c7f1d887e4": {
+    "n": "متعلم تجريبي",
+    "c": "تجريبي"
+  }
+};
+
+  function sha256(ascii) {
+    function rightRotate(value, amount) { return (value >>> amount) | (value << (32 - amount)); }
+    var mathPow = Math.pow, maxWord = mathPow(2, 32), lengthProperty = 'length';
+    var i, j, result = '', words = [], asciiBitLength = ascii[lengthProperty] * 8;
+    var hash = sha256.h = sha256.h || [], k = sha256.k = sha256.k || [];
+    var primeCounter = k[lengthProperty], isComposite = {};
+    for (var candidate = 2; primeCounter < 64; candidate++) {
+      if (!isComposite[candidate]) {
+        for (i = 0; i < 313; i += candidate) { isComposite[i] = candidate; }
+        hash[primeCounter] = (mathPow(candidate, .5) * maxWord) | 0;
+        k[primeCounter++] = (mathPow(candidate, 1 / 3) * maxWord) | 0;
+      }
+    }
+    ascii += '\x80';
+    while (ascii[lengthProperty] % 64 - 56) ascii += '\x00';
+    for (i = 0; i < ascii[lengthProperty]; i++) {
+      j = ascii.charCodeAt(i);
+      if (j >> 8) return;
+      words[i >> 2] |= j << ((3 - i) % 4) * 8;
+    }
+    words[words[lengthProperty]] = ((asciiBitLength / maxWord) | 0);
+    words[words[lengthProperty]] = (asciiBitLength);
+    for (j = 0; j < words[lengthProperty];) {
+      var w = words.slice(j, j += 16), oldHash = hash;
+      hash = hash.slice(0, 8);
+      for (i = 0; i < 64; i++) {
+        var w15 = w[i - 15], w2 = w[i - 2], a = hash[0], e = hash[4];
+        var temp1 = hash[7]
+          + (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25))
+          + ((e & hash[5]) ^ ((~e) & hash[6]))
+          + k[i]
+          + (w[i] = (i < 16) ? w[i] : (
+              w[i - 16]
+              + (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3))
+              + w[i - 7]
+              + (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))
+            ) | 0
+          );
+        var temp2 = (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22))
+          + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+        hash = [(temp1 + temp2) | 0].concat(hash);
+        hash[4] = (hash[4] + temp1) | 0;
+      }
+      for (i = 0; i < 8; i++) { hash[i] = (hash[i] + oldHash[i]) | 0; }
+    }
+    for (i = 0; i < 8; i++) {
+      for (j = 3; j + 1; j--) {
+        var b = (hash[i] >> (j * 8)) & 255;
+        result += ((b < 16) ? 0 : '') + b.toString(16);
+      }
+    }
+    return result;
+  }
+
+  var session = {
+    authenticated: false,
+    massar: '',
+    name: '',
+    group: '',
+    startTime: null,
+    endTime: null,
+    stepStats: {},
+    essayAnswers: {},
+    submittedOnce: false
+  };
+
+  var topbarInner = document.querySelector('.topbar-inner');
+  var studentPill = document.createElement('div');
+  studentPill.className = 'student-pill';
+  studentPill.id = 'studentPill';
+  if (topbarInner) {
+    topbarInner.insertBefore(studentPill, topbarInner.querySelector('.progress-wrap'));
+  }
+
+  var timerInterval = null;
+  function formatDuration(ms) {
+    var totalSec = Math.max(0, Math.floor(ms / 1000));
+    var mins = Math.floor(totalSec / 60);
+    var secs = totalSec % 60;
+    return mins + ' د و ' + secs + ' ث';
+  }
+
+  function startTimer() {
+    if (timerInterval) clearInterval(timerInterval);
+    timerInterval = setInterval(function() {
+      if (!session.authenticated || session.endTime) return;
+      var pill = document.getElementById('studentPill');
+      if (pill) {
+        pill.textContent = '👤 ' + session.name + ' | القسم: ' + session.group + ' • ⏱ ' + formatDuration(Date.now() - session.startTime);
+      }
+    }, 1000);
+  }
+
+  var overlay = document.getElementById('authOverlay');
+  var massarInput = document.getElementById('massarInput');
+  var authErr = document.getElementById('authErr');
+  var authSubmitBtn = document.getElementById('authSubmitBtn');
+
+  function handleLogin() {
+    var raw = (massarInput.value || '').trim().toUpperCase();
+    if (!raw) {
+      authErr.textContent = 'يرجى إدخال رمز مسار الخاص بك أولاً.';
+      authErr.classList.add('show');
+      massarInput.focus();
+      return;
+    }
+    var hash = sha256(raw);
+    var record = ROSTER_MAP[hash];
+
+    if (record) {
+      session.authenticated = true;
+      session.massar = raw;
+      session.name = record.n;
+      session.group = record.c;
+    } else {
+      authErr.textContent = 'عذراً، رمز مسار هذا غير مسجّل في لوائح الأقسام المعنية (1/8، 1/9، 1/10، 2/9) أو غير صحيح. تأكد من كتابة الحرف متبوعاً بـ 9 أرقام.';
+      authErr.classList.add('show');
+      massarInput.focus();
+      return;
+    }
+
+    authErr.classList.remove('show');
+    session.startTime = Date.now();
+    overlay.classList.add('hidden');
+    studentPill.textContent = '👤 ' + session.name + ' | القسم: ' + session.group + ' • ⏱ 0 د و 0 ث';
+    studentPill.classList.add('show');
+    var welcomeBar = document.getElementById('studentWelcomeBar');
+    if (!welcomeBar) {
+      welcomeBar = document.createElement('div');
+      welcomeBar.id = 'studentWelcomeBar';
+      welcomeBar.style.cssText = 'background:linear-gradient(90deg,#e2f6ea,#fbf3da);border-bottom:2px solid #0f7a52;color:#0a5c3e;padding:.6rem 1rem;text-align:center;font-weight:800;font-size:1rem;box-shadow:0 2px 8px rgba(15,122,82,.08);';
+      var strip = document.querySelector('.obj-strip');
+      if (strip && strip.parentNode) {
+        strip.parentNode.insertBefore(welcomeBar, strip.nextSibling);
+      }
+    }
+    welcomeBar.innerHTML = 'مرحباً بك المتعلم(ة): <span style="color:#0a5c3e;text-decoration:underline;text-underline-offset:4px">' + session.name + '</span> &nbsp;•&nbsp; القسم: <span style="background:#0f7a52;color:#fff;padding:.15rem .75rem;border-radius:20px;font-size:.92rem">' + session.group + '</span>';
+    startTimer();
+  }
+
+  if (authSubmitBtn) authSubmitBtn.addEventListener('click', handleLogin);
+  if (massarInput) {
+    massarInput.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter') { e.preventDefault(); handleLogin(); }
+    });
+  }
+
+  var stageEl = document.getElementById('stage');
+  function getCurrentStepInfo() {
+    var stepNoEl = stageEl.querySelector('.step-no');
+    var titleEl = stageEl.querySelector('.card-title');
+    return {
+      no: stepNoEl ? stepNoEl.textContent.trim() : '0',
+      title: titleEl ? titleEl.textContent.trim() : ''
+    };
+  }
+  function ensureStat(info) {
+    if (!session.stepStats[info.no]) {
+      session.stepStats[info.no] = { title: info.title, wrongAttempts: 0, solved: false };
+    }
+    return session.stepStats[info.no];
+  }
+
+  stageEl.addEventListener('click', function(e) {
+    if (!session.authenticated) return;
+    var info = getCurrentStepInfo();
+
+    var optBtn = e.target.closest('.opt');
+    if (optBtn) {
+      var st = ensureStat(info);
+      setTimeout(function() {
+        if (optBtn.classList.contains('correct')) st.solved = true;
+        else if (optBtn.classList.contains('wrong')) st.wrongAttempts++;
+      }, 30);
+    }
+
+    var mcard = e.target.closest('.mcard');
+    if (mcard) {
+      var stM = ensureStat(info);
+      setTimeout(function() {
+        var statusEl = stageEl.querySelector('.match-status');
+        if (statusEl) {
+          if (statusEl.textContent.indexOf('✗') > -1) stM.wrongAttempts++;
+          else if (statusEl.textContent.indexOf('أكملتَ') > -1) stM.solved = true;
+        }
+      }, 50);
+    }
+
+    var showModelBtn = e.target.closest('.open-q .btn-gold');
+    if (showModelBtn) {
+      setTimeout(function() {
+        var ta = stageEl.querySelector('.open-q textarea');
+        var modelBox = stageEl.querySelector('.open-q .model');
+        if (ta && modelBox && modelBox.classList.contains('show')) {
+          var stO = ensureStat(info);
+          stO.solved = true;
+          session.essayAnswers[info.no] = { title: info.title, text: (ta.value || '').trim() };
+        }
+      }, 40);
+    }
+  }, true);
+
+  function buildSummaryData() {
+    if (!session.endTime) session.endTime = Date.now();
+    var durationText = formatDuration(session.endTime - session.startTime);
+    var totalInteractive = (typeof STEPS !== 'undefined')
+      ? STEPS.filter(function(s){ return s.type==='mcq' || s.type==='matching' || s.type==='open'; }).length
+      : 0;
+    var firstTryCount = 0, solvedCount = 0, errorDetails = [];
+
+    Object.keys(session.stepStats).forEach(function(k) {
+      var item = session.stepStats[k];
+      if (item.solved) {
+        solvedCount++;
+        if (item.wrongAttempts === 0) firstTryCount++;
+      }
+      if (item.wrongAttempts > 0) {
+        errorDetails.push('محطة ' + k + ' (' + item.title + '): ' + item.wrongAttempts + ' أخطاء');
+      }
+    });
+
+    var scoreText = solvedCount + '/' + totalInteractive + ' (من المحاولة الأولى: ' + firstTryCount + '/' + totalInteractive + ')';
+    var reportText = errorDetails.length > 0
+      ? 'المحطات التي تطلبت محاولات إضافية: ' + errorDetails.join(' | ')
+      : 'إنجاز متميز دون أخطاء في المحاولات التفاعلية.';
+
+    var essayList = [];
+    Object.keys(session.essayAnswers).forEach(function(k) {
+      var es = session.essayAnswers[k];
+      essayList.push('[محطة ' + k + ' - ' + es.title + ']: ' + es.text);
+    });
+    var essaysText = essayList.length > 0 ? essayList.join(' || ') : 'لم تُسجّل إجابات مقالية.';
+
+    return {
+      durationText: durationText,
+      scoreText: scoreText,
+      reportText: reportText,
+      essaysText: essaysText
+    };
+  }
+
+  function sendToGoogleForms(summary, statusEl) {
+    var storageKey = 'lesson_submitted_' + session.massar + '_' + FORM_CONFIG.lessonTitle;
+    var alreadySentBefore = false;
+    try { alreadySentBefore = localStorage.getItem(storageKey) === '1'; } catch (e) {}
+
+    if (alreadySentBefore || session.submittedOnce) {
+      if (statusEl) {
+        statusEl.className = 'sync-badge ok';
+        statusEl.textContent = '✓ تم إرسال إنجازك الرسمي مسبقاً (أنت الآن في وضع المراجعة الحرة)';
+      }
+      return;
+    }
+
+    if (!navigator.onLine) {
+      if (statusEl) {
+        statusEl.className = 'sync-badge warn';
+        statusEl.textContent = '⚠ لا يوجد اتصال بالإنترنت حالياً؛ يمكنك نسخ بطاقة النتيجة أدناه.';
+      }
+      return;
+    }
+
+    var params = new URLSearchParams();
+    params.append(FORM_CONFIG.entries.massar, session.massar);
+    params.append(FORM_CONFIG.entries.name, session.name);
+    params.append(FORM_CONFIG.entries.group, session.group);
+    params.append(FORM_CONFIG.entries.lesson, FORM_CONFIG.lessonTitle);
+    params.append(FORM_CONFIG.entries.score, summary.scoreText);
+    params.append(FORM_CONFIG.entries.duration, summary.durationText);
+    params.append(FORM_CONFIG.entries.report, summary.reportText);
+    params.append(FORM_CONFIG.entries.essays, summary.essaysText);
+
+    fetch(FORM_CONFIG.actionUrl, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: params.toString()
+    }).then(function() {
+      session.submittedOnce = true;
+      try { localStorage.setItem(storageKey, '1'); } catch (e) {}
+      if (statusEl) {
+        statusEl.className = 'sync-badge ok';
+        statusEl.textContent = '✓ تم إرسال نتيجتك وتقريرك تلقائياً إلى الأستاذ بنجاح.';
+      }
+    }).catch(function() {
+      if (statusEl) {
+        statusEl.className = 'sync-badge warn';
+        statusEl.textContent = '⚠ تعذّر الإرسال التلقائي؛ استخدم زر «نسخ بطاقة النتيجة» أدناه.';
+      }
+    });
+  }
+
+  function copyFallback(text, btn) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function() {
+        btn.textContent = '✓ تم نسخ بطاقة النتيجة!';
+        setTimeout(function() { btn.textContent = '📋 نسخ بطاقة النتيجة'; }, 2500);
+      });
+    }
+  }
+
+  var observer = new MutationObserver(function() {
+    var endBox = stageEl.querySelector('.end');
+    if (endBox && !endBox.querySelector('.diag-panel') && session.authenticated) {
+      var summary = buildSummaryData();
+      var panel = document.createElement('div');
+      panel.className = 'diag-panel';
+      panel.innerHTML =
+        '<h4>📊 بطاقة التتبع والتشخيص الذاتي</h4>' +
+        '<div class="diag-grid">' +
+          '<div class="diag-stat"><div class="k">المتعلم(ة)</div><div class="v">' + session.name + ' (' + session.group + ')</div></div>' +
+          '<div class="diag-stat"><div class="k">رمز مسار</div><div class="v" style="direction:ltr;text-align:right">' + session.massar + '</div></div>' +
+          '<div class="diag-stat"><div class="k">مدة الإنجاز</div><div class="v">' + summary.durationText + '</div></div>' +
+          '<div class="diag-stat"><div class="k">الأنشطة المنجزة</div><div class="v">' + summary.scoreText + '</div></div>' +
+        '</div>' +
+        '<div style="font-size:.9rem;color:var(--ink);margin-bottom:.4rem"><b>ملخص الأداء:</b> ' + summary.reportText + '</div>' +
+        '<div id="syncStatus" class="sync-badge warn">⏳ جاري إرسال النتيجة إلى الأستاذ...</div>' +
+        '<div class="diag-actions">' +
+          '<button type="button" class="btn btn-soft" id="copyReportBtn">📋 نسخ بطاقة النتيجة</button>' +
+        '</div>';
+
+      var restartBtn = endBox.querySelector('.btn-gold');
+      if (restartBtn) {
+        endBox.insertBefore(panel, restartBtn);
+        restartBtn.addEventListener('click', function() {
+          session.startTime = Date.now();
+          session.endTime = null;
+          session.stepStats = {};
+          session.essayAnswers = {};
+        });
+      } else {
+        endBox.appendChild(panel);
+      }
+
+      var statusEl = panel.querySelector('#syncStatus');
+      sendToGoogleForms(summary, statusEl);
+
+      var copyBtn = panel.querySelector('#copyReportBtn');
+      copyBtn.addEventListener('click', function() {
+        var plainReport =
+          'الدرس: ' + FORM_CONFIG.lessonTitle + '\n' +
+          'الاسم: ' + session.name + ' | القسم: ' + session.group + ' | مسار: ' + session.massar + '\n' +
+          'مدة الإنجاز: ' + summary.durationText + '\n' +
+          'النتيجة: ' + summary.scoreText + '\n' +
+          summary.reportText;
+        copyFallback(plainReport, copyBtn);
+      });
+    }
+  });
+
+  observer.observe(stageEl, { childList: true });
+})();
+</script>
+</body>
+</html>
