@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أنشطة دعم التعلمات التفاعلية الذاتية: الصيام: أحكامه ومقاصده (فيديو تفاعلي)</title>
+  <style>
+    :root {
+      --primary: #0f4c3a;
+      --primary-light: #1a6b52;
+      --accent: #c59b27;
+      --bg: #f6f7f4;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --success: #15803d;
+      --success-bg: #dcfce7;
+      --warn: #b45309;
+      --warn-bg: #fef3c7;
+      --danger: #b91c1c;
+      --danger-bg: #fee2e2;
+      --border: #cbd5e1;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Arial, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.75; }
+    .container { max-width: 940px; margin: 0 auto; padding: 18px; }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: #fff; padding: 22px; border-radius: var(--radius);
+      box-shadow: 0 6px 20px rgba(15, 76, 58, 0.18); margin-bottom: 20px;
+    }
+    header h1 { margin: 0 0 6px; font-size: 1.38rem; }
+    header .meta { font-size: 0.95rem; opacity: 0.92; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .badge { background: rgba(255,255,255,0.16); padding: 3px 12px; border-radius: 999px; font-size: 0.85rem; }
+    .timer-badge { background: rgba(197, 155, 39, 0.28); border: 1px solid rgba(255,255,255,0.35); padding: 3px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+    .card {
+      background: var(--card); border-radius: var(--radius); padding: 22px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; margin-bottom: 18px;
+    }
+    .btn {
+      background: var(--primary); color: #fff; border: none; padding: 11px 22px;
+      border-radius: 10px; font-size: 1rem; font-weight: 600; cursor: pointer;
+      transition: 0.2s; display: inline-flex; align-items: center; gap: 8px;
+    }
+    .btn:hover:not(:disabled) { background: var(--primary-light); transform: translateY(-1px); }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-secondary { background: #e2e8f0; color: #1e293b; }
+    .btn-secondary:hover:not(:disabled) { background: #cbd5e1; }
+    .btn-key { background: #fffbeb; color: #92400e; border: 1.5px solid #f59e0b; }
+    .btn-key:hover:not(:disabled) { background: #fef3c7; }
+    .btn-resume { background: linear-gradient(135deg, #15803d, #16a34a); }
+    input[type="text"], textarea {
+      width: 100%; padding: 12px 14px; border: 1.5px solid var(--border);
+      border-radius: 10px; font-size: 1.05rem; transition: border-color 0.2s;
+    }
+    input[type="text"]:focus, textarea:focus { outline: none; border-color: var(--primary); }
+    .option-btn {
+      width: 100%; text-align: right; background: #f8fafc; border: 1.5px solid var(--border);
+      padding: 13px 16px; border-radius: 10px; margin-bottom: 10px; font-size: 1rem;
+      cursor: pointer; transition: 0.15s; display: block; color: var(--text);
+    }
+    .option-btn:hover { border-color: var(--primary); background: #f0fdf4; }
+    .option-btn.selected { border-color: var(--primary); background: #dcfce7; font-weight: 600; }
+    .feedback-box { padding: 14px 16px; border-radius: 10px; margin-top: 14px; font-size: 0.98rem; }
+    .feedback-ok { background: var(--success-bg); color: var(--success); border-right: 4px solid var(--success); }
+    .feedback-err { background: var(--danger-bg); color: var(--danger); border-right: 4px solid var(--danger); }
+    .feedback-key { background: var(--warn-bg); color: #78350f; border-right: 4px solid var(--accent); }
+    .model-essay-box {
+      background: #eff6ff; border: 1.5px solid #93c5fd; border-right: 4px solid #2563eb;
+      padding: 14px 16px; border-radius: 10px; margin-top: 14px; color: #1e3a8a;
+    }
+    .chip-pool, .chip-target {
+      display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; padding: 10px;
+      border-radius: 10px; border: 1.5px dashed var(--border); background: #f8fafc; margin-bottom: 10px;
+    }
+    .chip {
+      background: #fff; border: 1.5px solid var(--primary); color: var(--primary);
+      padding: 6px 14px; border-radius: 999px; cursor: pointer; font-weight: 600; user-select: none;
+    }
+    .chip.in-target { background: var(--primary); color: #fff; }
+    .progress-bar { height: 9px; background: #e2e8f0; border-radius: 999px; overflow: hidden; margin-bottom: 14px; }
+    .progress-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.3s; }
+    .hidden { display: none !important; }
+    .scenario-box {
+      background: #fdfbf7; border: 1px solid #e5dcc5; border-right: 5px solid var(--accent);
+      padding: 14px 18px; border-radius: 10px; margin-bottom: 16px;
+    }
+    .video-wrapper {
+      background: #0b1120; border-radius: var(--radius); overflow: hidden;
+      border: 2px solid #1e293b; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.22); margin-bottom: 14px;
+    }
+    video { width: 100%; display: block; max-height: 500px; background: #000; }
+    .video-source-bar {
+      background: #f1f5f9; padding: 10px 14px; border-radius: 10px; margin-bottom: 14px;
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+      border: 1px solid #cbd5e1; font-size: 0.9rem;
+    }
+    .checkpoint-strip {
+      display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px;
+    }
+    .cp-pill {
+      padding: 5px 10px; border-radius: 8px; font-size: 0.82rem; font-weight: 600;
+      border: 1.5px solid #cbd5e1; background: #fff; color: #475569; cursor: pointer; transition: 0.2s;
+    }
+    .cp-pill.done { background: #dcfce7; border-color: #16a34a; color: #15803d; }
+    .cp-pill.active { background: #fef3c7; border-color: #d97706; color: #92400e; box-shadow: 0 0 0 2px rgba(217,119,6,0.25); }
+    .word-token {
+      display: inline-block; padding: 3px 7px; margin: 2px; border-radius: 6px;
+      cursor: pointer; border-bottom: 1.5px dashed #94a3b8; transition: 0.15s;
+    }
+    .word-token:hover { background: #f1f5f9; }
+    .word-token.active { background: #fef08a; border-bottom-color: #ca8a04; font-weight: 700; color: #713f12; }
+    .word-token.revealed { background: #dcfce7; border-bottom-color: #15803d; font-weight: 700; color: #14532d; cursor: default; }
+    .word-token.locked { cursor: default; }
+    .attempts-countdown { display: inline-flex; align-items: center; gap: 6px; background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; padding: 3px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; }
+    .attempts-countdown.danger { background: #fee2e2; color: #b91c1c; border-color: #ef4444; }
+    .bin-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 10px; }
+    .bin-box { border: 1.5px solid var(--border); border-radius: 10px; padding: 12px; background: #f8fafc; min-height: 110px; cursor: pointer; transition: 0.15s; }
+    .bin-box.bin-active-target { border-color: var(--primary); background: #f0fdf4; }
+    .bin-item {
+      background: #fff; border: 1.5px solid var(--primary); color: var(--text);
+      padding: 8px 12px; border-radius: 8px; margin: 6px 0; cursor: pointer; font-size: 0.95rem;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .bin-item.selected-item { background: #dcfce7; border-color: #15803d; font-weight: 700; }
+    .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 10px; }
+    .match-col { display: flex; flex-direction: column; gap: 8px; }
+    .match-card {
+      background: #f8fafc; border: 1.5px solid var(--border); padding: 10px 14px;
+      border-radius: 10px; cursor: pointer; font-size: 0.96rem; transition: 0.15s; text-align: right;
+    }
+    .match-card.selected { border-color: var(--accent); background: #fef3c7; font-weight: 700; }
+    .match-card.paired { border-color: var(--primary); background: #dcfce7; color: #14532d; }
+    .diag-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+    .stats-strip {
+      display: flex; flex-wrap: wrap; gap: 12px; background: #f1f5f9;
+      padding: 12px 16px; border-radius: 10px; margin: 12px 0; font-size: 0.96rem;
+    }
+    @media (max-width: 640px) {
+      .diag-grid, .match-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="meta">
+      <span class="badge" id="hdr-level">السنة الثانية إعدادي</span>
+      <span class="badge" id="hdr-entry">مدخل الاستجابة</span>
+      <span class="badge" id="hdr-mode">وضع التعلم والتتبع</span>
+      <span class="timer-badge hidden" id="hdr-timer">مدة الإنجاز: 00:00</span>
+    </div>
+    <h1 id="hdr-title">أنشطة دعم التعلمات التفاعلية الذاتية: الصيام: أحكامه ومقاصده (فيديو تفاعلي)</h1>
+    <div class="meta" id="hdr-student-bar" style="margin-top:8px;"></div>
+  </header>
+
+  <!-- شاشة المصادقة برمز مسار -->
+  <section id="auth-screen" class="card">
+    <h2>تسجيل الدخول برمز مسار</h2>
+    <p>أدخل رمز مسار الخاص بك (مثال: <strong>X000000000</strong>) للتحقق من هويتك وقسمك قبل بدء الفيديو التفاعلي.</p>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px;">
+      <input type="text" id="massar-input" placeholder="أدخل رمز مسار هنا..." style="max-width:300px; text-transform:uppercase;" />
+      <button class="btn" id="btn-verify-code">التحقق من الرمز</button>
+    </div>
+    <div id="auth-error" class="feedback-box feedback-err hidden"></div>
+    <div id="auth-confirm-card" class="feedback-box feedback-ok hidden" style="margin-top:16px;">
+      <div id="student-welcome-text" style="font-size:1.1rem; font-weight:700; margin-bottom:10px;"></div>
+      <div id="connection-warning" style="font-size:0.9rem; margin-bottom:10px;"></div>
+      <button class="btn" id="btn-start-lesson">تأكيد الدخول وبدء المشاهدة</button>
+    </div>
+  </section>
+
+  <!-- شاشة الفيديو التفاعلي والمحطات -->
+  <section id="lesson-screen" class="hidden">
+    <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+
+    <div class="scenario-box" id="scenario-container"></div>
+
+    <div class="video-wrapper">
+      <video id="main-video" controls playsinline preload="metadata">
+        <source id="video-source" src="siyam-audiogram.mp4" type="video/mp4" />
+        متصفحك لا يدعم تشغيل الفيديو.
+      </video>
+    </div>
+
+    <div class="video-source-bar" id="video-source-bar">
+      <span id="video-status-text">اضغط تشغيل لمتابعة الفيديو؛ سيتوقف تلقائياً عند كل محطة تفاعلية.</span>
+    </div>
+
+    <div class="checkpoint-strip" id="checkpoint-strip"></div>
+
+    <div class="card hidden" id="question-container"></div>
+  </section>
+
+  <!-- شاشة التقرير التشخيصي الختامي -->
+  <section id="summary-screen" class="card hidden"></section>
+</div>
+
+<script>
+// 1. قاعدة بيانات التلاميذ المشفرة (أقسام: 1/8، 1/9، 1/10، 2/9)
+const ROSTER_MAP = {"3012710ab7e737d4":"628a8b809a02dda6e1bb9a361d54940ba092126b91fe086a0b6417561bd95d20398a86809a02dd4f7d5a3cc3b7af7cf13d6bb60f7b69e2e8e0f6fbeff15102","b6eeb74c204fd350":"d8534bfa723d31dcb19ad8002b91323ed4f0e7ffad4c12fd70a8abcff4011b5f81400ae06a3133267f6168f98c0c8529394a084546fdf96c2f","f606e99784c22cfa":"90eaa70929fa80fdd28c8690b08d4fb1bb284a19406dbd36eae558eff971010b88eaf30b31eb8d1d5d78156a7a76f0b141c4a2a9ade557850777b162a6","886d2f666531ed3c":"f35c4ce7a4ff69f2b51dc1e74785e45ecdac86f3455a8335a9b87dada9ac4f1aa74600e9befd26090ee5527bdb9d0ac6212f6970aff2dc","66db0e8e8264f79f":"3c5c9e5fe41ada5381bb5e7d6b7e47febefa1937d83d41251eb477b1f06016b3654fdf45fc16d8a86941d584c1e2dfe6517ef8a536b7a9b641","3ffbb8baac29e2f0":"5f87f612b4ef1cac4d487cddcb54396e0e954b303d570fd857c39126c00437720487fb12b4ef1c44e8a8f92958afd195be6cef54d4ddef58bf7b7cb12da268","d9ecd0fdf6ecafda":"39ff975071b493e34f4729b58ea96360cfe439f655d30aaf4d17537e0ee35f5762ff9a5071b4930ac8a68f4109528a622d63c236bc53e22ea2a9b9f2e14b00","72f7b82ce031bc48":"28c8b6d4f0f001a9c23597a8f61edaa8710c1999048a7eb6b205352f206f38b973c8bbd4f0f0014058d4345c71e416aa938be259ed1b972a5eb9dbaccbc767","8216e4c415eddb3c":"933f3c94b6d0505a8de5a7f3b65b1defbcfefe284bb7d20b538aa44ab5afbf0c8b3f6896aec15dba02100d097ca18eef46121697a00f3fb5bc0c4bc1ea","973a19fc661386cd":"1702ce7cec30e8849c59470f5356970264e5083ca9a9aaaa1ab2c800fe7340264cf8078753c878849758680e66ad3efaefa6f2a1500f4337fb173c9104b9babd4c02e46fef23fb6d28b9d1e7c6f2","20055ba21f5c0b55":"0ef070ee1bf5f89f85c7d66607f7306a132eb208539e98a55e0d2a9aa2f4ddfeac583ce001f7b965063f5f8ead17b59fb52c078db03a624cb48ec02d4b623d4f4cf063","841aa2e00c46c00e":"5fdcc3b77d552c895e9cab2100f1ade57b7cf2e07cd093017251336c27c7f17406cf82ad65592e73806628d8a86d33fc9bf91c7692607da92d","a126651f51c35fe0":"0c141efa44d2ba17b0987d667dda5c06ee8d66a3f740209f388fe667b25f3e9a14144af85cc3b7f6146ce49d9520cf06154d8f3217c1c024d8170ccfed","322cfa3694c1e62a":"8da1a09fa9e8c2f079d35e6f999a4df45290089d3a5a8aef7e79e67c318fd2f695a1f49db1f9cf11dc27d6955d98af73a950e207d2db677d93e909d46e","c77ab93a5747de82":"ab4c18dcae6429c782d35a9fdd8e802adb838475db3c41766ecc4b994e2ae3fef25f59c6b6682b3c6a29cd667a121d3a33356ef53180a0d131","d6ebfa3ff6525192":"902d999b07eb2f409419c967b471b891a1350d8809a19643421d9f6bb8016402cb2d949b07eb2fa908f952933b730d144291f760e3397fc2ac8d74d856a93b","4dc237beec81ff07":"5bcc9497c7f0f4bfcb6eae2e91e01e3caf3baa99bf880588fa685d6c82d33ec243ccc095dfe1f95f459b06d45b1a8b3c55d8412d553fef351ad4bdf7dd","ed96226dc904070d":"c495a1b6f7dd40809357d722ccc5e43d6a7d9456f9db6e30e6cd9d2b1d4764cfdc95f5b4efcc4d6002a273d9243e573d908a7ec9125a8ea10675748342","c01466863775c858":"b7bcc3cf12c46e5bc92316292103c154a7cc345e8c24f89c177e4db3b0df160815148fc108c62fa074db93c0bfe26ba101ce81db6f800274fdffa6245143fb89f9bcd0","b462f699ba99f3b6":"9df96c98e59814a13a1c72c5575a66c4ce00af9725cb5f5b2641cec6454835b7c4ea2d82fd94165bf0e6e73cf03e8c5a23ba460ac443b4f379","fed46ea4fbda75de":"8e73c78ab508594965540906852ba37f3633371bcbda8b03142378b9cd04dbf870890e703ef1f1b3faada1bc26315bfade98d7963e7070e816c1ff420dee5215c5629d99b71859ec","3c5b5aa80a2be69a":"d3e46d4321057028f423d3c0ee575d636e7c55588fd9212174e6d9acec480c52221f81b9bcfdf8d261db438314caa4c587fcb4f07a7f2394f1057d572ea3b4be98f33b522c1d708d","e821601158ef5a5f":"0ea297980e335f12c06a9ed4ed9154919ecde0d5363774509e6fc69d2f2e4a1016a2c39a162252f3689e192e336ae4683aa90a4dd98394df7ed22c1070","425eff2dcfc470c2":"9b30aa4051b47f7e5ea5ce55fa646586950a42e1d8405897941613201932489c47cb43badab67187fb1e43b77d9fde710408b66623a7a20794ecf0cbadddcf7dd425f15a49e9","36a6b9ff3535da73":"b920ed95dbe8e8688fed7adda6f65126799fef4f436ef4fec27544cb015811ffa120b997c3f9e5881818db276c0cca26837605cca3d81d6c2cceaf635e","1a5293ef6287a4cd":"57cf93a927940bea9ee855f1d3caa80d879898c9a15cf6a049df2767512552ed0ec1dda97e9613121b00f010763e2ff7429a7a4e5a9c1c21a848caebbab8ba4551","ff6506c301444568":"ec7f1336e88389319609f8f20c5b05591587e3134e2a53c263448eb3da2d2d68f47f4734f09284d102fd7509e859e7deee4508a5aebdb2458dcc6f1b85","8ab7cb43414c4289":"f7fd8a46adaa09e3c107c834eedbdb22b5285e22024e59cc13618915611c8c2721066e46bbaa095966e545cf5a2c4c2041afa5caf9fea068798810fff9f418c8bdefc619","8ef617a565e68f4a":"267b229feb0ba76f7512fff795e48b05f07d90eed73680a54bf5b085dcce081b72616e91f109e895edea726421f1668c1aff7a5236a0df","847d57c9d6604a8a":"1382b940105b074ab99c50adfbcd7f45711ab181cbc296ae8df73711c7d4d6f14a91f85a085705b15c66df557e5eca509c9a5a1f21747f3dd2","3f02c3e7afaf29a6":"84df92922d81cd1d7ab39e2129ce8f7cab25c9a52bcfa7c5381c19af34b83505ddccd388358dcfe7bb4903d9a4bc66e34aba2117c0734a6f67","7dca72d4d69e8f9f":"7ddb57143b236a5ac240327539ffe08c67cc88a44af876ef82203c5fca7693953cd91b072e3b6aae40baf08fa40647e88f746225a6449c7a6bab63","020d40c84451ef65":"5fd067f31f0f7e66361265df38474c0e2f4cac1ca861d01fd5f6d5c948104012ae2b8a0982f7f69ca3eaef64b55db48bc7e74c995dc52bf5d71452328bf9c8f214c63ae7141d7ec3","bf51b258d18689a8":"c2679e72470efad5598d1eea710ee771b690d37f7f8e62abf3770e25b9da5abeda67ca705f1ff734fc799110bbf557893df438cd96368a161de8eeb6e6","cd8e9c8f3622ba50":"636a47b1243f288eccf1bd647dc1516f13144b5e1ac409af65b5cfa310f26e277b6a13b33c2e256f6b052c9eb73bc46fe9f7a0eaf345e6338a2b272c4f","e84f0174d019d4ac":"8e349234cc73619450092bc99279b995a03ce28403a61e8db36a8468a4a66d01d73adc349571796df7e0a3291c8d366f643e0003f866f4045af36fd74d3c86a988","14e6f5ac1cb5e64b":"9a5e44b1c4444bef62e3075541df2a04df7b40fd6d0b83e308d83552ca406231db5c08a2d15d4b1be119dbaef326816035eeab4a85b36266e87e6a","f93dc1d4a818e294":"3994165da7243f67a4bb472ce432ad2c4ec7ab7b811c956950fb747dc0cf0fc5609a585dfe26279e0352d9cc4ec62ad7a5c549fc7adc7dd2b94194c02e59e7493f","4557570df33d0d7a":"7aa0cdffd0c6bae7863fc012c5f320e53dc7b2e0cdded1b1bf027f475b248be221a0c0ffd0c6ba0e18df68e64208cbe7df40492025653a0b5fbf92d6b7a8d4","dc4e96dc055c3056":"6ad1d854779d93fb39deb5d54d5f28469e6557cd3bf2532addb191949bd6bf8b2bd394476284930fba255e2fc45fd38177ffbf77da42bf973227ce","f52b2d47d2155cc5":"e018629e00f2dbe88c25e676f032ff7af0de9666e763a7aaedd922a4c569a127a11a2e8d15ebdb1c01de0a8c7fca741e1a577ed20fe246340c7d7d","d2fddeed7b3ef4cf":"f357f60ade7c452a5e7d6f49f8b01ed2bca64152b4f75538602ea7c30bbb73b5b255ba19cb6545dffb87afb2474893b65415ade05568bf838d89f8","060b8bf1a1479be2":"01058c151bf98d9aa123985fd337c3aa2041da6843da207717a9af53c687e6bb4007c0060ee08d6f09d953a54ece64cecac435f0a948c0ebf901f0","56f19132b018620a":"3c25d5943c393428a5f61b815483954d529affc1b828f48e350cdb5f4bf1d8aa652b9b94653b2cd0251f9b61f38f6dd6e7101d4e42cb1c3ddbb436cba56f33273a","24b5e7cc2eedb8df":"3812baecc25e061ec6319fdf50ccd244fa91ff5f1e2024d92f3a89d5706e0f1a611cf4ec9b5c1ee656d9333ec33978be306b645fe4c3cd4dc7a5616a9cf3eeb23e","47369121787eaf0e":"6a718e65e6bfb8f95a6803c7800ad4730f406b0470c14f1c91f902734d90ba37bb8a6a65f0bfb842cb8ba93c300535f6fae491c68b71b6b8f510809af77f2ed72265c23a","1451a2945cee860d":"15fcc05201bc54c66be3391ec0b6936f35eec2c6ccdd84877aa8635e56fa492b0dfc945019ad5927fb169ae41c4d2397b07252de24656d0191128ed109","464add38b828cca8":"1937ea3ffec73aa2acba733866f6d26df5cb6d55146d2627776c5ba1ac5831d55835a62cebde3a563d40a8c3d5f629a31c4a86e6fcd5cab796c404","1742494390b2c8bb":"a8ec965d0540402f3b3fe23cbbd6e6a7c1763b2e5e5fee17507215295dc16261f1ffd7461d4c42d4dcc450c51f4a64bf2df5d2bdbeea00bf0f","473b08e6f8f2af91":"2e6f1199df03d6b07af7536662560807bb5d8e19c9c0b9b03169f8a1cc58f45f366f459bc712db51e902f99d8a54ea80409d6793297a5727dddd170993","a1012dc725e91514":"1cf2dae972f2e9c90ef0320c03466786c9516b70f7c78ef0fd61ee28dac22af0edf298eb6ab1e92aab0aaefabfbce486339b90cf0e6f1347e4896fc86e239b1a45ad","f371be5ce8837aa8":"f42a2bf0cf1ea232fa39fe723e158e4edc6d09c0877b11bf0eb87305eb518a353bd0e20b7de70ac86fc058c9bbf70f4c35e5e96673f4ea58f50473ff08b937dcbf3c71ebc00ea297","ae3e4761d6a12fe7":"a2d3d56706f2a825c64fa03a8b8f0587b4e4294e697ec07e1853ce367b9444b3bad381651ee3a5c56eba08c05574be874f23c0da81c420c3f0ed21a024","53673718d6424869":"ba54b9879ee98f3e22903978277201956d80d9ec9792f88f1d5bcb7c9b2f87cf6cae7e8788e98f85b972b182b97de010982422096d0f000081c5d2971cc43524f14ef5d8","9df03566ceb0f39d":"8d8ca898778ebf891fb564b7fd6f28ec7daacefc9f4b0e20a1a40fcb417b9537958cfc9a6f9fb2689e41f74d37949714f6ce276272ffe1a4493ae5611e","9d7d10e01d6d8f3f":"a3780c1c7a47939d59798c3fe660f677425deb3d6cbf267a2a89f6f2fba3693af882cce7c8be3b9c707982c57d9951ccc94713b88414c7eadf2e0c2e013e91b99c6b5b0b70558772ed98099a","7b4067c983b9bc6c":"67d04905247706e8024bd90f1881177988671f5fcce41b04b20a3d72ac7c49cb3ec3081e3c7b0413eab152f79d1d8a6960eff5c42456f5aced","eb010026030e182b":"86ee5b728d2b3c11412b5bd1f3a5a82904466c92b215af55280e80853ac5639eddee56728d2b3cf9ebcac025745f6a2be6c19752589446c8c2906d37d26d3c","3fd3675453b68114":"f26d69f2790cf25f586404c0df3b5bfdabc34649e887a58a1af40ebfa6b191a026968ff26f0cf2e5fc87ac3a5f34ba785e67bda312125c217e1e96571e5c0848bc7725ad","4154beabb9599dd6":"f2fd24ca2d55038bb74f7f7e4ff3d0fefb98a78fd2627ed0b30bce5f969b0f53b3ff68d9384c037f26b5ba85ff0b4b9a110f4f3b3dfe90625e9f91","4e5c38d6d3742a52":"687745d1b59abb2251b777ead821c2b43e29435359087597ece810ac29f2098ab48d8ad1a39abb99d155f8116c2e2214caaeb998a39d756d0f03a445a91f90652567098e","0cbe5dc3939cf203":"a95ef01849ec3479932c1d88c22c2d2b6e7c263b6a24c464c8325e1a420d438ff25efd1849ec34901bccbb7d65d6e7d0d17cdcd8819028e529adb399aea51c","ace86a96964f64da":"feef55e08772af3c4159d65ab5348461784b70c760f55e1292632b9b8af06684e6ef01e29f63a2ddd1ac71a069ce176182a89b738d70b6ac78d0c708d5","e6969aa79b163f28":"933668c8b935d0581dcf952eec5aa5f21e27fa17479bfb084c1df141c928ca448b363ccaa124ddb99a3b18d432a0380bba431080a92a14b1a49e1ce996","a13203abefc8f201":"df92fd0b88f01bbc3977c4230cef43c3e1ca0557a30a431249800cc9e24e837a9e90b1189de91b48ba8d06d8b3efb9240a72e5d24a9fa3afa90f53","e36d418b8c1a04cf":"7348d5eb901d166a61540bdc5e796536c1ccc3d7199834be8a0366262a5640b5a7b21c110ce4b191c7ac8e67cf9ac0cd7a3a7cd5ed01ce7b709666dcc9bdf45538598bfa9b0f16ce","1cf5efe63e541304":"e0cb923e1222fd5c59a95aad6e35bce50b43cc02cb41cf6fc41bbd23caa5312db4d0de300820b2a7e550f031ed255c5de3c021902ad290","94319eb083d6c6b7":"ddcbfc5c34565b4ea59fe144b177be49ef38569d182072fb5afd3064071d4bfe86cbf15c34565ba7337f46b0208d74b25338ac7ef394937fb14bd9f6eb8614","d4865c8a2f52ef43":"8efb3ce1f92b9833caa1edcc0bbc6bf9e2525b0989a9f365a183cdb331ce9438cff970f2ec3298c6605a08368245c89d08c5bbbd692d1ddc4f2792","46fd8b892f08ad6c":"a94b33f1d276b369d8df0e26d1369c610d1d4253ca70b303e9f4afc434c1a4b9fd507fffc874fc934026a6ba4a267df8e0a3adc225d4ec","b73a3ac95a937113":"4f83dfdf78b688ba01b858e71acc2e74e3c80d2ad0c7dfd7c14be39833d515b557838bdd60a7855aab4dfc1dd036b574193de69e3143326c20fe0d126c","2dd6261480627d44":"86737cc38ce8308a0b1a2fa09c8d585ae607f00b628ae9a6754151798b43ac98c77130d099f9227089e2a214346fd4a00b1519ba8a11011698c55128","356486ac3d737c3a":"224d24007a878db26f61f464a99a41a69c815097068adca9853377fbe04cc066634f68136f969f48f1985cd00d78c9a40014b81fef1f32106a8b77aa","80417d228e258999":"3f6c326bc1b19c477be48af0fee4d5f4355b5d8b9fd0e6998558ad8441de6c6c276c6669d9a091aeff1e1f0956515feecddec03e705d0e0c68eb4438418f","63c2cd10bc78570e":"fed6f5f63b392901d94ee12f5e29e7f4a000d355b5d6354a9992e3aacc2de339a7c5b4e5313b27f959fb6cccfb2b7b6a49b03bc45465d8f499c3","58ff73543cb2172f":"95f42f799ab9e1576cd888952721878e45f62e02a436e584c7d9d13ca0a6cad86cf46d7b82fae1b5f5221162b9317d05bc509b9a47901e4ad63950d437464c30d6f43c","46bf8d72f36afa3a":"a61fc45e9af8e5f4bfe3403d20e271d7bf2b5b8ffb36c45c0cb4b9fb3ea76105ff0c854d90faeb0c3e57e4dfa71886c65fbeb23a1bab2aee0ce5","0bf1e8b31b66e0df":"494f06a087f10c6edbd3588cf266403e5d3e0172fce7f283313b62053d4e4c5d105c47b38df302964067ff6e6364dca5bcb4e9c91571191f316a","da3c93dac79fc754":"98ed703c1c2c11a7052ddddca595e915a0dfa4cabd795c2947149275e328ff97c1fe312f162e1f5ea1984c3e346e27fd1fce4c4c50cab3994745","9f1784aa2493f17b":"114c2131ed570db6959ce562cbd4d24fb871a869d3a17f803e6518cc9bd03ac1094c7533f546005f1467439a4e60765540f435dc3239963ad1d1f37f9b81","8be34d309028c544":"aa067086d90a2abc3620dddf79ae46bf0292307c3d060421641411ac8aa9446cf1067d86d90a2a55a0c94624d056c30ba688c8f6a0b2e5ac8c9dff126519443d","9facd5eab8c20abe":"8166219571a4bdebd26fc07cd48efd7e19594065d35ef13dfe63e24588c61669d87560867ba6b31344da459f7174106ff9e5a8eb33e01da5fe32","00db6f9011224858":"e058ccab30c84fa394a5fefec76f3c8471930b7a50d5e3f56854793a4b0d3716a15a80b825d95d591d5c5a4b508dbb7fb482ebcfb96b0a6885ee796b","7c2176be62baa194":"34493f51e81fa3a89bba1f09929f222b73b596f06284116447e63d6e83dfd15a97c1735ff21de2532643bbe01a76b32987326d19993be9ffda5ddcf76a6031c47d52730e","e75e3141d1a94ba0":"1482d973b205754b15f97dc1d97285cb5fc396ccc0f7e3c4db57a35f6ad34a55b70a957da80734b19a00de28519b14c9ab446d253b481b5f46ec42c7836caacb5d94952c","89ac8b3fbcb2aa01":"a10b410cc2a98dbf3604f2df0e3cde343eae10f60dbb8b2cf93a7c28a0ebdf05f8050f0c9bab9547a5ec573699c77434c464eb48f41c1699198795ba4a583fbdf854","0d8d8746aaf6a882":"223dd68e477310765ffd7f1ed30140fb90ae1e514fd649397963b657e80971f7753f9acf5f69128deb0ae3f774f5cff9252efcdeb41758d8ec8b24b958e0c2f724","bdeba237321b103e":"d3b67493966c7528cb6cb960335dd0fe1fd1f0adc173ca96fe28af173fda2ace88b67993966c75c06c840d9b95a55db3e54c090b5cc6232216b742a7d3622a9f","cc9ff1a0798dde62":"36028c996948fab25e41593bc17c3864c2f0b7dea1168b8d76b129c20c2af1292e02d89b7159f75bdfbaffc34ec9bd87640a5acc49886305982fc7480c7b","46054e9c896a596d":"6111359c8e345cc078646fe1cd184f616e77625aabbc4cca5eb233177a4a76c290ebf59c98345c7bff87c51a7aefd989ff7b9adf1f14ae405c2ea6fecfa2f0282b06689cc9","3be923828ca72ab4":"b79309a74745b17c3d947ad6f1c2eff0d07f39b7c8d81d542e765174bce3e782f69145b45254a386a26cff625621450a3d6dd132216ff0d2c4c95125","7a7eb93f6091178e":"8b1d692013db3a725c672565db8807aefa79b81693d0f635521a6e9eca4c4ce1d20e283319d9348acdd383867e73cabc12ef5082725017a2524b","06a6c9453a92a86a":"03194e07ad91f72b5c67d930ff288b0aaac8bafe05f57c5640c31f080907457b421b0214b880e5d1c99e7e856cca0cf168da5349ed4796c1a8701f59","e19466aa997f5d62":"e83929dc821a31fa3c2b1a847c67fcfcada04a00f7309c1a7a36def4725659e7b33924dc821a311294c3ac7ef79f7fb1573db3a66a87749092aa37719beb59b6","ce55de375455eb16":"7fdc0466031836ad1b2e6ae7d17e9dd02e20331ef298461055875e534af00e7367dc50641b093b4488d5c31e79ca3a32a722af951b2cae84bf3bb4e04aa1","f084684faa41e47f":"9ead411be1452feb8b4afadb8da4dc8712c137f98b1f6d1a1eb66b5fb0ee214dc7a30f1bb847371310a250320c5e577eb68ccd6472b9f180f63482e35b69cfffc7f2","c5089620ce9eaf80":"dd26256b8dd908cde2950ef95e05495865f1f8f4ab22d4298105d79dc2765747c526716995c805247f6ea301c9b0c2429d74654243a13cbf6c9a3f23c227","38b7661ce03a6515":"f8cca3004abb4c0af527511c6e4ffe1977bec6847de557eeb2ef6ae509792ef6a3ccae004abb4ce374cecee7c8b770acfca43e01e053be535b598066e3c72ea7","51719ed9f0c6a2f2":"bbf1be1ace75766b22228a534ecab72528a5a9838694db99ef76488fc9cb417afaf3f209db646491bbdb29e6cb283627b42e403c6e13311805c448de","fb7f12de54926059":"5a8f81e87fa6dfc39cd96e8e94977990e9bbac68cac2a1d2a0894bcd0ea95ff51b8dcdfb6ab7cd383720ca3b1175f892753045d722454b534a3a4b9c","f1a9ef28769ee12f":"71ed256f5a3c1b893fdbe44a7113dedbe24f66298d6eb412cbab8d9504967dc32aed286f5a3c1b60a1335eb0faea7a9618d29f8f11e85daa233f632ee82c7d92","fda20d15f8860170":"f783d54d9d90101230d91503a41f4174e27a4c04083f803a8fefd72ab7e17e60b681995e888102e8be2198b70305b9e47ff1acbde0a36089656cd77b","5220d3568ba86ced":"9f49aa1cd62b1db54fdacaa45670ac29c1ef5d9d7f58f5245280404dbdb8c0573de1e612cc295c4fd023624cfc993bd26befa75784e60c83cd38a8cc540228d1d65de643","9ab46c8426046076":"e22a1b91a0935fb1a4655d2825086ed6793123ad8ba8f77c6ad8154b5746bd95fa2a4f93b88252583c9fded0b645944b8097be1e6a3e1ff8836cfff05717","1f689e1dd2630af9":"4faacd4b459877bc7913eecee7d5702e3b7acc1300228e1e5d564afc9fa4767416b98c584f9a7945dea67d2d4d2eb13fdafd25aaee9b6e805d07","f83694f7d676ba8d":"f79c02f85d93ff3b567a2da1fedca4dbb79dbc83bfcde06c072c113d182ac75fae8f43eb5791f1c3d9ce8e436b2649c95f14553452700cdc077d","326ea99bbd39af99":"3676cb04b6df531cfb90876a80fc3322a5dbdb2853b52e536888ab5fa1348a7195fd870aacdd12e6666921812a1c96d62a203c2ab13dd59f803d4bea4aa464f57876d8","619b6713db24ed53":"70b33920888da31b2bd6c6660e79e6708588271d670df199856457a7a517d36631b175309d94a3efa52c049dbe8168ec1d9fce9889901b2369c408","3a18fa573e1c0f52":"7e809648d707bd28319dbff18e05c34e5e725e4a8042cdcf7b953a364b3b644a25809b48d707bdc2b97c30051dff09b5e272a4a968f126469429d587a2933b","b8a7867f45d4bfcc":"f820c260ed0cbaa1987a06c25632a23692532b5e89ffcff8b248eb2de96a646fb9228e70f815ba543280c639e6cb09527bc3caeb637c254a58eeb4","b04e42b93a8c4afb":"a3b5a542b78aeef2d9f6abbb4f8a701d017035a5b63536a5e0e1ecab99d0c201fabbeb42ee88f60a481d025aca7ef11fb4f5d6014df3df270060023a726a28a9a5","29ba8f6a6fc1ef15":"a8f02978fca7784d57f2f184b82db44f4507fff91c372ffb7d1680bb7af7d19ae9f26568e9be78b8f209167e31d531d3d5101f6ef2bbc4439cb0df","d3d46dc8e43522cd":"45ab97199f0e93778c1b510632de102dae6ea84221f9d99e66c7ba479d85ff6c1eab9a199f0e939c25fbf4f39825f9d73d6e52bfc87031068e5851fd722da0","08cd8ac836dd53f5":"36a5a87939cf1bf45cc783659dc6786f2741e7e12700a2cee7f7e3fb7c10acee6da5a57939cf1b1ff6261090353cbc6dc5c61c21ce814a560e65027c95b8f3","f5ef7ba69a0068e4":"bbb8b15278e0485755ea681c32ccdc38f1ba5c67cce0bd04e580cd526f4e37c0fabafd426df948a2ff118de6bb357f5c1825b7d3266651bd0a2492","20ddc0886da581b2":"3d0033279e771269c1e2c528bf01ed3762b27613d62574404dfcc21170b860c49faa848f867b10931b1857d032eb65d7c447d2e83c2796c7b63c2b9a9a0c8c5372176a27d9","3362c8e279355364":"763b827797e0da3f9842170decfe89d8975bca86543eaa007b611a02e0c5ddc3d5a835df7443dacb01b8dcf779060c333cba4573f1c54dfaee61e0ee0875305b342ede649ce285","7202ca0bbf679c74":"45dd9af342f8a245828dc5d0861308302c54ad98903003ca9545ebcbd75f81801cd3d4f31bfababd11675c302ce78fcbc7564f106bfceb707bda025539e26e1343","908475d64bfd3534":"b3bf52c28500ce3ff8b9720dfe10bfc87a6b373d0122be394d6369879f20a545e8bf5fc28500ced45d58f7f96deb5733ca929359e8b251afa6f88631758afa","8d192007964faf3b":"1e39b31b162557c2c673c7419af8624405c26c1636f84be1b8e4469b7dde4cf05f3bff0b033c5736458820ba2800e820ec58848edf6fa05f544e19","84afd1e2feb4a75a":"808afce459535dae844b009154ee731182c2934a8e31d67dad13428815ba1079db8af1e459535d440caa8d64f1ecc694616669a366893fc74486aa3dfb124f","443a2da81949fbec":"b2d77158ed4f83fc469265b207554306fd45bd268435391894bffcdf2218084eaad7255af55d8e1dd766e249efaef3fe762154b86c81d5877b2113797d","09114bdb3d8cf6eb":"082030f976243b4162b86cb479f94a64df6ed84fb6ef7e9a4ae2cada791eedf353203df976243babee59fa40e802a6663de623835e55962fa47c25539395b2","fa68d0310b3a71f9":"b7273fbaa5fb75fc5367b59a337cd2f80ae89de74c8da63975b38bec1c004f964adcd9411502d5fc41669b60b8845dbbf0756441a60d46918015895999e3eb6d883468aaafe96117d58d133f","9074d8d85b3c04be":"2f1bf7338ca18041d008e6651beca0e722b897d66dcf3696cc6bb3c38db2e5ed741bfa338ca180aa79e84c919c1749e5c03f6c16844fdd1425fc595c641aba","2343f80fca737911":"a06c4a98efa2fc648dd2dea996ecca026578f11a56a3cbe7f2492727d1f5b88cfb968363515a7365a0d3fda8ab1763faee3b0b87af05217a12ecd3b62b3f4217fb6c608becb6ee8f3a394c450348","4dd8d547d9e69640":"f8d770c8182661036c8eaaa3c5879ce3e58c29b221cafeb2bb2f4205dc23e49caccc3cc602242ef8d176203f5d9e7067091fc700cb51a1","7054bb34353b6765":"16b4144af4c0c7eadeb734b8c13c44b25f19f0c88e0ffd3e8081d05470d5a3270eb44048ecd2ca0b5e43a74326c6d7b2a5e91875639214a96b3130fc2f","4d22db256a87a733":"cd31e5a614d799a0b050fbdee05ed148f3b29d7869fecd66e885fef8c2f61c6d6ea2533ef77d63cb2ba473242c5c33cf08046bc59255cd9c267e4e004a92f4dc8023bfb518c38e5a74","babeeb77f4f7d61d":"123c2f39b6fd7b028511caa9842c0cac57076d12d18b82a7848c84b9c2d4b6db4b326139efff63fa15fa664817d9a6569dfdf6122b676a166a0d690a2c47585114","4b6cdcf613e30707":"99a2b1c45452bdae7dbc73d3e661c5053b19ac211b91f7adbd4a1e7e847d25fb4559583edfab1555d444fc6941834a07d1954c86ee3b0c46bfa899854494ae15d2b4eed05a4bbd0a","93fc022ea9f7ef52":"e00018514c1d1741a1313d622b201b3704a717ff2212d92d3ccce04f8e456f6233fbfc515a1d17fa3ad3b598b62ffab2f103ed3fd9aad9d7df245da10aa8dc8daa1a540e","989d3c7e64b8b407":"24d18071ade98dea6e7f3d9e57bf2e9ba7a372fb898966c27bb5b0dfec728ad83cd1d473b5fb800aca8bb565b044909b5d409b6866318b5395005f54b3","5262a3bfa4a4ea85":"74a888c51048c095e6508b40f88ac64adac4a297df8e0a167d2336609900a9d22db8c9de0844c26e0aaa00b877ee2fde34714a273438ebbe22","3ff5c7c7b3ead07c":"46220feabd31077a4eba478f0328e012f8284ff74a048b82da2a8e7e3056a5361d2202eabd310790d05aef7b84d30b101aafb437a2bb6b0a319961cfdefefa","9a7cc9d1338c2405":"4a6a73fd0e3090b98265384f79b73f3cac52a5d2819075169874d1cc8b4e55b4806a31ff1673905b019e8fb9c64c99c4271f5f4b791ae8af819553243ca4ef5a1335","a88228cbe79810ef":"2d5cd451fd2dbbab7526b00462938e9efcda9b45de2e62b4822da835afffaa0f355c8053e53fb64af2d223febe6913667fbe73f83e9b8800699c4293f0","016ad43293a1a383":"604d42342a105304f731f5db7a86115d2a22c3a829d899d7f32265dd4f02fc7e395d032f321c51fe29cb7623f7e0f9edcaa22812c94f7347ac","b06de18a04ce77a5":"5afcbe46728ccb947a9f3521324caf0b3edbe6cb861788e7dfbb1b1502771aa242fcea446a9ec674dd6bb8dadab63a0bc42e0e746da1605a3521f4905d","32642b4886545271":"0d0c1e24e52cc8783ef63f509db11a14689a5a2e875b18a2adf4f56064c665d0150c4a26fd3ec59899039baa574aa3149279b2936ec6f23847401ec83b","723dce175695e438":"3fb6fcc041cf6b9d54f2c4e44d37cd3ede09726bb2c59340b17dd10b6c526a077eb4b0d054d66b68f1092d1ed0ce6c5a37979be95d7a7bfb5ed98e","98c20bbc5839d183":"31612ce22f7b81599376663ce5a7614d9c95bc26a5fe52707a3214c65cbbe16e657a60ec3579cea30b8fcea07dbe81f97712579c446d0d","99a73e82a7efe26b":"870fa38f4496a7f162af82ed69460e16b7b9054e47245f6f8c4fe5ea5130af26c60def9f518fa705e7546b16d9be8b8a35aeeeffa8adb2f166c1ba","41f0b61ff1d393fc":"849dd446a8097e1c01997792d04596128dee2aab14eeeb46f948dbd075b69e3fdf9dd946a8097ef69d79d4677abf5ce931eed056fc5307c116da3755941ec1","6c380ffbd4133ffd":"c301fe5a516627aece9d3b60d791f430e5b31ebe7c9f7c93929ab99cdc29b7f79a11bf41496a255412668b98520c43290430f60d96279034cd","69c874411f4988bc":"c6e847a45ab0f11999cf2f123e909cd963a79be9d6be62f4c1094fbbfbef95b79de84aa45ab0f1f3182ea2e7946a5d23f0a7610a3e028f722b97a00f1665ca","37e4f6cb6a275165":"85880fdf522824c337caad54bbcc55cbecbbed76bb60bb3f297ba58af4995f96de8802df52282429b62b20a1113694317fbb179553d356b6c5fe45091c3100"};
+
+// 2. بيانات الفيديو التفاعلي والمحطات الـ 12
+const LESSON_DATA = {
+  "id": "fasting_interactive_video_2ac",
+  "level": "السنة الثانية إعدادي",
+  "entry": "مدخل الاستجابة",
+  "title": "أنشطة دعم التعلمات التفاعلية الذاتية: الصيام: أحكامه ومقاصده (فيديو تفاعلي)",
+  "telemetryLesson": "الصيام: أحكامه ومقاصده (فيديو تفاعلي) (دعم)",
+  "videoSrc": "siyam-audiogram.mp4",
+  "initialScenario": "شاهد الفيديو التفاعلي حول «العزيمة والرخصة في أحكام الصيام». سيتوقف الفيديو تلقائياً عند 12 محطة لتثبيت معارفك حول تعريف الصيام، وحكمه، وأركانه، وشروطه، والأعذار المبيحة للإفطار، ومقاصده.",
+  "questions": [
+    {
+      "id": "q1",
+      "time": 86,
+      "timeLabel": "01:26",
+      "station": "الفهم والتحليل",
+      "skill": "المهارة 1: تحديد القضية",
+      "type": "mcq_branch",
+      "prompt": "شبّه المتحاوران أحكام الصيام بالجسر المعلق؛ فماذا تمثل «فواصل التمدد المرنة» في التشريع الإسلامي؟",
+      "solutionKey": "القضية = موضوع الحوار + الكلمات المفتاحية المتكررة (الصرامة/العزيمة والمرونة/الرخصة).",
+      "options": [
+        {
+          "id": "a",
+          "text": "الرخص والاستثناءات الشرعية التي تراعي ضعف الإنسان وتمنع انهياره عند المشقة.",
+          "correct": true,
+          "feedback": "أحسنت! فالعزيمة تمنح العبادة هيبتها وصلابتها، والرخصة توفر المرونة اللازمة عند الأعذار.",
+          "branchText": "المحطة 1 (01:26): أدركت أن التوازن في الشريعة يقوم على التكامل بين العزيمة والرخصة."
+        },
+        {
+          "id": "b",
+          "text": "الصرامة الهندسية والالتزام الحرفي بالقواعد دون مراعاة أي ظروف طارئة.",
+          "correct": false,
+          "feedback": "تأمل التشبيه مرة أخرى: الأعمدة الصلبة تمثل الصرامة والعزيمة، أما فواصل التمدد فتمثل الجانب المرن."
+        },
+        {
+          "id": "c",
+          "text": "إسقاط جميع العبادات نهائياً عن المكلفين بمجرد الشعور بأي تعب خفيف.",
+          "correct": false,
+          "feedback": "غير دقيق؛ فالمرونة في الشريعة مضبوطة بأعذار شرعية ولا تعني إلغاء العبادة بلا سبب."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "time": 164,
+      "timeLabel": "02:44",
+      "station": "الأحكام والقيم",
+      "skill": "المهارة 6: استنباط الحكم الشرعي من نص",
+      "type": "evidence_highlighter",
+      "prompt": "انقر على الكلمات التي تدل على «حكم الصيام» (الفرضية والإلزام) و«غايته» في الآية الكريمة الآتية:",
+      "solutionKey": "الحكم = (وجوب/فرض) + موضوع الآية؛ من خلال صيغة الإلزام (كُتِبَ) وبيان الغاية (تَتَّقُونَ).",
+      "passage": "يا أيها الذين آمنوا كتب عليكم الصيام كما كتب على الذين من قبلكم لعلكم تتقون",
+      "targetTokens": [
+        "كتب",
+        "عليكم",
+        "الصيام",
+        "تتقون"
+      ],
+      "successFeedback": "استخراج دقيق! كلمة «كتب عليكم الصيام» تفيد الفرض والإلزام، و«تتقون» تبين الغاية الكبرى."
+    },
+    {
+      "id": "q3",
+      "time": 186,
+      "timeLabel": "03:06",
+      "station": "الفهم والتحليل",
+      "skill": "المهارة 5: صياغة المضمون",
+      "type": "sentence_builder",
+      "prompt": "ركّب من البطاقات الآتية جملة سليمة تحدد «أركان الصيام» كما وردت في الحوار:",
+      "solutionKey": "صياغة أركان الصيام تتضمن الركنين الأساسيين: تبييت النية ليلاً، والإمساك عن المفطرات من الفجر إلى الغروب.",
+      "tokens": [
+        "يقوم الصيام على ركنين:",
+        "تبييت النية من الليل قبل الفجر،",
+        "والإمساك التام عن جميع المفطرات",
+        "من الفجر الصادق إلى غروب الشمس."
+      ],
+      "successFeedback": "تركيب دقيق يجمع ركني الصيام الأساسيين بوضوح."
+    },
+    {
+      "id": "q4",
+      "time": 245,
+      "timeLabel": "04:05",
+      "station": "الأحكام والقيم",
+      "skill": "المهارة 8 و9: استخلاص القيم وتوظيفها",
+      "type": "match_pairs",
+      "prompt": "في ضوء حديث: «إن الله يحب أن تؤتى رخصه كما يحب أن تؤتى عزائمه»، اربط كل مفهوم بما يناسبه:",
+      "solutionKey": "القيمة أو المفهوم يُفهم بربطه بمظهره العملي داخل الشريعة.",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "العزيمة",
+          "right": "الالتزام بالأصل الشرعي وأداء الصيام عند القدرة"
+        },
+        {
+          "id": "p2",
+          "left": "الرخصة",
+          "right": "الأخذ بالتيسير الشرعي عند تحقق العذر كالسفر والمرض"
+        },
+        {
+          "id": "p3",
+          "left": "رفع الحرج",
+          "right": "مقصد شرعي يرحم المكلف ولا يكلفه فوق طاقته"
+        }
+      ],
+      "successFeedback": "مطابقة موفقة بين المصطلحات الشرعية ومعانيها التطبيقية."
+    },
+    {
+      "id": "q5",
+      "time": 294,
+      "timeLabel": "04:54",
+      "station": "التعبير والاستدلال",
+      "skill": "المهارة 15: الاستشهاد والتصنيف",
+      "type": "categorize_bins",
+      "prompt": "صنّف المعطيات الآتية إلى «شروط وجوب الصيام» وما «ليس من شروط الوجوب»:",
+      "solutionKey": "شروط الوجوب الأربعة المذكورة في الدرس هي: البلوغ، العقل، القدرة الصحية، والإقامة.",
+      "bins": [
+        {
+          "id": "bin1",
+          "label": "من شروط وجوب الصيام"
+        },
+        {
+          "id": "bin2",
+          "label": "ليس من شروط وجوب الصيام"
+        }
+      ],
+      "items": [
+        {
+          "id": "i1",
+          "text": "البلوغ والعقل",
+          "bin": "bin1"
+        },
+        {
+          "id": "i2",
+          "text": "القدرة الصحية",
+          "bin": "bin1"
+        },
+        {
+          "id": "i3",
+          "text": "الإقامة (عدم السفر)",
+          "bin": "bin1"
+        },
+        {
+          "id": "i4",
+          "text": "الغنى وامتلاك المال",
+          "bin": "bin2"
+        },
+        {
+          "id": "i5",
+          "text": "المرض المزمن المُقعد",
+          "bin": "bin2"
+        }
+      ],
+      "successFeedback": "تصنيف سليم لشروط وجوب الصيام وتمييزها عما يسقط الوجوب أو لا يشترط فيه."
+    },
+    {
+      "id": "q6",
+      "time": 339,
+      "timeLabel": "05:39",
+      "station": "الفهم والتحليل",
+      "skill": "المهارة 4: تحديد التعليل",
+      "type": "mcq_branch",
+      "prompt": "لماذا يضع شرط «النية» حداً فاصلاً بين الصيام كعبادة وبين الإضراب عن الطعام أو الحمية الغذائية؟",
+      "solutionKey": "التعليل = ربط الحكم بالسبب المفسّر له (توجيه القصد لله تعالى يحوّل الامتناع المادي إلى عبادة روحية).",
+      "options": [
+        {
+          "id": "a",
+          "text": "لأن النية توجّه الامتناع عن الطعام ليكون قربةً وطاعةً لله لا مجرد عادة جسدية.",
+          "correct": true,
+          "feedback": "صحيح! فالنية تثبت أن الصيام عبادة قلبية وروحية قبل أن يكون امتناعاً مادياً.",
+          "branchText": "المحطة 6 (05:39): ميزت بين الصيام الشرعي (العبادة المقرونة بالنية) وبين الامتناع العادي عن الطعام."
+        },
+        {
+          "id": "b",
+          "text": "لأن النية تزيد من المشقة الجسدية والشعور بالجوع خلال النهار.",
+          "correct": false,
+          "feedback": "انتبه: المتحاورة أوضحت أن النية لا تزيد المشقة بل توجه القصد."
+        },
+        {
+          "id": "c",
+          "text": "لأن الحمية الغذائية تُشترط فيها النية من الليل أيضاً.",
+          "correct": false,
+          "feedback": "غير صحيح؛ الحمية أمر دنيوي لا يشترط فيه تبييت النية التعبدية."
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "time": 391,
+      "timeLabel": "06:31",
+      "station": "التعبير والاستدلال",
+      "skill": "المهارة 14: تمييز الصواب من الخطأ",
+      "type": "sentence_builder",
+      "prompt": "ركّب الحكم الشرعي الصحيح حول «إفطار المسافر» رداً على من يظنه ضعفاً في الإيمان:",
+      "solutionKey": "عرض السلوك على قواعد الشرع: الأخذ برخصة الإفطار في السفر طاعة وامتثال لأمر الله.",
+      "tokens": [
+        "إفطار المسافر",
+        "ليس ضعفاً في الإيمان،",
+        "بل هو رخصة شرعية",
+        "وامتثال لأمر الله تعالى."
+      ],
+      "successFeedback": "أحسنت! فكسر روتين العبادة امتثالاً لأمر الله هو قمة العبودية."
+    },
+    {
+      "id": "q8",
+      "time": 479,
+      "timeLabel": "07:59",
+      "station": "الأحكام والقيم",
+      "skill": "المهارة 7: تحديد حكم سلوك وتعليله",
+      "type": "mcq_branch",
+      "prompt": "ما حكم صيام المرأة الحائض والنفساء، وما علة أمرها بقضاء الصوم دون الصلاة؟",
+      "solutionKey": "حكم السلوك وتعليله = غير جائز (تفطر وجوباً) + لأنه يشترط لصحة الصيام النقاء، ويُقضى الصوم دون الصلاة دفعاً للمشقة.",
+      "options": [
+        {
+          "id": "a",
+          "text": "تفطر وجوباً وتقضي الصوم ولا تقضي الصلاة؛ لأن تكرار الصلاة خمس مرات يومياً يجعل قضاءها شاقاً بخلاف الصيام.",
+          "correct": true,
+          "feedback": "إجابة متكاملة! النقاء من دم الحيض والنفاس شرط صحة للصيام، والشريعة ترفع المشقة البالغة.",
+          "branchText": "المحطة 8 (07:59): تعرفت على شرط الصحة (النقاء من الحيض والنفاس) وعلة القضاء."
+        },
+        {
+          "id": "b",
+          "text": "يجوز لها الصيام إذا لم تشعر بأي ألم جسدي وتقضي الصلاة فقط.",
+          "correct": false,
+          "feedback": "خطأ؛ فالنقاء من الحيض والنفاس شرط صحة لا يرتبط بوجود الألم، وهي تقضي الصوم لا الصلاة."
+        },
+        {
+          "id": "c",
+          "text": "تفطر وجوباً وتقضي الصوم والصلاة معاً بعد الطهر.",
+          "correct": false,
+          "feedback": "تذكّر حديث السيدة عائشة رضي الله عنها: «فنؤمر بقضاء الصوم ولا نؤمر بقضاء الصلاة»."
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "time": 524,
+      "timeLabel": "08:44",
+      "station": "التعبير والاستدلال",
+      "skill": "المهارة 15: الاستشهاد والتصنيف",
+      "type": "categorize_bins",
+      "prompt": "صنّف الأعذار المبيحة للإفطار الآتية حسب ما يترتب عليها شرعاً (القضاء أم الفدية):",
+      "solutionKey": "العذر المؤقت يُقضى في أيام أخر، والعذر الدائم (الشيخوخة والمرض المزمن) يُنتقل فيه إلى الفدية (إطعام مسكين).",
+      "bins": [
+        {
+          "id": "bin_qada",
+          "label": "يفطر ويجب عليه القضاء"
+        },
+        {
+          "id": "bin_fidya",
+          "label": "يفطر وتجب عليه الفدية (إطعام مسكين)"
+        }
+      ],
+      "items": [
+        {
+          "id": "c1",
+          "text": "المسافر سفراً طويلاً",
+          "bin": "bin_qada"
+        },
+        {
+          "id": "c2",
+          "text": "المريض مرضاً مؤقتاً يُرجى شفاؤه",
+          "bin": "bin_qada"
+        },
+        {
+          "id": "c3",
+          "text": "المرأة الحائض أو النفساء",
+          "bin": "bin_qada"
+        },
+        {
+          "id": "c4",
+          "text": "الشيخ الكبير العاجز عن الصيام",
+          "bin": "bin_fidya"
+        },
+        {
+          "id": "c5",
+          "text": "المريض مرضاً مزمناً لا يُرجى برؤه",
+          "bin": "bin_fidya"
+        }
+      ],
+      "successFeedback": "تصنيف متقن يميز بدقة بين أحكام القضاء وأحكام الفدية!"
+    },
+    {
+      "id": "q10",
+      "time": 557,
+      "timeLabel": "09:17",
+      "station": "الأحكام والقيم",
+      "skill": "المهارة 10: استنتاج الدروس والعبر",
+      "type": "match_pairs",
+      "prompt": "اربط كل مقصد من مقاصد الصيام الثلاثة بتجليه المناسب كما ورد في النقاش:",
+      "solutionKey": "الصيام يجمع مقاصد متعددة: صحية للبدن، واجتماعية للتكافل، وروحية لتحقيق التقوى.",
+      "pairs": [
+        {
+          "id": "m1",
+          "left": "المقصد الصحي",
+          "right": "إراحة الجهاز الهضمي وتجديد نشاط البدن (وحفظ النفس عند المرض)"
+        },
+        {
+          "id": "m2",
+          "left": "المقصد الاجتماعي",
+          "right": "الشعور بمعاناة الفقراء وإطعامهم فعلياً عبر الفدية عند العجز"
+        },
+        {
+          "id": "m3",
+          "left": "المقصد الروحي",
+          "right": "ترويض الشهوات وتحقيق التقوى والانقياد لأمر الله"
+        }
+      ],
+      "successFeedback": "ربط سليم يبرز تكامل مقاصد الصيام في الإسلام."
+    },
+    {
+      "id": "q11",
+      "time": 739,
+      "timeLabel": "12:19",
+      "station": "الفهم والتحليل",
+      "skill": "المهارة 3: استخراج المواقف",
+      "type": "evidence_highlighter",
+      "prompt": "انقر على الكلمات التي تحدد «جوهر التقوى» عند المريض الذي يفطر طاعةً لله:",
+      "solutionKey": "الموقف يحدد جوهر التقوى في الانقياد والامتثال لأمر الله لا في مجرد الألم الجسدي.",
+      "passage": "كبح رغبته الشخصية في الصيام وامتثل للرخصة التقوى هنا ليست في الجوع التقوى في الانقياد",
+      "targetTokens": [
+        "وامتثل",
+        "للرخصة",
+        "التقوى",
+        "في",
+        "الانقياد"
+      ],
+      "successFeedback": "رائع! التقوى هي الامتثال لأمر الله عزيمةً كان أو رخصة."
+    },
+    {
+      "id": "q12",
+      "time": 897,
+      "timeLabel": "14:57",
+      "station": "التعبير والاستدلال",
+      "skill": "المهارة 11 و12 و13: إبداء الرأي وتعليله وتقديم البديل",
+      "type": "guided_essay",
+      "prompt": "في ختام الفيديو: عرّف الصيام تعريفاً جامعاً بأسلوبك، واذكر موقفاً عملياً من حياتك يوازن بين التمسك بالعزيمة والأخذ بالرخصة مع التعليل:",
+      "solutionKey": "التعريف يجمع الركنين والغاية، والموقف يوضح التوازن بين الالتزام بالأصل وقبول التيسير الشرعي عند العذر.",
+      "modelAnswer": "التعريف: الصيام هو إمساك المسلم المكلف النقي عن جميع المفطرات من طلوع الفجر الصادق إلى غروب الشمس، بنية مبيتة من الليل، تقرباً إلى الله تعالى. المثال العملي: ألتزم بصيام رمضان كاملاً (عزيمة) لأنني صحيح ومقيم، لكن إذا مرضت مرضاً يضرني معه الصيام أقبل رخصة الإفطار وأقضي لاحقاً (مرونة) لأن حفظ النفس والامتثال لأمر الله مقدمان على الرغبة الشخصية."
+    }
+  ]
+};
+
+// 3. إعدادات الربط مع نموذج التتبع التلقائي الفعلي في Google Forms
+const FORM_CONFIG = {
+  actionUrl: "https://docs.google.com/forms/d/e/1FAIpQLSd_EUG5DQqUq1WeKaexa_66KFQzz75pgcQV11iph6-d9aS0WQ/formResponse",
+  entries: {
+    massar: "entry.2019384791",
+    name: "entry.140740128",
+    group: "entry.124213269",
+    lesson: "entry.564145403",
+    score: "entry.1624658256",
+    duration: "entry.471467150",
+    report: "entry.1217301709",
+    essays: "entry.1200708384"
+  }
+};
+
+function sha256(ascii) {
+  function rightRotate(value, amount) { return (value >>> amount) | (value << (32 - amount)); }
+  var mathPow = Math.pow, maxWord = mathPow(2, 32), i, j, result = '';
+  var words = [], asciiBitLength = ascii.length * 8;
+  var hash = sha256.h = sha256.h || [], k = sha256.k = sha256.k || [], primeCounter = k.length;
+  var isComposite = {};
+  for (var candidate = 2; primeCounter < 64; candidate++) {
+    if (!isComposite[candidate]) {
+      for (i = 0; i < 313; i += candidate) isComposite[i] = candidate;
+      hash[primeCounter] = (mathPow(candidate, .5) * maxWord) | 0;
+      k[primeCounter++] = (mathPow(candidate, 1 / 3) * maxWord) | 0;
+    }
+  }
+  ascii += '\x80';
+  while (ascii.length % 64 - 56) ascii += '\x00';
+  for (i = 0; i < ascii.length; i++) {
+    j = ascii.charCodeAt(i);
+    words[i >> 2] |= j << ((3 - i) % 4) * 8;
+  }
+  words[words.length] = ((asciiBitLength / maxWord) | 0);
+  words[words.length] = (asciiBitLength);
+  for (j = 0; j < words.length;) {
+    var w = words.slice(j, j += 16), oldHash = hash;
+    hash = hash.slice(0, 8);
+    for (i = 0; i < 64; i++) {
+      var w15 = w[i - 15], w2 = w[i - 2];
+      var a = hash[0], e = hash[4];
+      var temp1 = hash[7] + (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25))
+        + ((e & hash[5]) ^ ((~e) & hash[6])) + k[i]
+        + (w[i] = (i < 16) ? w[i] : (w[i - 16] + (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))) | 0);
+      var temp2 = (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22)) + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+      hash = [(temp1 + temp2) | 0].concat(hash);
+      hash[4] = (hash[4] + temp1) | 0;
+    }
+    for (i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+  }
+  for (i = 0; i < 8; i++) {
+    for (j = 3; j + 1; j--) {
+      var b = (hash[i] >> (j * 8)) & 255;
+      result += ((b < 16) ? 0 : '') + b.toString(16);
+    }
+  }
+  return result;
+}
+
+function sha256Bytes(str) {
+  const hex = sha256(str);
+  const out = [];
+  for (let i = 0; i < hex.length; i += 2) out.push(parseInt(hex.substr(i, 2), 16));
+  return out;
+}
+
+function decryptStudent(rawCode) {
+  const code = rawCode.trim().toUpperCase();
+  const h = sha256(code).slice(0, 16);
+  const encHex = ROSTER_MAP[h];
+  if (!encHex) return null;
+  const key = sha256Bytes("KEY:" + code);
+  const bytes = new Uint8Array(encHex.length / 2);
+  for (let i = 0; i < bytes.length; i++) {
+    bytes[i] = parseInt(encHex.substr(i * 2, 2), 16) ^ key[i % key.length];
+  }
+  return JSON.parse(new TextDecoder("utf-8").decode(bytes));
+}
+
+let currentStudent = null;
+let isReviewMode = false;
+let activeCheckpointIdx = null;
+let currentScenarioText = "";
+let progressLog = [];
+let sessionStartTime = null;
+let timerInterval = null;
+let finalDurationSeconds = 0;
+
+function formatClock(sec) {
+  const m = String(Math.floor(sec / 60)).padStart(2, "0");
+  const s = String(sec % 60).padStart(2, "0");
+  return `${m}:${s}`;
+}
+
+function formatArabicDuration(sec) {
+  const mins = Math.floor(sec / 60);
+  const rem = sec % 60;
+  if (mins === 0) return `${rem} ثانية`;
+  if (rem === 0) return `${mins} دقيقة`;
+  return `${mins} دقيقة و ${rem} ثانية`;
+}
+
+function getSupportTelemetryLessonTitle() {
+  const raw = (LESSON_DATA.telemetryLesson || LESSON_DATA.title || "نشاط دعم تفاعلي")
+    .replace(/^أنشطة دعم التعلمات التفاعلية الذاتية\s*:\s*/i, "")
+    .trim();
+  if (/\(\s*دعم\s*\)$/.test(raw) || /-\s*دعم$/.test(raw)) return raw;
+  return `${raw} (دعم)`;
+}
+
+document.getElementById("btn-verify-code").addEventListener("click", () => {
+  const input = document.getElementById("massar-input").value;
+  const errBox = document.getElementById("auth-error");
+  const confCard = document.getElementById("auth-confirm-card");
+  errBox.classList.add("hidden");
+  confCard.classList.add("hidden");
+
+  const student = decryptStudent(input);
+  if (!student) {
+    errBox.textContent = "رمز مسار غير موجود ضمن لوائح الأقسام المعنية (1/8، 1/9، 1/10، 2/9). تأكد من كتابة الرمز بشكل صحيح.";
+    errBox.classList.remove("hidden");
+    return;
+  }
+  currentStudent = student;
+  const storageKey = `submitted_${LESSON_DATA.id}_${student.m}`;
+  isReviewMode = localStorage.getItem(storageKey) === "1";
+
+  document.getElementById("student-welcome-text").textContent =
+    `مرحبا بك: ${student.n} — القسم: ${student.c}`;
+  const warnEl = document.getElementById("connection-warning");
+  if (isReviewMode) {
+    warnEl.textContent = "وضع المراجعة والتشخيص مفعل (سبق لك إرسال إنجازك الأول؛ يمكنك التدرب الآن حتى بدون اتصال بالإنترنت).";
+  } else {
+    warnEl.textContent = navigator.onLine
+      ? "الإنجاز الرسمي الأول: سيتم تسجيل نتائجك ومدة إنجازك تلقائيا عند إتمام المحطات."
+      : "تنبيه: يبدو أنك غير متصل بالإنترنت حاليا. يرجى الاتصال بالإنترنت لإتمام التتبع الرسمي الأول.";
+  }
+  confCard.classList.remove("hidden");
+});
+
+document.getElementById("btn-start-lesson").addEventListener("click", () => {
+  document.getElementById("auth-screen").classList.add("hidden");
+  document.getElementById("lesson-screen").classList.remove("hidden");
+  document.getElementById("hdr-mode").textContent = isReviewMode ? "وضع المراجعة والتشخيص" : "الإنجاز الرسمي الأول";
+  document.getElementById("hdr-student-bar").textContent = `المتعلم(ة): ${currentStudent.n} | القسم: ${currentStudent.c}`;
+
+  sessionStartTime = Date.now();
+  const timerBadge = document.getElementById("hdr-timer");
+  timerBadge.classList.remove("hidden");
+  timerInterval = setInterval(() => {
+    const elapsed = Math.floor((Date.now() - sessionStartTime) / 1000);
+    timerBadge.textContent = `مدة الإنجاز: ${formatClock(elapsed)}`;
+  }, 1000);
+
+  currentScenarioText = LESSON_DATA.initialScenario;
+  progressLog = LESSON_DATA.questions.map(q => ({
+    id: q.id, skill: q.skill, attempts: 0, solved: false, essayText: "", solutionKey: q.solutionKey
+  }));
+
+  document.getElementById("scenario-container").innerHTML = `
+    <strong>توجيهات النشاط:</strong>
+    <p style="margin:6px 0 0;">${currentScenarioText}</p>
+  `;
+  renderCheckpointStrip();
+  setupVideoHooks();
+});
+
+function renderCheckpointStrip() {
+  const strip = document.getElementById("checkpoint-strip");
+  const doneCount = progressLog.filter(p => p.solved).length;
+  const pct = Math.round((doneCount / LESSON_DATA.questions.length) * 100);
+  document.getElementById("progress-fill").style.width = pct + "%";
+
+  strip.innerHTML = LESSON_DATA.questions.map((q, idx) => {
+    const log = progressLog[idx];
+    const cls = log.solved ? "done" : (activeCheckpointIdx === idx ? "active" : "");
+    return `<button type="button" class="cp-pill ${cls}" data-cp="${idx}">محطة ${idx + 1} (${q.timeLabel})${log.solved ? " ✓" : ""}</button>`;
+  }).join("");
+
+  strip.querySelectorAll(".cp-pill").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const idx = Number(btn.dataset.cp);
+      const video = document.getElementById("main-video");
+      if (isReviewMode || progressLog[idx].solved) {
+        video.currentTime = Math.max(0, LESSON_DATA.questions[idx].time - 2);
+        openCheckpoint(idx);
+      } else {
+        alert("في الإنجاز الأول، تُفتح المحطات تلقائياً بالترتيب عند وصول الفيديو إلى توقيتها.");
+      }
+    });
+  });
+}
+
+function setupVideoHooks() {
+  const video = document.getElementById("main-video");
+  const statusEl = document.getElementById("video-status-text");
+
+  video.addEventListener("error", () => {
+    statusEl.innerHTML = `<span style="color:#b91c1c; font-weight:600;">تعذر تحميل الفيديو. تأكد من وجود ملف الفيديو في نفس مجلد الصفحة.</span>`;
+  });
+
+  video.addEventListener("timeupdate", () => {
+    if (activeCheckpointIdx !== null) return;
+    // البحث عن أول محطة لم تُنجز بعد ووصل إليها الزمن
+    for (let i = 0; i < LESSON_DATA.questions.length; i++) {
+      if (!progressLog[i].solved && video.currentTime >= LESSON_DATA.questions[i].time) {
+        video.pause();
+        if (document.fullscreenElement) {
+          document.exitFullscreen().catch(() => {});
+        }
+        // منع التخطي إلى الأمام قبل إنجاز المحطة الحالية في الوضع الرسمي
+        if (!isReviewMode && video.currentTime > LESSON_DATA.questions[i].time + 2) {
+          video.currentTime = LESSON_DATA.questions[i].time;
+        }
+        openCheckpoint(i);
+        break;
+      }
+    }
+  });
+
+  video.addEventListener("ended", () => {
+    const allSolved = progressLog.every(p => p.solved);
+    if (allSolved) {
+      finishLesson();
+    } else {
+      const nextUnsolved = progressLog.findIndex(p => !p.solved);
+      if (nextUnsolved !== -1) openCheckpoint(nextUnsolved);
+    }
+  });
+}
+
+function shuffleArray(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function openCheckpoint(idx) {
+  activeCheckpointIdx = idx;
+  renderCheckpointStrip();
+  const q = LESSON_DATA.questions[idx];
+  const log = progressLog[idx];
+  const qBox = document.getElementById("question-container");
+  qBox.classList.remove("hidden");
+
+  qBox.innerHTML = `
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+      <span class="badge" style="background:#e0f2fe; color:#0369a1;">المحطة ${idx + 1} (${q.timeLabel}) — ${q.station}</span>
+      <span class="badge" style="background:#fef3c7; color:#92400e;">${q.skill}</span>
+      <span style="font-size:0.88rem; color:var(--muted);">المحاولات: <strong id="att-count">${log.attempts}</strong></span>
+    </div>
+    <h3 style="margin-top:4px;">${q.prompt}</h3>
+    <div id="activity-area"></div>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;">
+      <button class="btn" id="btn-submit-ans">تحقق من الإجابة</button>
+      <button class="btn btn-key" id="btn-show-key" ${log.attempts === 0 ? "disabled" : ""}>مفتاح الحل المنهجي</button>
+      <button class="btn btn-resume hidden" id="btn-next-q">${idx + 1 < LESSON_DATA.questions.length ? "متابعة الفيديو &#9654;" : "عرض التقرير الختامي &#10003;"}</button>
+    </div>
+    <div id="key-box" class="feedback-box feedback-key hidden"><strong>مفتاح الحل المنهجي:</strong> ${q.solutionKey}</div>
+    <div id="feedback-area"></div>
+  `;
+
+  document.getElementById("btn-show-key").addEventListener("click", () => {
+    document.getElementById("key-box").classList.remove("hidden");
+  });
+
+  document.getElementById("btn-next-q").addEventListener("click", () => {
+    activeCheckpointIdx = null;
+    qBox.classList.add("hidden");
+    renderCheckpointStrip();
+    const allSolved = progressLog.every(p => p.solved);
+    if (idx + 1 === LESSON_DATA.questions.length || allSolved) {
+      finishLesson();
+    } else {
+      const video = document.getElementById("main-video");
+      video.play().catch(() => {});
+    }
+  });
+
+  mountActivity(q, log, idx);
+  qBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+function mountActivity(q, log, idx) {
+  const area = document.getElementById("activity-area");
+  const submitBtn = document.getElementById("btn-submit-ans");
+  const nextBtn = document.getElementById("btn-next-q");
+  const fbArea = document.getElementById("feedback-area");
+
+  if (q.type === "mcq_branch") {
+    let selectedId = null;
+    const renderOptions = () => {
+      const shuffled = shuffleArray(q.options);
+      area.innerHTML = shuffled.map(opt =>
+        `<button type="button" class="option-btn" data-id="${opt.id}">${opt.text}</button>`
+      ).join("");
+      area.querySelectorAll(".option-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          area.querySelectorAll(".option-btn").forEach(b => b.classList.remove("selected"));
+          btn.classList.add("selected");
+          selectedId = btn.dataset.id;
+        });
+      });
+    };
+    renderOptions();
+
+    submitBtn.onclick = () => {
+      if (!selectedId) return;
+      log.attempts++;
+      document.getElementById("att-count").textContent = log.attempts;
+      document.getElementById("btn-show-key").disabled = false;
+      const chosen = q.options.find(o => o.id === selectedId);
+      if (chosen.correct) {
+        log.solved = true;
+        if (chosen.branchText) {
+          document.getElementById("scenario-container").innerHTML = `<strong>تقدم التعلم:</strong><p style="margin:6px 0 0;">${chosen.branchText}</p>`;
+        }
+        fbArea.innerHTML = `<div class="feedback-box feedback-ok"><strong>أحسنت!</strong> ${chosen.feedback}</div>`;
+        submitBtn.classList.add("hidden");
+        nextBtn.classList.remove("hidden");
+        renderCheckpointStrip();
+      } else {
+        fbArea.innerHTML = `<div class="feedback-box feedback-err"><strong>تأمل مرة أخرى:</strong> ${chosen.feedback}<br><small>تمت إعادة ترتيب الاختيارات لمحاولة جديدة.</small></div>`;
+        selectedId = null;
+        renderOptions();
+      }
+    };
+  } else if (q.type === "sentence_builder") {
+    let chosenTokens = [];
+    const renderChips = () => {
+      const pool = shuffleArray(q.tokens.filter(t => !chosenTokens.includes(t)));
+      area.innerHTML = `
+        <div style="font-size:0.9rem; color:var(--muted); margin-bottom:4px;">اضغط على البطاقات لتركيب الصياغة بالترتيب الصحيح:</div>
+        <div class="chip-target">${chosenTokens.map((t, i) => `<span class="chip in-target" data-idx="${i}">${t}</span>`).join("")}</div>
+        <div class="chip-pool">${pool.map(t => `<span class="chip" data-tok="${t}">${t}</span>`).join("")}</div>
+      `;
+      area.querySelectorAll(".chip-pool .chip").forEach(el => {
+        el.onclick = () => { chosenTokens.push(el.dataset.tok); renderChips(); };
+      });
+      area.querySelectorAll(".chip-target .chip").forEach(el => {
+        el.onclick = () => { chosenTokens.splice(Number(el.dataset.idx), 1); renderChips(); };
+      });
+    };
+    renderChips();
+
+    submitBtn.onclick = () => {
+      if (chosenTokens.length === 0) return;
+      log.attempts++;
+      document.getElementById("att-count").textContent = log.attempts;
+      document.getElementById("btn-show-key").disabled = false;
+      const isOk = JSON.stringify(chosenTokens) === JSON.stringify(q.tokens);
+      if (isOk) {
+        log.solved = true;
+        fbArea.innerHTML = `<div class="feedback-box feedback-ok"><strong>تركيب منهجي سليم!</strong> ${q.successFeedback || ""}</div>`;
+        submitBtn.classList.add("hidden");
+        nextBtn.classList.remove("hidden");
+        renderCheckpointStrip();
+      } else {
+        fbArea.innerHTML = `<div class="feedback-box feedback-err"><strong>الترتيب غير مكتمل أو غير دقيق:</strong> استعن بمفتاح الحل المنهجي وأعد ترتيب اللبنات.</div>`;
+      }
+    };
+  } else if (q.type === "categorize_bins") {
+    let selectedItemId = null;
+    const placements = {};
+    const shuffledItems = shuffleArray(q.items);
+
+    const renderBins = () => {
+      const unplaced = shuffledItems.filter(it => !placements[it.id]);
+      area.innerHTML = `
+        <div style="font-size:0.9rem; color:var(--muted); margin-bottom:6px;">انقر على البطاقة ثم انقر على الخانة المناسبة لتصنيفها:</div>
+        <div style="margin-bottom:10px;">
+          ${unplaced.length ? unplaced.map(it => `<div class="bin-item ${selectedItemId === it.id ? "selected-item" : ""}" data-item="${it.id}">${it.text}</div>`).join("") : "<small style='color:var(--muted);'>تم توزيع جميع البطاقات على الخانات.</small>"}
+        </div>
+        <div class="bin-grid">
+          ${q.bins.map(b => {
+            const binItems = shuffledItems.filter(it => placements[it.id] === b.id);
+            return `
+              <div class="bin-box ${selectedItemId ? "bin-active-target" : ""}" data-bin="${b.id}">
+                <strong style="color:var(--primary); display:block; margin-bottom:6px;">${b.label}</strong>
+                ${binItems.map(it => `<div class="bin-item" data-unplace="${it.id}">${it.text} <small style="color:var(--muted);">&times;</small></div>`).join("")}
+              </div>
+            `;
+          }).join("")}
+        </div>
+      `;
+      area.querySelectorAll("[data-item]").forEach(el => {
+        el.onclick = (e) => {
+          e.stopPropagation();
+          selectedItemId = selectedItemId === el.dataset.item ? null : el.dataset.item;
+          renderBins();
+        };
+      });
+      area.querySelectorAll("[data-bin]").forEach(el => {
+        el.onclick = () => {
+          if (!selectedItemId) return;
+          placements[selectedItemId] = el.dataset.bin;
+          selectedItemId = null;
+          renderBins();
+        };
+      });
+      area.querySelectorAll("[data-unplace]").forEach(el => {
+        el.onclick = (e) => {
+          e.stopPropagation();
+          delete placements[el.dataset.unplace];
+          renderBins();
+        };
+      });
+    };
+    renderBins();
+
+    submitBtn.onclick = () => {
+      if (Object.keys(placements).length < q.items.length) {
+        fbArea.innerHTML = `<div class="feedback-box feedback-err">يرجى تصنيف جميع البطاقات في الخانات قبل التحقق من الإجابة.</div>`;
+        return;
+      }
+      log.attempts++;
+      document.getElementById("att-count").textContent = log.attempts;
+      document.getElementById("btn-show-key").disabled = false;
+      const allCorrect = q.items.every(it => placements[it.id] === it.bin);
+      if (allCorrect) {
+        log.solved = true;
+        fbArea.innerHTML = `<div class="feedback-box feedback-ok"><strong>تصنيف صحيح ومكتمل!</strong> ${q.successFeedback || ""}</div>`;
+        submitBtn.classList.add("hidden");
+        nextBtn.classList.remove("hidden");
+        renderCheckpointStrip();
+      } else {
+        fbArea.innerHTML = `<div class="feedback-box feedback-err"><strong>بعض العناصر في غير موضعها الصحيح:</strong> راجع البطاقات المصنفة بالاستعانة بمفتاح الحل المنهجي ثم أعد المحاولة.</div>`;
+      }
+    };
+  } else if (q.type === "match_pairs") {
+    let selectedLeft = null;
+    const matches = {};
+    const leftList = shuffleArray(q.pairs.map(p => ({ id: p.id, text: p.left })));
+    const rightList = shuffleArray(q.pairs.map(p => ({ id: p.id, text: p.right })));
+
+    const renderPairs = () => {
+      const pairedRightIds = Object.values(matches);
+      area.innerHTML = `
+        <div style="font-size:0.9rem; color:var(--muted); margin-bottom:6px;">اختر عنصرا من العمود الأيمن ثم انقر على ما يناسبه في العمود الأيسر:</div>
+        <div class="match-grid">
+          <div class="match-col">
+            ${leftList.map(l => {
+              const isPaired = Boolean(matches[l.id]);
+              return `<button type="button" class="match-card ${selectedLeft === l.id ? "selected" : ""} ${isPaired ? "paired" : ""}" data-left="${l.id}">${l.text}${isPaired ? " ✓" : ""}</button>`;
+            }).join("")}
+          </div>
+          <div class="match-col">
+            ${rightList.map(r => {
+              const isPaired = pairedRightIds.includes(r.id);
+              return `<button type="button" class="match-card ${isPaired ? "paired" : ""}" data-right="${r.id}">${r.text}</button>`;
+            }).join("")}
+          </div>
+        </div>
+      `;
+      area.querySelectorAll("[data-left]").forEach(btn => {
+        btn.onclick = () => { selectedLeft = btn.dataset.left; renderPairs(); };
+      });
+      area.querySelectorAll("[data-right]").forEach(btn => {
+        btn.onclick = () => {
+          if (!selectedLeft) return;
+          const rId = btn.dataset.right;
+          Object.keys(matches).forEach(k => { if (matches[k] === rId) delete matches[k]; });
+          matches[selectedLeft] = rId;
+          selectedLeft = null;
+          renderPairs();
+        };
+      });
+    };
+    renderPairs();
+
+    submitBtn.onclick = () => {
+      if (Object.keys(matches).length < q.pairs.length) {
+        fbArea.innerHTML = `<div class="feedback-box feedback-err">يرجى إتمام ربط جميع العناصر قبل التحقق من الإجابة.</div>`;
+        return;
+      }
+      log.attempts++;
+      document.getElementById("att-count").textContent = log.attempts;
+      document.getElementById("btn-show-key").disabled = false;
+      const allCorrect = q.pairs.every(p => matches[p.id] === p.id);
+      if (allCorrect) {
+        log.solved = true;
+        fbArea.innerHTML = `<div class="feedback-box feedback-ok"><strong>مطابقة دقيقة!</strong> ${q.successFeedback || ""}</div>`;
+        submitBtn.classList.add("hidden");
+        nextBtn.classList.remove("hidden");
+        renderCheckpointStrip();
+      } else {
+        fbArea.innerHTML = `<div class="feedback-box feedback-err"><strong>يوجد خلل في بعض الروابط:</strong> تأمل العلاقة بين عناصر العمودين وأعد الربط.</div>`;
+      }
+    };
+  } else if (q.type === "evidence_highlighter") {
+    const MAX_ATTEMPTS = q.maxAttempts || 6;
+    const cleanWord = w => w.replace(/[،؛:.؟!«»"()]/g, "").trim();
+    const rawWords = q.passage.split(/\s+/);
+    const activeIndices = new Set();
+    const normalizedTargets = q.targetTokens.map(cleanWord).filter(Boolean);
+    let revealed = false;
+
+    const getRemaining = () => Math.max(0, MAX_ATTEMPTS - log.attempts);
+
+    const renderTokens = () => {
+      const remaining = getRemaining();
+      const countdownClass = remaining <= 2 ? "attempts-countdown danger" : "attempts-countdown";
+      area.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:8px;">
+          <span style="font-size:0.9rem; color:var(--muted);">انقر على الكلمات الدالة داخل النص لتظليلها:</span>
+          <span class="${countdownClass}" id="highlight-countdown">المحاولات المتبقية: <strong>${remaining}</strong> من ${MAX_ATTEMPTS}</span>
+        </div>
+        <div style="background:#f8fafc; border:1.5px solid var(--border); border-radius:10px; padding:14px; font-size:1.08rem; line-height:2.1;">
+          ${rawWords.map((w, idx) => {
+            const cls = revealed
+              ? (normalizedTargets.includes(cleanWord(w)) ? "word-token revealed locked" : "word-token locked")
+              : `word-token ${activeIndices.has(idx) ? "active" : ""}`;
+            return `<span class="${cls}" data-widx="${idx}">${w}</span>`;
+          }).join(" ")}
+        </div>
+      `;
+      if (!revealed) {
+        area.querySelectorAll(".word-token").forEach(tok => {
+          tok.onclick = () => {
+            const i = Number(tok.dataset.widx);
+            if (activeIndices.has(i)) activeIndices.delete(i);
+            else activeIndices.add(i);
+            renderTokens();
+          };
+        });
+      }
+    };
+    renderTokens();
+
+    submitBtn.onclick = () => {
+      if (revealed) return;
+      if (activeIndices.size === 0) {
+        fbArea.innerHTML = `<div class="feedback-box feedback-err">يرجى النقر على الكلمات الدالة داخل النص أولا.</div>`;
+        return;
+      }
+      log.attempts++;
+      document.getElementById("att-count").textContent = log.attempts;
+      document.getElementById("btn-show-key").disabled = false;
+
+      const selectedWords = Array.from(activeIndices).map(i => cleanWord(rawWords[i]));
+      const hits = normalizedTargets.filter(t => selectedWords.includes(t)).length;
+      const extraWrong = selectedWords.filter(w => !normalizedTargets.includes(w)).length;
+
+      if (hits === normalizedTargets.length && extraWrong === 0) {
+        revealed = true;
+        log.solved = true;
+        renderTokens();
+        fbArea.innerHTML = `<div class="feedback-box feedback-ok"><strong>استخراج دقيق للمؤشرات النصية!</strong> ${q.successFeedback || ""}</div>`;
+        submitBtn.classList.add("hidden");
+        nextBtn.classList.remove("hidden");
+        if (typeof renderCheckpointStrip === "function") renderCheckpointStrip();
+      } else {
+        const remaining = getRemaining();
+        if (remaining === 0) {
+          revealed = true;
+          log.solved = true;
+          renderTokens();
+          fbArea.innerHTML = `<div class="feedback-box feedback-key"><strong>استنفدت المحاولات الست (${MAX_ATTEMPTS}/${MAX_ATTEMPTS}) — الحل النهائي المباشر:</strong><br>الكلمات المطلوبة مظللة بالأخضر في النص أعلاه: <strong>${q.targetTokens.join(" — ")}</strong>${q.successFeedback ? `<br>${q.successFeedback}` : ""}</div>`;
+          submitBtn.classList.add("hidden");
+          nextBtn.classList.remove("hidden");
+          if (typeof renderCheckpointStrip === "function") renderCheckpointStrip();
+        } else {
+          renderTokens();
+          const unit = remaining === 1 ? "محاولة واحدة" : (remaining === 2 ? "محاولتان" : `${remaining} محاولات`);
+          fbArea.innerHTML = `<div class="feedback-box feedback-err"><strong>التحديد غير دقيق بالكامل:</strong> تأكد من تظليل جميع المؤشرات المطلوبة فقط دون زيادة أو نقصان. (المتبقي: <strong>${unit}</strong> قبل إظهار الحل النهائي المباشر).</div>`;
+        }
+      }
+    };
+  } else if (q.type === "guided_essay") {
+    area.innerHTML = `
+      <textarea id="essay-input" rows="4" placeholder="اكتب صياغتك هنا بلغة سليمة...">${log.essayText}</textarea>
+      <div id="essay-model-container" class="model-essay-box ${log.attempts >= 1 ? "" : "hidden"}">
+        <strong>عناصر الإجابة النموذجية (قارن صياغتك بها ونقح إجابتك في المربع أعلاه):</strong>
+        <p style="margin:6px 0 0;">${q.modelAnswer}</p>
+      </div>
+    `;
+    submitBtn.textContent = log.attempts === 0 ? "تحقق من صياغتي" : "اعتماد الصياغة المنقحة";
+
+    submitBtn.onclick = () => {
+      const val = document.getElementById("essay-input").value.trim();
+      if (val.length < 8) {
+        fbArea.innerHTML = `<div class="feedback-box feedback-err">يرجى كتابة جملة مفيدة قبل التحقق.</div>`;
+        return;
+      }
+      log.attempts++;
+      log.essayText = val;
+      document.getElementById("att-count").textContent = log.attempts;
+      document.getElementById("btn-show-key").disabled = false;
+      document.getElementById("essay-model-container").classList.remove("hidden");
+
+      if (log.attempts === 1) {
+        fbArea.innerHTML = `<div class="feedback-box feedback-key"><strong>مرحلة المراجعة الذاتية:</strong> ظهرت لك عناصر الإجابة النموذجية أعلاه. يمكنك الآن تعديل صياغتك وتجويدها في مربع النص المفتوح، ثم الضغط على "اعتماد الصياغة المنقحة".</div>`;
+        submitBtn.textContent = "اعتماد الصياغة المنقحة";
+        log.solved = true;
+        nextBtn.classList.remove("hidden");
+        renderCheckpointStrip();
+      } else {
+        log.solved = true;
+        fbArea.innerHTML = `<div class="feedback-box feedback-ok"><strong>تم حفظ صياغتك المنقحة بنجاح!</strong> يمكنك الانتقال إلى التقرير الختامي.</div>`;
+        nextBtn.classList.remove("hidden");
+        renderCheckpointStrip();
+      }
+    };
+  }
+}
+
+async function sendTelemetry(silent = true) {
+  const mastered = progressLog.filter(p => p.attempts === 1).length;
+  const total = progressLog.length;
+  const scoreStr = `${mastered}/${total}`;
+  const durationLabel = `${formatArabicDuration(finalDurationSeconds)} (${formatClock(finalDurationSeconds)})`;
+  const reportStr = progressLog
+    .map(p => `${p.skill}: ${p.attempts} محاولة`)
+    .join(" | ");
+  const essaysStr = progressLog
+    .filter(p => p.essayText)
+    .map(p => `[${p.skill}]: ${p.essayText}`)
+    .join(" || ") || "لا توجد أسئلة مقالية";
+
+  const params = new URLSearchParams();
+  params.append(FORM_CONFIG.entries.massar, currentStudent.m || "");
+  params.append(FORM_CONFIG.entries.name, currentStudent.n || "");
+  params.append(FORM_CONFIG.entries.group, currentStudent.c || "");
+  params.append(FORM_CONFIG.entries.lesson, getSupportTelemetryLessonTitle());
+  params.append(FORM_CONFIG.entries.score, scoreStr);
+  params.append(FORM_CONFIG.entries.duration, durationLabel);
+  params.append(FORM_CONFIG.entries.report, reportStr);
+  params.append(FORM_CONFIG.entries.essays, essaysStr);
+
+  try {
+    await fetch(FORM_CONFIG.actionUrl, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "application/x-www-form-urlencoded" },
+      body: params.toString()
+    });
+    if (!silent) alert("تم إرسال نتيجة المراجعة إلى الأستاذ بنجاح.");
+  } catch (error) {
+    if (!silent) alert("تعذر الإرسال حاليا، تأكد من اتصالك بالإنترنت.");
+  }
+}
+
+function finishLesson() {
+  if (timerInterval) clearInterval(timerInterval);
+  finalDurationSeconds = Math.max(1, Math.round((Date.now() - sessionStartTime) / 1000));
+  document.getElementById("hdr-timer").textContent = `مدة الإنجاز النهائية: ${formatClock(finalDurationSeconds)}`;
+
+  document.getElementById("progress-fill").style.width = "100%";
+  document.getElementById("lesson-screen").classList.add("hidden");
+  const sum = document.getElementById("summary-screen");
+  sum.classList.remove("hidden");
+
+  const storageKey = `submitted_${LESSON_DATA.id}_${currentStudent.m}`;
+  let statusBanner = "";
+  if (!isReviewMode) {
+    if (navigator.onLine) {
+      sendTelemetry(true);
+      localStorage.setItem(storageKey, "1");
+      statusBanner = `<div class="feedback-box feedback-ok">تم تسجيل إنجازك الرسمي الأول (مع مدة الإنجاز) وإرساله تلقائيا إلى الأستاذ. أصبح وضع المراجعة الحرة متاحا لك الآن حتى بدون إنترنت.</div>`;
+    } else {
+      statusBanner = `<div class="feedback-box feedback-err">أنت غير متصل بالإنترنت؛ يرجى الاتصال ثم الضغط على زر الإرسال أدناه لاعتماد إنجازك الأول.</div>`;
+    }
+  } else {
+    statusBanner = `<div class="feedback-box feedback-key">أنت في وضع المراجعة الذاتية. يمكنك الاطلاع على تشخيص مهاراتك أو إعادة المحاولة.</div>`;
+  }
+
+  const strongSkills = progressLog.filter(p => p.attempts === 1);
+  const reviewSkills = progressLog.filter(p => p.attempts > 1);
+  const durationArabic = formatArabicDuration(finalDurationSeconds);
+
+  sum.innerHTML = `
+    <h2>بطاقة التشخيص الذاتي وتملك المهارات</h2>
+    <div class="stats-strip">
+      <span>المتعلم(ة): <strong>${currentStudent.n}</strong></span>
+      <span>|</span>
+      <span>القسم: <strong>${currentStudent.c}</strong></span>
+      <span>|</span>
+      <span>مدة الإنجاز: <strong>${durationArabic}</strong></span>
+    </div>
+    ${statusBanner}
+    <div class="diag-grid">
+      <div class="bin-box" style="border-color:#16a34a;">
+        <h4 style="color:#15803d; margin-top:0;">مهارات متحكم فيها (من المحاولة الأولى)</h4>
+        <ul>${strongSkills.length ? strongSkills.map(s => `<li>${s.skill}</li>`).join("") : "<li>تحتاج جميع المهارات إلى تثبيت إضافي</li>"}</ul>
+      </div>
+      <div class="bin-box" style="border-color:#d97706;">
+        <h4 style="color:#b45309; margin-top:0;">مهارات تحتاج إلى مراجعة ودعم</h4>
+        <ul>${reviewSkills.length ? reviewSkills.map(s => `<li><strong>${s.skill}</strong> (${s.attempts} محاولات) — <em>${s.solutionKey}</em></li>`).join("") : "<li>أداء متميز! لا توجد مهارات متعثرة.</li>"}</ul>
+      </div>
+    </div>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px;">
+      <button class="btn" onclick="location.reload()">إعادة التدرب في وضع المراجعة</button>
+      <button class="btn btn-secondary" id="btn-manual-send">إرسال النتيجة للأستاذ يدويا</button>
+    </div>
+  `;
+  document.getElementById("btn-manual-send").addEventListener("click", () => sendTelemetry(false));
+}
+</script>
+</body>
+</html>
